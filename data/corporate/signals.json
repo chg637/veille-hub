@@ -1,7 +1,7 @@
 [
   {
     "id": "sig-2026-11-13-16a2ac6ff302",
-    "date_capture": "2026-11-28",
+    "date_capture": "2026-11-29",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "filière du nucléaire",
@@ -30,7 +30,7 @@
   },
   {
     "id": "sig-2026-11-16-d8a91263e3dc",
-    "date_capture": "2026-11-28",
+    "date_capture": "2026-11-29",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Renault",
@@ -59,7 +59,7 @@
   },
   {
     "id": "sig-2026-11-16-4dd497bbc6c1",
-    "date_capture": "2026-11-28",
+    "date_capture": "2026-11-29",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Air France",
@@ -88,7 +88,7 @@
   },
   {
     "id": "sig-2026-11-13-f17fb8a51ea9",
-    "date_capture": "2026-11-28",
+    "date_capture": "2026-11-29",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Spie CityNetworks",
@@ -126,7 +126,7 @@
   },
   {
     "id": "sig-2026-11-17-2470ce6488a1",
-    "date_capture": "2026-11-28",
+    "date_capture": "2026-11-29",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Systra",
@@ -164,7 +164,7 @@
   },
   {
     "id": "sig-2026-11-21-825480b38357",
-    "date_capture": "2026-11-28",
+    "date_capture": "2026-11-29",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "MNH",
@@ -202,7 +202,7 @@
   },
   {
     "id": "sig-2026-11-19-4016b8009194",
-    "date_capture": "2026-11-28",
+    "date_capture": "2026-11-29",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Mutuelle Nationale des Hospitaliers",
@@ -239,46 +239,8 @@
     ]
   },
   {
-    "id": "sig-2026-11-25-ba28a160ff62",
-    "date_capture": "2026-11-28",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "Pierre & Vacances-Center Parcs",
-    "titre": "Carole Prouhèze DRH de Pierre & Vacances-Center Parcs",
-    "description": "Carole Prouhèze DRH de Pierre & Vacances-Center Parcs La Tribune de l'Hôtellerie",
-    "source": "La Tribune de l'Hôtellerie (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSWE1VEI0WG5KQkloOXlrZmRnSHhRVElCcE1LV0FVMDBWdklZT2wxSnBNVDd1cGRLSWgzaHlMdERkc3dxNHBoRnhjY1BHSDZhUmhPemZCb0RRNXBEWnhTMnQtdGhfcFJ1YzEteE44VWJBLS1wY3RkYUFRV0doVm1ZZGZoOGNjTGNhOHJTbGdnMi1wQmpET0E?oc=5",
-    "signal_type": "nomination_chro",
-    "tier": 1,
-    "score": 90,
-    "produit_match": [
-      "ITS",
-      "Tosa Corporate"
-    ],
-    "owner": null,
-    "action_reco": "Fenêtre prise de poste ~30j : InMail/email à la nouvelle DRH (Pierre & Vacances-Center Parcs) — angle outillage évaluation des compétences (ITS + Tosa).",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-25",
-    "email_draft": {
-      "subject": "Félicitations pour votre nomination DRH chez Pierre & Vacances-Center Parcs",
-      "body": "Bonjour,\n\nFélicitations pour votre prise de poste en tant que DRH chez Pierre & Vacances-Center Parcs. Belle étape.\n\nJe me permets de vous écrire car beaucoup de DRH récemment nommés me partagent le même constat dans leurs premières semaines : un manque de visibilité sur le niveau réel des compétences en interne, et un process d'évaluation candidats hétérogène selon qui recrute.\n\nJe vends ITS chez Isograd — une plateforme d'évaluation utilisée par des entreprises comparables pour deux usages :\n\n1. **Cartographier les compétences existantes** (techniques, bureautiques) avec des tests calibrés. Vous obtenez en 2 semaines une photo objective de votre population.\n\n2. **Industrialiser le screening candidats** avec des tests automatisés intégrés à votre ATS. Standardise les décisions d'embauche.\n\nL'avantage de prendre 15 minutes maintenant : voir si ça peut vous servir d'argument dans vos premiers chantiers (audit compétences, refonte process recrutement, plan d'embauche, transition Qualiopi…).\n\nDisponible cette semaine ou la suivante ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'annonce : https://news.google.com/rss/articles/CBMilgFBVV95cUxQSWE1VEI0WG5KQkloOXlrZmRnSHhRVElCcE1LV0FVMDBWdklZT2wxSnBNVDd1cGRLSWgzaHlMdERkc3dxNHBoRnhjY1BHSDZhUmhPemZCb0RRNXBEWnhTMnQtdGhfcFJ1YzEteE44VWJBLS1wY3RkYUFRV0doVm1ZZGZoOGNjTGNhOHJTbGdnMi1wQmpET0E?oc=5"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "La personne nommée (cible directe)",
-        "alternatives": [],
-        "priorite": 1,
-        "raison": "Fenêtre 30j post-prise de poste = haute disposition aux nouveaux outils",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22La+personne+nomm%C3%A9e+%28cible+directe%29%22&currentCompany=Pierre+%26+Vacances-Center+Parcs",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Pierre%20%26%20Vacances-Center%20Parcs%22%20La%20personne%20nomm%C3%A9e%20%28cible%20directe%29"
-      }
-    ]
-  },
-  {
     "id": "sig-2026-11-11-a270761e2d85",
-    "date_capture": "2026-11-28",
+    "date_capture": "2026-11-29",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Ingérop",
@@ -316,7 +278,7 @@
   },
   {
     "id": "sig-2026-11-19-c0ef56e5815c",
-    "date_capture": "2026-11-28",
+    "date_capture": "2026-11-29",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "groupe Systra",
@@ -354,7 +316,7 @@
   },
   {
     "id": "sig-2026-11-26-ebd8a8740e7d",
-    "date_capture": "2026-11-28",
+    "date_capture": "2026-11-29",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "ElevenLabs",
@@ -417,7 +379,7 @@
   },
   {
     "id": "sig-2026-11-25-6b2e7598d438",
-    "date_capture": "2026-11-28",
+    "date_capture": "2026-11-29",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "PolyAIs",
