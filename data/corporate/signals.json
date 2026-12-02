@@ -1,65 +1,7 @@
 [
   {
-    "id": "sig-2026-11-13-16a2ac6ff302",
-    "date_capture": "2026-11-30",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "filière du nucléaire",
-    "titre": "La filière du nucléaire va recruter 12000 salariés d’ici à 2036, MBDA monte en puissance dans le Loiret, Stellantis cède son site canadien... Les cinq articles les plus lus",
-    "description": "La filière du nucléaire va recruter 12000 salariés d’ici à 2036, MBDA monte en puissance dans le Loiret, Stellantis cède son site canadien... Les cinq articles les plus lus L'Usine Nouvelle",
-    "source": "L'Usine Nouvelle (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPbGRrYTVKb1AtNkoyZ3NFS1ZETXdFaHV2QlBwM3IxRjMtVENTVnFRdENUYnBFMGsyX3E2blZNR3ByeS1uNG11Z291cFZQMU1waFplUldObFVnaHIteVNXanlmUzhQMVZLdnR6R0s4d2MzendfdWFxRzlHemd2T3RhNUthQWtqM0lLUDdWTFJLeGxUNnFfZHBUdHI0QUIxOFZCalVpMEQ4QTZRcGE5TjhvZ3lUa2o2Yzg1UkRIM0V4anBqQVFCcjdyVFVHdzFXNy1wa3BId3RSNmlqcm9zalJGQV9nTzZkMEdNeUFUMDdmSnh4Y0Z1OVU1ZGJIVHNKNTliSW04dk9IazkyYS1fMExnMElGc19ubWR3d3k2Slh4V1ZvSTdlTUN3UjRQYTdmNlpaLURqV2x1bE9mTkhBX2REMjJhZzJBd0lVRFhGNVR4eDJZMS1yeXgxWmhUZUM5MjczdVBBa2tFd0V2aVN2UVNNcXkyMERjWmxJTGhCRElrTThXd2pQU0Q3RDZWbw?oc=5",
-    "signal_type": "plan_recrutement",
-    "tier": 1,
-    "score": 93,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": null,
-    "action_reco": "filière du nucléaire : ~12000 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-13",
-    "email_draft": {
-      "subject": "filière du nucléaire — fiabiliser la pré-qualification de vos recrutements",
-      "body": "Bonjour,\n\nJ'ai lu que filière du nucléaire prépare une campagne de recrutement importante (La filière du nucléaire va recruter 12000 salariés d’ici à 2036, MBDA monte en puissance d…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
-      "url_source": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPbGRrYTVKb1AtNkoyZ3NFS1ZETXdFaHV2QlBwM3IxRjMtVENTVnFRdENUYnBFMGsyX3E2blZNR3ByeS1uNG11Z291cFZQMU1waFplUldObFVnaHIteVNXanlmUzhQMVZLdnR6R0s4d2MzendfdWFxRzlHemd2T3RhNUthQWtqM0lLUDdWTFJLeGxUNnFfZHBUdHI0QUIxOFZCalVpMEQ4QTZRcGE5TjhvZ3lUa2o2Yzg1UkRIM0V4anBqQVFCcjdyVFVHdzFXNy1wa3BId3RSNmlqcm9zalJGQV9nTzZkMEdNeUFUMDdmSnh4Y0Z1OVU1ZGJIVHNKNTliSW04dk9IazkyYS1fMExnMElGc19ubWR3d3k2Slh4V1ZvSTdlTUN3UjRQYTdmNlpaLURqV2x1bE9mTkhBX2REMjJhZzJBd0lVRFhGNVR4eDJZMS1yeXgxWmhUZUM5MjczdVBBa2tFd0V2aVN2UVNNcXkyMERjWmxJTGhCRElrTThXd2pQU0Q3RDZWbw?oc=5"
-    },
-    "contacts_cibles": []
-  },
-  {
-    "id": "sig-2026-11-16-d8a91263e3dc",
-    "date_capture": "2026-11-30",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "Renault",
-    "titre": "Renault va recruter 2 000 salariés dans ses usines françaises… tout en supprimant 1 000 postes",
-    "description": "Renault va recruter 2 000 salariés dans ses usines françaises… tout en supprimant 1 000 postes L'Automobile Magazine",
-    "source": "L'Automobile Magazine (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWE9sYVNrcURldnZOUVNlSjV2UTRnUWZJaTZmS1lJc05LZjNYNTFSM2g2azVjbDE3S09jTFY4OG5XSU1kc3I4c1ItbVdaQkJ1ZjJTUHVudjFhMDJVZ2FFTnNOMlA0T1dCMEM5WFBzN0ZKeVg3TUxmallhZ1R3UG1lTTNXZDdEaS1jbU5MbXN4eXo3VFFVRG9NS3NzRXhYUGlTMm5XQlUxYVZnRmViQmJxMkI4a0ozamtuUzdSSk1DSFppWlhlc09WbHFhaE92YUlZQ1J5WjhWa1lGUzNVUll6N0ZFM0NUS3dLU3hmbkxyR0RKQlE?oc=5",
-    "signal_type": "plan_recrutement",
-    "tier": 1,
-    "score": 93,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": null,
-    "action_reco": "Renault : ~2000 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-16",
-    "email_draft": {
-      "subject": "Renault — fiabiliser la pré-qualification de vos recrutements",
-      "body": "Bonjour,\n\nJ'ai lu que Renault prépare une campagne de recrutement importante (Renault va recruter 2 000 salariés dans ses usines françaises… tout en supprimant 1 000 po…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
-      "url_source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWE9sYVNrcURldnZOUVNlSjV2UTRnUWZJaTZmS1lJc05LZjNYNTFSM2g2azVjbDE3S09jTFY4OG5XSU1kc3I4c1ItbVdaQkJ1ZjJTUHVudjFhMDJVZ2FFTnNOMlA0T1dCMEM5WFBzN0ZKeVg3TUxmallhZ1R3UG1lTTNXZDdEaS1jbU5MbXN4eXo3VFFVRG9NS3NzRXhYUGlTMm5XQlUxYVZnRmViQmJxMkI4a0ozamtuUzdSSk1DSFppWlhlc09WbHFhaE92YUlZQ1J5WjhWa1lGUzNVUll6N0ZFM0NUS3dLU3hmbkxyR0RKQlE?oc=5"
-    },
-    "contacts_cibles": []
-  },
-  {
     "id": "sig-2026-11-16-4dd497bbc6c1",
-    "date_capture": "2026-11-30",
+    "date_capture": "2026-12-02",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Air France",
@@ -87,8 +29,95 @@
     "contacts_cibles": []
   },
   {
+    "id": "sig-2026-12-01-8203ee743300",
+    "date_capture": "2026-12-02",
+    "vertical": "corporate",
+    "sous_segment": "entreprise",
+    "compte": "Septeo",
+    "titre": "Le groupe Septeo va recruter environ 600 personnes en 2027",
+    "description": "Le groupe Septeo va recruter environ 600 personnes en 2027 Midi Libre",
+    "source": "Midi Libre (via Google News)",
+    "source_tier": 2,
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVZJU25NUXd4RnJsZVVSaVZHTDl4X3huSGFwOVpHUnZYdW9ack82M1J6Wm5JZWN0RExMdERGNDJqNHpNak9FRW0ySm40d2M5REY1VTZtMmxMZHFjbUlRa3FoYUlHRmZhMGZYSi1wZ1M4QW8zVDgxSmcwWTJYWmswUVhzRTNReFpsT01sTkVZbFVNdlhkc2R3STFwdjJ4YmdCdXlTNlpyT3pjOVk?oc=5",
+    "signal_type": "plan_recrutement",
+    "tier": 1,
+    "score": 93,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": null,
+    "action_reco": "Septeo : ~600 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-12-01",
+    "email_draft": {
+      "subject": "Septeo — fiabiliser la pré-qualification de vos recrutements",
+      "body": "Bonjour,\n\nJ'ai lu que Septeo prépare une campagne de recrutement importante (Le groupe Septeo va recruter environ 600 personnes en 2027…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
+      "url_source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVZJU25NUXd4RnJsZVVSaVZHTDl4X3huSGFwOVpHUnZYdW9ack82M1J6Wm5JZWN0RExMdERGNDJqNHpNak9FRW0ySm40d2M5REY1VTZtMmxMZHFjbUlRa3FoYUlHRmZhMGZYSi1wZ1M4QW8zVDgxSmcwWTJYWmswUVhzRTNReFpsT01sTkVZbFVNdlhkc2R3STFwdjJ4YmdCdXlTNlpyT3pjOVk?oc=5"
+    },
+    "contacts_cibles": []
+  },
+  {
+    "id": "sig-2026-11-12-41ad3be07956",
+    "date_capture": "2026-12-02",
+    "vertical": "corporate",
+    "sous_segment": "entreprise",
+    "compte": "filière du nucléaire",
+    "titre": "La filière du nucléaire prévoit de recruter plus de 100.000 personnes en France dans les 10 ans à venir",
+    "description": "La filière du nucléaire prévoit de recruter plus de 100.000 personnes en France dans les 10 ans à venir ici.fr",
+    "source": "ici.fr (via Google News)",
+    "source_tier": 2,
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOWg5X09QMEttV1RoTU5kQVlqWWp1c3lkUXYybGFhX28xMm5tTVJBSHNqWUh5X082YUJlNWF5NnF1X29UTzVBdTVtcnJHYjlORHozMUR1SjZadjlQN1RXSE1yMmtBY2JkMXJkLWtSRW5wbWVTTVJENGJwclFrSVdhVU0wZDdCbTlTUXhhanlBUzFrVkJ0OTZsZTVNZEVrTV9EM2dwNEh4QXZTcGVoektBMllDdDZjVU1WWW9CbHZNeHJzeHIwUlBCVVhtNUtzQUZqeEU5Ylhjb2JHMzJsMjlDUXdaUjNoM0U?oc=5",
+    "signal_type": "plan_recrutement",
+    "tier": 1,
+    "score": 93,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": null,
+    "action_reco": "filière du nucléaire : ~100000 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-11-12",
+    "email_draft": {
+      "subject": "filière du nucléaire — fiabiliser la pré-qualification de vos recrutements",
+      "body": "Bonjour,\n\nJ'ai lu que filière du nucléaire prépare une campagne de recrutement importante (La filière du nucléaire prévoit de recruter plus de 100.000 personnes en France dans les 1…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
+      "url_source": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOWg5X09QMEttV1RoTU5kQVlqWWp1c3lkUXYybGFhX28xMm5tTVJBSHNqWUh5X082YUJlNWF5NnF1X29UTzVBdTVtcnJHYjlORHozMUR1SjZadjlQN1RXSE1yMmtBY2JkMXJkLWtSRW5wbWVTTVJENGJwclFrSVdhVU0wZDdCbTlTUXhhanlBUzFrVkJ0OTZsZTVNZEVrTV9EM2dwNEh4QXZTcGVoektBMllDdDZjVU1WWW9CbHZNeHJzeHIwUlBCVVhtNUtzQUZqeEU5Ylhjb2JHMzJsMjlDUXdaUjNoM0U?oc=5"
+    },
+    "contacts_cibles": []
+  },
+  {
+    "id": "sig-2026-11-16-d8a91263e3dc",
+    "date_capture": "2026-12-02",
+    "vertical": "corporate",
+    "sous_segment": "entreprise",
+    "compte": "Renault",
+    "titre": "Renault va recruter 2 000 salariés dans ses usines françaises… tout en supprimant 1 000 postes",
+    "description": "Renault va recruter 2 000 salariés dans ses usines françaises… tout en supprimant 1 000 postes L'Automobile Magazine",
+    "source": "L'Automobile Magazine (via Google News)",
+    "source_tier": 2,
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWE9sYVNrcURldnZOUVNlSjV2UTRnUWZJaTZmS1lJc05LZjNYNTFSM2g2azVjbDE3S09jTFY4OG5XSU1kc3I4c1ItbVdaQkJ1ZjJTUHVudjFhMDJVZ2FFTnNOMlA0T1dCMEM5WFBzN0ZKeVg3TUxmallhZ1R3UG1lTTNXZDdEaS1jbU5MbXN4eXo3VFFVRG9NS3NzRXhYUGlTMm5XQlUxYVZnRmViQmJxMkI4a0ozamtuUzdSSk1DSFppWlhlc09WbHFhaE92YUlZQ1J5WjhWa1lGUzNVUll6N0ZFM0NUS3dLU3hmbkxyR0RKQlE?oc=5",
+    "signal_type": "plan_recrutement",
+    "tier": 1,
+    "score": 93,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": null,
+    "action_reco": "Renault : ~2000 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-11-16",
+    "email_draft": {
+      "subject": "Renault — fiabiliser la pré-qualification de vos recrutements",
+      "body": "Bonjour,\n\nJ'ai lu que Renault prépare une campagne de recrutement importante (Renault va recruter 2 000 salariés dans ses usines françaises… tout en supprimant 1 000 po…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
+      "url_source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWE9sYVNrcURldnZOUVNlSjV2UTRnUWZJaTZmS1lJc05LZjNYNTFSM2g2azVjbDE3S09jTFY4OG5XSU1kc3I4c1ItbVdaQkJ1ZjJTUHVudjFhMDJVZ2FFTnNOMlA0T1dCMEM5WFBzN0ZKeVg3TUxmallhZ1R3UG1lTTNXZDdEaS1jbU5MbXN4eXo3VFFVRG9NS3NzRXhYUGlTMm5XQlUxYVZnRmViQmJxMkI4a0ozamtuUzdSSk1DSFppWlhlc09WbHFhaE92YUlZQ1J5WjhWa1lGUzNVUll6N0ZFM0NUS3dLU3hmbkxyR0RKQlE?oc=5"
+    },
+    "contacts_cibles": []
+  },
+  {
     "id": "sig-2026-11-13-f17fb8a51ea9",
-    "date_capture": "2026-11-30",
+    "date_capture": "2026-12-02",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Spie CityNetworks",
@@ -126,7 +155,7 @@
   },
   {
     "id": "sig-2026-11-21-825480b38357",
-    "date_capture": "2026-11-30",
+    "date_capture": "2026-12-02",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "MNH",
@@ -164,7 +193,7 @@
   },
   {
     "id": "sig-2026-11-19-4016b8009194",
-    "date_capture": "2026-11-30",
+    "date_capture": "2026-12-02",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Mutuelle Nationale des Hospitaliers",
@@ -201,84 +230,8 @@
     ]
   },
   {
-    "id": "sig-2026-11-25-ba28a160ff62",
-    "date_capture": "2026-11-30",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "Pierre & Vacances-Center Parcs",
-    "titre": "Carole Prouhèze DRH de Pierre & Vacances-Center Parcs",
-    "description": "Carole Prouhèze DRH de Pierre & Vacances-Center Parcs La Tribune de l'Hôtellerie",
-    "source": "La Tribune de l'Hôtellerie (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSWE1VEI0WG5KQkloOXlrZmRnSHhRVElCcE1LV0FVMDBWdklZT2wxSnBNVDd1cGRLSWgzaHlMdERkc3dxNHBoRnhjY1BHSDZhUmhPemZCb0RRNXBEWnhTMnQtdGhfcFJ1YzEteE44VWJBLS1wY3RkYUFRV0doVm1ZZGZoOGNjTGNhOHJTbGdnMi1wQmpET0E?oc=5",
-    "signal_type": "nomination_chro",
-    "tier": 1,
-    "score": 90,
-    "produit_match": [
-      "ITS",
-      "Tosa Corporate"
-    ],
-    "owner": null,
-    "action_reco": "Fenêtre prise de poste ~30j : InMail/email à la nouvelle DRH (Pierre & Vacances-Center Parcs) — angle outillage évaluation des compétences (ITS + Tosa).",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-25",
-    "email_draft": {
-      "subject": "Félicitations pour votre nomination DRH chez Pierre & Vacances-Center Parcs",
-      "body": "Bonjour,\n\nFélicitations pour votre prise de poste en tant que DRH chez Pierre & Vacances-Center Parcs. Belle étape.\n\nJe me permets de vous écrire car beaucoup de DRH récemment nommés me partagent le même constat dans leurs premières semaines : un manque de visibilité sur le niveau réel des compétences en interne, et un process d'évaluation candidats hétérogène selon qui recrute.\n\nJe vends ITS chez Isograd — une plateforme d'évaluation utilisée par des entreprises comparables pour deux usages :\n\n1. **Cartographier les compétences existantes** (techniques, bureautiques) avec des tests calibrés. Vous obtenez en 2 semaines une photo objective de votre population.\n\n2. **Industrialiser le screening candidats** avec des tests automatisés intégrés à votre ATS. Standardise les décisions d'embauche.\n\nL'avantage de prendre 15 minutes maintenant : voir si ça peut vous servir d'argument dans vos premiers chantiers (audit compétences, refonte process recrutement, plan d'embauche, transition Qualiopi…).\n\nDisponible cette semaine ou la suivante ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'annonce : https://news.google.com/rss/articles/CBMilgFBVV95cUxQSWE1VEI0WG5KQkloOXlrZmRnSHhRVElCcE1LV0FVMDBWdklZT2wxSnBNVDd1cGRLSWgzaHlMdERkc3dxNHBoRnhjY1BHSDZhUmhPemZCb0RRNXBEWnhTMnQtdGhfcFJ1YzEteE44VWJBLS1wY3RkYUFRV0doVm1ZZGZoOGNjTGNhOHJTbGdnMi1wQmpET0E?oc=5"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "La personne nommée (cible directe)",
-        "alternatives": [],
-        "priorite": 1,
-        "raison": "Fenêtre 30j post-prise de poste = haute disposition aux nouveaux outils",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22La+personne+nomm%C3%A9e+%28cible+directe%29%22&currentCompany=Pierre+%26+Vacances-Center+Parcs",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Pierre%20%26%20Vacances-Center%20Parcs%22%20La%20personne%20nomm%C3%A9e%20%28cible%20directe%29"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-11-19-c0ef56e5815c",
-    "date_capture": "2026-11-30",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "groupe Systra",
-    "titre": "Vincent Lavaux est nommé directeur des ressources humaines du groupe Systra",
-    "description": "Vincent Lavaux est nommé directeur des ressources humaines du groupe Systra AEF info",
-    "source": "AEF info (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTJYQVdPbXpUUUJUSUpIcU5FQ2Q5UHpiaDBIa0lBRUl2dDNqcklDcFlDcjc0TU9vdTl4b2RUcTRudWVMaHB2ZXBfRVpuekQ0NmJsZnB4Q1lJMXJOZ0FpVnVuYlBPWGcyc3g5MURZTG9oWjRHNXdLcktwMGtWNTJ3NGFMOVl0aDJNeUJmN3lfZGNTeUtvZ0JIRFlWYkJtMGw5SVlDaW5rVEJtajluclF6T3lIZw?oc=5",
-    "signal_type": "nomination_chro",
-    "tier": 1,
-    "score": 90,
-    "produit_match": [
-      "ITS",
-      "Tosa Corporate"
-    ],
-    "owner": null,
-    "action_reco": "Fenêtre prise de poste ~30j : InMail/email à la nouvelle DRH (groupe Systra) — angle outillage évaluation des compétences (ITS + Tosa).",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-19",
-    "email_draft": {
-      "subject": "Félicitations pour votre nomination DRH chez groupe Systra",
-      "body": "Bonjour,\n\nFélicitations pour votre prise de poste en tant que DRH chez groupe Systra. Belle étape.\n\nJe me permets de vous écrire car beaucoup de DRH récemment nommés me partagent le même constat dans leurs premières semaines : un manque de visibilité sur le niveau réel des compétences en interne, et un process d'évaluation candidats hétérogène selon qui recrute.\n\nJe vends ITS chez Isograd — une plateforme d'évaluation utilisée par des entreprises comparables pour deux usages :\n\n1. **Cartographier les compétences existantes** (techniques, bureautiques) avec des tests calibrés. Vous obtenez en 2 semaines une photo objective de votre population.\n\n2. **Industrialiser le screening candidats** avec des tests automatisés intégrés à votre ATS. Standardise les décisions d'embauche.\n\nL'avantage de prendre 15 minutes maintenant : voir si ça peut vous servir d'argument dans vos premiers chantiers (audit compétences, refonte process recrutement, plan d'embauche, transition Qualiopi…).\n\nDisponible cette semaine ou la suivante ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'annonce : https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTJYQVdPbXpUUUJUSUpIcU5FQ2Q5UHpiaDBIa0lBRUl2dDNqcklDcFlDcjc0TU9vdTl4b2RUcTRudWVMaHB2ZXBfRVpuekQ0NmJsZnB4Q1lJMXJOZ0FpVnVuYlBPWGcyc3g5MURZTG9oWjRHNXdLcktwMGtWNTJ3NGFMOVl0aDJNeUJmN3lfZGNTeUtvZ0JIRFlWYkJtMGw5SVlDaW5rVEJtajluclF6T3lIZw?oc=5"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "La personne nommée (cible directe)",
-        "alternatives": [],
-        "priorite": 1,
-        "raison": "Fenêtre 30j post-prise de poste = haute disposition aux nouveaux outils",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22La+personne+nomm%C3%A9e+%28cible+directe%29%22&currentCompany=groupe+Systra",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22groupe%20Systra%22%20La%20personne%20nomm%C3%A9e%20%28cible%20directe%29"
-      }
-    ]
-  },
-  {
     "id": "sig-2026-11-20-fb43e4586d2b",
-    "date_capture": "2026-11-30",
+    "date_capture": "2026-12-02",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "SYSTRA",
@@ -315,8 +268,46 @@
     ]
   },
   {
+    "id": "sig-2026-11-19-c0ef56e5815c",
+    "date_capture": "2026-12-02",
+    "vertical": "corporate",
+    "sous_segment": "entreprise",
+    "compte": "groupe Systra",
+    "titre": "Vincent Lavaux est nommé directeur des ressources humaines du groupe Systra",
+    "description": "Vincent Lavaux est nommé directeur des ressources humaines du groupe Systra AEF info",
+    "source": "AEF info (via Google News)",
+    "source_tier": 2,
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTJYQVdPbXpUUUJUSUpIcU5FQ2Q5UHpiaDBIa0lBRUl2dDNqcklDcFlDcjc0TU9vdTl4b2RUcTRudWVMaHB2ZXBfRVpuekQ0NmJsZnB4Q1lJMXJOZ0FpVnVuYlBPWGcyc3g5MURZTG9oWjRHNXdLcktwMGtWNTJ3NGFMOVl0aDJNeUJmN3lfZGNTeUtvZ0JIRFlWYkJtMGw5SVlDaW5rVEJtajluclF6T3lIZw?oc=5",
+    "signal_type": "nomination_chro",
+    "tier": 1,
+    "score": 90,
+    "produit_match": [
+      "ITS",
+      "Tosa Corporate"
+    ],
+    "owner": null,
+    "action_reco": "Fenêtre prise de poste ~30j : InMail/email à la nouvelle DRH (groupe Systra) — angle outillage évaluation des compétences (ITS + Tosa).",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-11-19",
+    "email_draft": {
+      "subject": "Félicitations pour votre nomination DRH chez groupe Systra",
+      "body": "Bonjour,\n\nFélicitations pour votre prise de poste en tant que DRH chez groupe Systra. Belle étape.\n\nJe me permets de vous écrire car beaucoup de DRH récemment nommés me partagent le même constat dans leurs premières semaines : un manque de visibilité sur le niveau réel des compétences en interne, et un process d'évaluation candidats hétérogène selon qui recrute.\n\nJe vends ITS chez Isograd — une plateforme d'évaluation utilisée par des entreprises comparables pour deux usages :\n\n1. **Cartographier les compétences existantes** (techniques, bureautiques) avec des tests calibrés. Vous obtenez en 2 semaines une photo objective de votre population.\n\n2. **Industrialiser le screening candidats** avec des tests automatisés intégrés à votre ATS. Standardise les décisions d'embauche.\n\nL'avantage de prendre 15 minutes maintenant : voir si ça peut vous servir d'argument dans vos premiers chantiers (audit compétences, refonte process recrutement, plan d'embauche, transition Qualiopi…).\n\nDisponible cette semaine ou la suivante ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'annonce : https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTJYQVdPbXpUUUJUSUpIcU5FQ2Q5UHpiaDBIa0lBRUl2dDNqcklDcFlDcjc0TU9vdTl4b2RUcTRudWVMaHB2ZXBfRVpuekQ0NmJsZnB4Q1lJMXJOZ0FpVnVuYlBPWGcyc3g5MURZTG9oWjRHNXdLcktwMGtWNTJ3NGFMOVl0aDJNeUJmN3lfZGNTeUtvZ0JIRFlWYkJtMGw5SVlDaW5rVEJtajluclF6T3lIZw?oc=5"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "La personne nommée (cible directe)",
+        "alternatives": [],
+        "priorite": 1,
+        "raison": "Fenêtre 30j post-prise de poste = haute disposition aux nouveaux outils",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22La+personne+nomm%C3%A9e+%28cible+directe%29%22&currentCompany=groupe+Systra",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22groupe%20Systra%22%20La%20personne%20nomm%C3%A9e%20%28cible%20directe%29"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-11-11-a270761e2d85",
-    "date_capture": "2026-11-30",
+    "date_capture": "2026-12-02",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Ingérop",
@@ -353,8 +344,134 @@
     ]
   },
   {
+    "id": "sig-2026-12-01-765f908d91e8",
+    "date_capture": "2026-12-02",
+    "vertical": "corporate",
+    "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
+    "compte": "Reonic",
+    "titre": "Reonic raises €40m Series B to supercharge green energy rollout with AI",
+    "description": "",
+    "source": "Sifted",
+    "source_tier": 1,
+    "url": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/",
+    "signal_type": "levee_fonds",
+    "tier": 2,
+    "score": 65,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Source** : https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/\n🎯 **Décideur cible** : Chief People Officer / Head of Talent Acquisition / Head of Hiring\n💡 **Angle de valeur** : industrialiser l'évaluation des candidats à scale, standardiser les tests compétences (techniques + soft) sur ITS\n💰 Levée 40.0M EUR (~40.0M€) → Series B+, structuration des processus RH en cours\n🎯 Fenêtre 60j (timing optimal post-Series B)\n🥊 **Concurrents probables** : AssessFirst, Central Test, Codingame, HackerRank, BrightHire (selon profil tech vs sales)\n📅 Date annonce : 2026-12-01",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-12-01",
+    "email_draft": {
+      "subject": "Reonic — votre Series — sur l'évaluation candidats à scale",
+      "body": "Bonjour,\n\nJe viens de voir que Reonic a bouclé une levée de 40.0M EUR (~40.0M€). Bravo pour cette étape.\n\nPost-Series B, c'est le moment où la plupart des scale-ups structurent leur process d'éval candidats. Avant que le volume devienne incontrôlable.\n\nChez Isograd, on opère ITS, une plateforme SaaS d'évaluation des compétences techniques utilisée par des scale-ups qui recrutent 50 à 500 personnes par an. Le principe : standardiser le screening technique des candidats (devs, data, ops, sales) avec des tests calibrés, automatisés, et opposables.\n\nTrois cas concrets de clients comparables :\n- Réduction du temps de qualif technique de 45min à 12min par candidat\n- Doublement du taux de présence en entretien final (candidats qualifiés en amont)\n- Standardisation entre les recruteurs (fini les évaluations subjectives selon qui interview)\n\n15 minutes pour vous montrer concrètement la plateforme ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'info : https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Chief People Officer",
+        "alternatives": [
+          "Head of People",
+          "VP People",
+          "DRH"
+        ],
+        "priorite": 1,
+        "raison": "Décide outils RH stratégiques post-levée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Chief+People+Officer%22+OR+%22Head+of+People%22+OR+%22VP+People%22+OR+%22DRH%22&currentCompany=Reonic",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Reonic%22%20Chief%20People%20Officer%20Head%20of%20People%20VP%20People%20DRH"
+      },
+      {
+        "poste": "Head of Talent Acquisition",
+        "alternatives": [
+          "Talent Acquisition Director",
+          "Head of Recruiting"
+        ],
+        "priorite": 2,
+        "raison": "Opérationnel — gère le plan de recrutement massif",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Head+of+Talent+Acquisition%22+OR+%22Talent+Acquisition+Director%22+OR+%22Head+of+Recruiting%22&currentCompany=Reonic",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Reonic%22%20Head%20of%20Talent%20Acquisition%20Talent%20Acquisition%20Director%20Head%20of%20Recruiting"
+      },
+      {
+        "poste": "Head of Hiring",
+        "alternatives": [
+          "Hiring Manager",
+          "Recruitment Director"
+        ],
+        "priorite": 3,
+        "raison": "Sous-décideur — peut tester l'outil rapidement",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Head+of+Hiring%22+OR+%22Hiring+Manager%22+OR+%22Recruitment+Director%22&currentCompany=Reonic",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Reonic%22%20Head%20of%20Hiring%20Hiring%20Manager%20Recruitment%20Director"
+      }
+    ]
+  },
+  {
+    "id": "sig-2026-12-01-80f1c89dff2a",
+    "date_capture": "2026-12-02",
+    "vertical": "corporate",
+    "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
+    "compte": "Exclusive",
+    "titre": "Exclusive: Atomico, Plural, Thomas Wolf back Sunrise Robotics in $40m round",
+    "description": "",
+    "source": "Sifted",
+    "source_tier": 1,
+    "url": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/",
+    "signal_type": "levee_fonds",
+    "tier": 2,
+    "score": 65,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Source** : https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/\n🎯 **Décideur cible** : Chief People Officer / Head of Talent Acquisition / Head of Hiring\n💡 **Angle de valeur** : industrialiser l'évaluation des candidats à scale, standardiser les tests compétences (techniques + soft) sur ITS\n💰 Levée 40.0M USD (~36.8M€) → Series B+, structuration des processus RH en cours\n🎯 Fenêtre 60j (timing optimal post-Series B)\n🥊 **Concurrents probables** : AssessFirst, Central Test, Codingame, HackerRank, BrightHire (selon profil tech vs sales)\n📅 Date annonce : 2026-12-01",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-12-01",
+    "email_draft": {
+      "subject": "Exclusive — votre Series — sur l'évaluation candidats à scale",
+      "body": "Bonjour,\n\nJe viens de voir que Exclusive a bouclé une levée de 40.0M USD (~36.8M€). Bravo pour cette étape.\n\nPost-Series B, c'est le moment où la plupart des scale-ups structurent leur process d'éval candidats. Avant que le volume devienne incontrôlable.\n\nChez Isograd, on opère ITS, une plateforme SaaS d'évaluation des compétences techniques utilisée par des scale-ups qui recrutent 50 à 500 personnes par an. Le principe : standardiser le screening technique des candidats (devs, data, ops, sales) avec des tests calibrés, automatisés, et opposables.\n\nTrois cas concrets de clients comparables :\n- Réduction du temps de qualif technique de 45min à 12min par candidat\n- Doublement du taux de présence en entretien final (candidats qualifiés en amont)\n- Standardisation entre les recruteurs (fini les évaluations subjectives selon qui interview)\n\n15 minutes pour vous montrer concrètement la plateforme ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'info : https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Chief People Officer",
+        "alternatives": [
+          "Head of People",
+          "VP People",
+          "DRH"
+        ],
+        "priorite": 1,
+        "raison": "Décide outils RH stratégiques post-levée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Chief+People+Officer%22+OR+%22Head+of+People%22+OR+%22VP+People%22+OR+%22DRH%22&currentCompany=Exclusive",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Exclusive%22%20Chief%20People%20Officer%20Head%20of%20People%20VP%20People%20DRH"
+      },
+      {
+        "poste": "Head of Talent Acquisition",
+        "alternatives": [
+          "Talent Acquisition Director",
+          "Head of Recruiting"
+        ],
+        "priorite": 2,
+        "raison": "Opérationnel — gère le plan de recrutement massif",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Head+of+Talent+Acquisition%22+OR+%22Talent+Acquisition+Director%22+OR+%22Head+of+Recruiting%22&currentCompany=Exclusive",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Exclusive%22%20Head%20of%20Talent%20Acquisition%20Talent%20Acquisition%20Director%20Head%20of%20Recruiting"
+      },
+      {
+        "poste": "Head of Hiring",
+        "alternatives": [
+          "Hiring Manager",
+          "Recruitment Director"
+        ],
+        "priorite": 3,
+        "raison": "Sous-décideur — peut tester l'outil rapidement",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Head+of+Hiring%22+OR+%22Hiring+Manager%22+OR+%22Recruitment+Director%22&currentCompany=Exclusive",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Exclusive%22%20Head%20of%20Hiring%20Hiring%20Manager%20Recruitment%20Director"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-11-26-ebd8a8740e7d",
-    "date_capture": "2026-11-30",
+    "date_capture": "2026-12-02",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "ElevenLabs",
@@ -417,7 +534,7 @@
   },
   {
     "id": "sig-2026-11-25-6b2e7598d438",
-    "date_capture": "2026-11-30",
+    "date_capture": "2026-12-02",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "PolyAIs",
