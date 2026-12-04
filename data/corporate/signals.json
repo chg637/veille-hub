@@ -1,7 +1,36 @@
 [
   {
+    "id": "sig-2026-12-03-3737b0e51720",
+    "date_capture": "2026-12-04",
+    "vertical": "corporate",
+    "sous_segment": "entreprise",
+    "compte": "Picnic",
+    "titre": "Picnic va recruter plus de 230 personnes d'ici fin janvier",
+    "description": "Picnic va recruter plus de 230 personnes d'ici fin janvier Lineaires",
+    "source": "Lineaires (via Google News)",
+    "source_tier": 2,
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWNSOGdMUUNONkE3WGw2LWFxSzN4bXFQY29vOVVJZHRuV1pmZ0ZzVGYtcXVIVk9EeTQ4R3JjT3BvUTJBdVFLOEdaNER3ekVfTXNwUDVVXy1kbmZQODR5clEyZDdBY0tNMmRGQ3d5ZW53UFR3eExGdG5xTTZjNzM5VW9xemlkaE9ISWFxSllnd215QTJsTWtMeWJCQXY5XzNsRHc?oc=5",
+    "signal_type": "plan_recrutement",
+    "tier": 1,
+    "score": 93,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": null,
+    "action_reco": "Picnic : ~230 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-12-03",
+    "email_draft": {
+      "subject": "Picnic — fiabiliser la pré-qualification de vos recrutements",
+      "body": "Bonjour,\n\nJ'ai lu que Picnic prépare une campagne de recrutement importante (Picnic va recruter plus de 230 personnes d'ici fin janvier…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
+      "url_source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWNSOGdMUUNONkE3WGw2LWFxSzN4bXFQY29vOVVJZHRuV1pmZ0ZzVGYtcXVIVk9EeTQ4R3JjT3BvUTJBdVFLOEdaNER3ekVfTXNwUDVVXy1kbmZQODR5clEyZDdBY0tNMmRGQ3d5ZW53UFR3eExGdG5xTTZjNzM5VW9xemlkaE9ISWFxSllnd215QTJsTWtMeWJCQXY5XzNsRHc?oc=5"
+    },
+    "contacts_cibles": []
+  },
+  {
     "id": "sig-2026-11-12-41ad3be07956",
-    "date_capture": "2026-12-03",
+    "date_capture": "2026-12-04",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "filière du nucléaire",
@@ -30,7 +59,7 @@
   },
   {
     "id": "sig-2026-11-16-4dd497bbc6c1",
-    "date_capture": "2026-12-03",
+    "date_capture": "2026-12-04",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Air France",
@@ -59,7 +88,7 @@
   },
   {
     "id": "sig-2026-12-01-8203ee743300",
-    "date_capture": "2026-12-03",
+    "date_capture": "2026-12-04",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Septeo",
@@ -88,7 +117,7 @@
   },
   {
     "id": "sig-2026-11-16-d8a91263e3dc",
-    "date_capture": "2026-12-03",
+    "date_capture": "2026-12-04",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Renault",
@@ -116,37 +145,8 @@
     "contacts_cibles": []
   },
   {
-    "id": "sig-2026-11-19-c306c5de0da3",
-    "date_capture": "2026-12-03",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "Fos-sur-Mer : GravitHy",
-    "titre": "Fos-sur-Mer : GravitHy recrute jusqu'à 500 personnes d'ici 2030 pour son usine d'acier décarboné",
-    "description": "Fos-sur-Mer : GravitHy recrute jusqu'à 500 personnes d'ici 2030 pour son usine d'acier décarboné Maritima",
-    "source": "Maritima (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMGRVZG5QMUFFRy04UkZsaE5RdUZ4VnVlT1ZWRVg4eVQ4ZEVqOTdwNk5YczhadlhpUmhicVY1MkZncGxDWDljeXdIWW0zSmFQZEZrSGd4NUlmQXB0a3BNRnBXdUE0WDRJeW1ZcWRmNWpYR2xQOHJ2R0hYZVItZnlfSnpndFVVRXdna2lITXM1ZndvTXk5cGNmRzE0M2JpbkpiWjNTVWxuNHZpNTJNcC1WS3FlNzJDWjdfMDhGMmwzSVFxOHlZYTRBemdzOXBTdDg2QVVNeVFpSVhrSTNHd3loXw?oc=5",
-    "signal_type": "plan_recrutement",
-    "tier": 1,
-    "score": 93,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": null,
-    "action_reco": "Fos-sur-Mer : GravitHy : ~500 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-19",
-    "email_draft": {
-      "subject": "Fos-sur-Mer : GravitHy — fiabiliser la pré-qualification de vos recrutements",
-      "body": "Bonjour,\n\nJ'ai lu que Fos-sur-Mer : GravitHy prépare une campagne de recrutement importante (Fos-sur-Mer : GravitHy recrute jusqu'à 500 personnes d'ici 2030 pour son usine d'acier déc…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
-      "url_source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMGRVZG5QMUFFRy04UkZsaE5RdUZ4VnVlT1ZWRVg4eVQ4ZEVqOTdwNk5YczhadlhpUmhicVY1MkZncGxDWDljeXdIWW0zSmFQZEZrSGd4NUlmQXB0a3BNRnBXdUE0WDRJeW1ZcWRmNWpYR2xQOHJ2R0hYZVItZnlfSnpndFVVRXdna2lITXM1ZndvTXk5cGNmRzE0M2JpbkpiWjNTVWxuNHZpNTJNcC1WS3FlNzJDWjdfMDhGMmwzSVFxOHlZYTRBemdzOXBTdDg2QVVNeVFpSVhrSTNHd3loXw?oc=5"
-    },
-    "contacts_cibles": []
-  },
-  {
     "id": "sig-2026-11-13-f17fb8a51ea9",
-    "date_capture": "2026-12-03",
+    "date_capture": "2026-12-04",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Spie CityNetworks",
@@ -184,7 +184,7 @@
   },
   {
     "id": "sig-2026-11-21-825480b38357",
-    "date_capture": "2026-12-03",
+    "date_capture": "2026-12-04",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "MNH",
@@ -222,7 +222,7 @@
   },
   {
     "id": "sig-2026-11-19-4016b8009194",
-    "date_capture": "2026-12-03",
+    "date_capture": "2026-12-04",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Mutuelle Nationale des Hospitaliers",
@@ -259,46 +259,8 @@
     ]
   },
   {
-    "id": "sig-2026-11-20-fb43e4586d2b",
-    "date_capture": "2026-12-03",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "SYSTRA",
-    "titre": "SYSTRA nomme Vincent Lavaux DRH après une hausse de 58 % de ses effectifs",
-    "description": "SYSTRA nomme Vincent Lavaux DRH après une hausse de 58 % de ses effectifs business-times.fr",
-    "source": "business-times.fr (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mdzJOOG1HSUlzbDNCVlhkZ1FIc2FfTGpzdGlJTFNLMmhlT0tLRHg0RnZfMmpjMmxNOFYwT0xGT0lXOExYaXhBRkR6VGpZYUIzakFpNTNqV2x6Nk9NaEFWZS1B?oc=5",
-    "signal_type": "nomination_chro",
-    "tier": 1,
-    "score": 90,
-    "produit_match": [
-      "ITS",
-      "Tosa Corporate"
-    ],
-    "owner": null,
-    "action_reco": "Fenêtre prise de poste ~30j : InMail/email à la nouvelle DRH (SYSTRA) — angle outillage évaluation des compétences (ITS + Tosa).",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-20",
-    "email_draft": {
-      "subject": "Félicitations pour votre nomination DRH chez SYSTRA",
-      "body": "Bonjour,\n\nFélicitations pour votre prise de poste en tant que DRH chez SYSTRA. Belle étape.\n\nJe me permets de vous écrire car beaucoup de DRH récemment nommés me partagent le même constat dans leurs premières semaines : un manque de visibilité sur le niveau réel des compétences en interne, et un process d'évaluation candidats hétérogène selon qui recrute.\n\nJe vends ITS chez Isograd — une plateforme d'évaluation utilisée par des entreprises comparables pour deux usages :\n\n1. **Cartographier les compétences existantes** (techniques, bureautiques) avec des tests calibrés. Vous obtenez en 2 semaines une photo objective de votre population.\n\n2. **Industrialiser le screening candidats** avec des tests automatisés intégrés à votre ATS. Standardise les décisions d'embauche.\n\nL'avantage de prendre 15 minutes maintenant : voir si ça peut vous servir d'argument dans vos premiers chantiers (audit compétences, refonte process recrutement, plan d'embauche, transition Qualiopi…).\n\nDisponible cette semaine ou la suivante ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'annonce : https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mdzJOOG1HSUlzbDNCVlhkZ1FIc2FfTGpzdGlJTFNLMmhlT0tLRHg0RnZfMmpjMmxNOFYwT0xGT0lXOExYaXhBRkR6VGpZYUIzakFpNTNqV2x6Nk9NaEFWZS1B?oc=5"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "La personne nommée (cible directe)",
-        "alternatives": [],
-        "priorite": 1,
-        "raison": "Fenêtre 30j post-prise de poste = haute disposition aux nouveaux outils",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22La+personne+nomm%C3%A9e+%28cible+directe%29%22&currentCompany=SYSTRA",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22SYSTRA%22%20La%20personne%20nomm%C3%A9e%20%28cible%20directe%29"
-      }
-    ]
-  },
-  {
     "id": "sig-2026-11-19-c0ef56e5815c",
-    "date_capture": "2026-12-03",
+    "date_capture": "2026-12-04",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "groupe Systra",
@@ -335,8 +297,46 @@
     ]
   },
   {
+    "id": "sig-2026-11-20-fb43e4586d2b",
+    "date_capture": "2026-12-04",
+    "vertical": "corporate",
+    "sous_segment": "entreprise",
+    "compte": "SYSTRA",
+    "titre": "SYSTRA nomme Vincent Lavaux DRH après une hausse de 58 % de ses effectifs",
+    "description": "SYSTRA nomme Vincent Lavaux DRH après une hausse de 58 % de ses effectifs business-times.fr",
+    "source": "business-times.fr (via Google News)",
+    "source_tier": 2,
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mdzJOOG1HSUlzbDNCVlhkZ1FIc2FfTGpzdGlJTFNLMmhlT0tLRHg0RnZfMmpjMmxNOFYwT0xGT0lXOExYaXhBRkR6VGpZYUIzakFpNTNqV2x6Nk9NaEFWZS1B?oc=5",
+    "signal_type": "nomination_chro",
+    "tier": 1,
+    "score": 90,
+    "produit_match": [
+      "ITS",
+      "Tosa Corporate"
+    ],
+    "owner": null,
+    "action_reco": "Fenêtre prise de poste ~30j : InMail/email à la nouvelle DRH (SYSTRA) — angle outillage évaluation des compétences (ITS + Tosa).",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-11-20",
+    "email_draft": {
+      "subject": "Félicitations pour votre nomination DRH chez SYSTRA",
+      "body": "Bonjour,\n\nFélicitations pour votre prise de poste en tant que DRH chez SYSTRA. Belle étape.\n\nJe me permets de vous écrire car beaucoup de DRH récemment nommés me partagent le même constat dans leurs premières semaines : un manque de visibilité sur le niveau réel des compétences en interne, et un process d'évaluation candidats hétérogène selon qui recrute.\n\nJe vends ITS chez Isograd — une plateforme d'évaluation utilisée par des entreprises comparables pour deux usages :\n\n1. **Cartographier les compétences existantes** (techniques, bureautiques) avec des tests calibrés. Vous obtenez en 2 semaines une photo objective de votre population.\n\n2. **Industrialiser le screening candidats** avec des tests automatisés intégrés à votre ATS. Standardise les décisions d'embauche.\n\nL'avantage de prendre 15 minutes maintenant : voir si ça peut vous servir d'argument dans vos premiers chantiers (audit compétences, refonte process recrutement, plan d'embauche, transition Qualiopi…).\n\nDisponible cette semaine ou la suivante ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'annonce : https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mdzJOOG1HSUlzbDNCVlhkZ1FIc2FfTGpzdGlJTFNLMmhlT0tLRHg0RnZfMmpjMmxNOFYwT0xGT0lXOExYaXhBRkR6VGpZYUIzakFpNTNqV2x6Nk9NaEFWZS1B?oc=5"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "La personne nommée (cible directe)",
+        "alternatives": [],
+        "priorite": 1,
+        "raison": "Fenêtre 30j post-prise de poste = haute disposition aux nouveaux outils",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22La+personne+nomm%C3%A9e+%28cible+directe%29%22&currentCompany=SYSTRA",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22SYSTRA%22%20La%20personne%20nomm%C3%A9e%20%28cible%20directe%29"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-12-03-3187536d57fe",
-    "date_capture": "2026-12-03",
+    "date_capture": "2026-12-04",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "Exclusive",
@@ -399,7 +399,7 @@
   },
   {
     "id": "sig-2026-12-01-765f908d91e8",
-    "date_capture": "2026-12-03",
+    "date_capture": "2026-12-04",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "Reonic",
@@ -462,7 +462,7 @@
   },
   {
     "id": "sig-2026-12-01-80f1c89dff2a",
-    "date_capture": "2026-12-03",
+    "date_capture": "2026-12-04",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "Exclusive",
@@ -520,6 +520,69 @@
         "raison": "Sous-décideur — peut tester l'outil rapidement",
         "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Head+of+Hiring%22+OR+%22Hiring+Manager%22+OR+%22Recruitment+Director%22&currentCompany=Exclusive",
         "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Exclusive%22%20Head%20of%20Hiring%20Hiring%20Manager%20Recruitment%20Director"
+      }
+    ]
+  },
+  {
+    "id": "sig-2026-12-03-5e6e8a6ac812",
+    "date_capture": "2026-12-04",
+    "vertical": "corporate",
+    "sous_segment": "Scale-up / Levée Series B+ (Maddyness)",
+    "compte": "Fundora",
+    "titre": "Fundora lève 10 millions d'euros pour partir à la conquête des investisseurs américains",
+    "description": "L’article Fundora lève 10 millions d&#039;euros pour partir à la conquête des investisseurs américains est apparu en premier sur Maddyness - Le média pour comprendre l&#039;économie de demain .",
+    "source": "Maddyness",
+    "source_tier": 1,
+    "url": "https://www.maddyness.com/2026/12/03/fundora-leve-10-me-et-veut-partir-a-la-conquete-des-investisseurs-americains/",
+    "signal_type": "levee_fonds",
+    "tier": 3,
+    "score": 50,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Source** : https://www.maddyness.com/2026/12/03/fundora-leve-10-me-et-veut-partir-a-la-conquete-des-investisseurs-americains/\n🎯 **Décideur cible** : Chief People Officer / Head of Talent Acquisition / Head of Hiring\n💡 **Angle de valeur** : industrialiser l'évaluation des candidats à scale, standardiser les tests compétences (techniques + soft) sur ITS\n💰 Levée 10.0M EUR (~10.0M€) → Series A late, signal mais startup encore early\n📌 À surveiller — relancer dans 3-6 mois quand ils auront recruté 30+\n🥊 **Concurrents probables** : AssessFirst, Central Test, Codingame, HackerRank, BrightHire (selon profil tech vs sales)\n📅 Date annonce : 2026-12-03",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-12-03",
+    "email_draft": {
+      "subject": "Fundora — votre Series — sur l'évaluation candidats à scale",
+      "body": "Bonjour,\n\nJe viens de voir que Fundora a bouclé une levée de 10.0M EUR (~10.0M€). Bravo pour cette étape.\n\nUne levée à cette taille s'accompagne souvent d'un plan de recrutement ambitieux. Anticiper l'outillage évite la dette technique RH.\n\nChez Isograd, on opère ITS, une plateforme SaaS d'évaluation des compétences techniques utilisée par des scale-ups qui recrutent 50 à 500 personnes par an. Le principe : standardiser le screening technique des candidats (devs, data, ops, sales) avec des tests calibrés, automatisés, et opposables.\n\nTrois cas concrets de clients comparables :\n- Réduction du temps de qualif technique de 45min à 12min par candidat\n- Doublement du taux de présence en entretien final (candidats qualifiés en amont)\n- Standardisation entre les recruteurs (fini les évaluations subjectives selon qui interview)\n\n15 minutes pour vous montrer concrètement la plateforme ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'info : https://www.maddyness.com/2026/12/03/fundora-leve-10-me-et-veut-partir-a-la-conquete-des-investisseurs-americains/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Chief People Officer",
+        "alternatives": [
+          "Head of People",
+          "VP People",
+          "DRH"
+        ],
+        "priorite": 1,
+        "raison": "Décide outils RH stratégiques post-levée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Chief+People+Officer%22+OR+%22Head+of+People%22+OR+%22VP+People%22+OR+%22DRH%22&currentCompany=Fundora",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Fundora%22%20Chief%20People%20Officer%20Head%20of%20People%20VP%20People%20DRH"
+      },
+      {
+        "poste": "Head of Talent Acquisition",
+        "alternatives": [
+          "Talent Acquisition Director",
+          "Head of Recruiting"
+        ],
+        "priorite": 2,
+        "raison": "Opérationnel — gère le plan de recrutement massif",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Head+of+Talent+Acquisition%22+OR+%22Talent+Acquisition+Director%22+OR+%22Head+of+Recruiting%22&currentCompany=Fundora",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Fundora%22%20Head%20of%20Talent%20Acquisition%20Talent%20Acquisition%20Director%20Head%20of%20Recruiting"
+      },
+      {
+        "poste": "Head of Hiring",
+        "alternatives": [
+          "Hiring Manager",
+          "Recruitment Director"
+        ],
+        "priorite": 3,
+        "raison": "Sous-décideur — peut tester l'outil rapidement",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Head+of+Hiring%22+OR+%22Hiring+Manager%22+OR+%22Recruitment+Director%22&currentCompany=Fundora",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Fundora%22%20Head%20of%20Hiring%20Hiring%20Manager%20Recruitment%20Director"
       }
     ]
   }
