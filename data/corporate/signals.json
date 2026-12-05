@@ -1,7 +1,7 @@
 [
   {
     "id": "sig-2026-12-03-3737b0e51720",
-    "date_capture": "2026-12-04",
+    "date_capture": "2026-12-05",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Picnic",
@@ -30,7 +30,7 @@
   },
   {
     "id": "sig-2026-11-12-41ad3be07956",
-    "date_capture": "2026-12-04",
+    "date_capture": "2026-12-05",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "filière du nucléaire",
@@ -59,7 +59,7 @@
   },
   {
     "id": "sig-2026-11-16-4dd497bbc6c1",
-    "date_capture": "2026-12-04",
+    "date_capture": "2026-12-05",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Air France",
@@ -88,7 +88,7 @@
   },
   {
     "id": "sig-2026-12-01-8203ee743300",
-    "date_capture": "2026-12-04",
+    "date_capture": "2026-12-05",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Septeo",
@@ -117,7 +117,7 @@
   },
   {
     "id": "sig-2026-11-16-d8a91263e3dc",
-    "date_capture": "2026-12-04",
+    "date_capture": "2026-12-05",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Renault",
@@ -145,46 +145,8 @@
     "contacts_cibles": []
   },
   {
-    "id": "sig-2026-11-13-f17fb8a51ea9",
-    "date_capture": "2026-12-04",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "Spie CityNetworks",
-    "titre": "Spie CityNetworks nomme une nouvelle DRH issue du groupe",
-    "description": "Spie CityNetworks nomme une nouvelle DRH issue du groupe Le Moniteur",
-    "source": "Le Moniteur (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWmg4VEhRVHJKUE0yeE1yQ25vVnQ1SmVRZWFjSjBROG1pOGE5cWY4dy1ldFEyMUN0MGJkbE1IMF93MVdRTVI5TTFpTHlkS3lUWlNFdVRrcE1IamluNnF6bmxYRlZhRVJOVElXdmFLcEZmT1ZDa3JoRXJINjZob1hPZklyOGowRmpwYmFBLU41UU9WN3BnMDA1dmNhUk5zeTBpaGF4RzhpNHVJMnNXM25vV0dza3NmaGd2MkJ0Y2x6M05HQloxS19UcFV1ZElxQ0JMVUxr?oc=5",
-    "signal_type": "nomination_chro",
-    "tier": 1,
-    "score": 90,
-    "produit_match": [
-      "ITS",
-      "Tosa Corporate"
-    ],
-    "owner": null,
-    "action_reco": "Fenêtre prise de poste ~30j : InMail/email à la nouvelle DRH (Spie CityNetworks) — angle outillage évaluation des compétences (ITS + Tosa).",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-13",
-    "email_draft": {
-      "subject": "Félicitations pour votre nomination DRH chez Spie CityNetworks",
-      "body": "Bonjour,\n\nFélicitations pour votre prise de poste en tant que DRH chez Spie CityNetworks. Belle étape.\n\nJe me permets de vous écrire car beaucoup de DRH récemment nommés me partagent le même constat dans leurs premières semaines : un manque de visibilité sur le niveau réel des compétences en interne, et un process d'évaluation candidats hétérogène selon qui recrute.\n\nJe vends ITS chez Isograd — une plateforme d'évaluation utilisée par des entreprises comparables pour deux usages :\n\n1. **Cartographier les compétences existantes** (techniques, bureautiques) avec des tests calibrés. Vous obtenez en 2 semaines une photo objective de votre population.\n\n2. **Industrialiser le screening candidats** avec des tests automatisés intégrés à votre ATS. Standardise les décisions d'embauche.\n\nL'avantage de prendre 15 minutes maintenant : voir si ça peut vous servir d'argument dans vos premiers chantiers (audit compétences, refonte process recrutement, plan d'embauche, transition Qualiopi…).\n\nDisponible cette semaine ou la suivante ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'annonce : https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWmg4VEhRVHJKUE0yeE1yQ25vVnQ1SmVRZWFjSjBROG1pOGE5cWY4dy1ldFEyMUN0MGJkbE1IMF93MVdRTVI5TTFpTHlkS3lUWlNFdVRrcE1IamluNnF6bmxYRlZhRVJOVElXdmFLcEZmT1ZDa3JoRXJINjZob1hPZklyOGowRmpwYmFBLU41UU9WN3BnMDA1dmNhUk5zeTBpaGF4RzhpNHVJMnNXM25vV0dza3NmaGd2MkJ0Y2x6M05HQloxS19UcFV1ZElxQ0JMVUxr?oc=5"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "La personne nommée (cible directe)",
-        "alternatives": [],
-        "priorite": 1,
-        "raison": "Fenêtre 30j post-prise de poste = haute disposition aux nouveaux outils",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22La+personne+nomm%C3%A9e+%28cible+directe%29%22&currentCompany=Spie+CityNetworks",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Spie%20CityNetworks%22%20La%20personne%20nomm%C3%A9e%20%28cible%20directe%29"
-      }
-    ]
-  },
-  {
     "id": "sig-2026-11-21-825480b38357",
-    "date_capture": "2026-12-04",
+    "date_capture": "2026-12-05",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "MNH",
@@ -222,7 +184,7 @@
   },
   {
     "id": "sig-2026-11-19-4016b8009194",
-    "date_capture": "2026-12-04",
+    "date_capture": "2026-12-05",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Mutuelle Nationale des Hospitaliers",
@@ -260,7 +222,7 @@
   },
   {
     "id": "sig-2026-11-19-c0ef56e5815c",
-    "date_capture": "2026-12-04",
+    "date_capture": "2026-12-05",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "groupe Systra",
@@ -298,7 +260,7 @@
   },
   {
     "id": "sig-2026-11-20-fb43e4586d2b",
-    "date_capture": "2026-12-04",
+    "date_capture": "2026-12-05",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "SYSTRA",
@@ -336,7 +298,7 @@
   },
   {
     "id": "sig-2026-12-03-3187536d57fe",
-    "date_capture": "2026-12-04",
+    "date_capture": "2026-12-05",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "Exclusive",
@@ -399,7 +361,7 @@
   },
   {
     "id": "sig-2026-12-01-765f908d91e8",
-    "date_capture": "2026-12-04",
+    "date_capture": "2026-12-05",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "Reonic",
@@ -462,7 +424,7 @@
   },
   {
     "id": "sig-2026-12-01-80f1c89dff2a",
-    "date_capture": "2026-12-04",
+    "date_capture": "2026-12-05",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "Exclusive",
@@ -525,7 +487,7 @@
   },
   {
     "id": "sig-2026-12-03-5e6e8a6ac812",
-    "date_capture": "2026-12-04",
+    "date_capture": "2026-12-05",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Maddyness)",
     "compte": "Fundora",
