@@ -1,7 +1,7 @@
 [
   {
     "id": "sig-2026-11-27-d07dc349d8c7",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "CTRE EUR EXAMENS FEDERATION EUR ECOLES",
@@ -12,7 +12,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42971/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -64,7 +64,7 @@
   },
   {
     "id": "sig-2026-11-27-b9a7ecc1dd60",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "GOBELINS-CCI PARIS ILE DE FRANCE",
@@ -75,7 +75,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42973/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -127,7 +127,7 @@
   },
   {
     "id": "sig-2026-11-27-2a1f70074b9a",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "INSTITUT SUPERIEUR D'INFORMATIQUE ET DE MANAGEMENT DE L'INFORMATION",
@@ -138,7 +138,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42977/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -190,7 +190,7 @@
   },
   {
     "id": "sig-2026-11-27-f4586a35f005",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EXCELIA GROUP",
@@ -201,7 +201,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42979/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -253,7 +253,7 @@
   },
   {
     "id": "sig-2026-11-27-7d8c16307307",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "GROUPE KEDGE BUSINESS SCHOOL",
@@ -264,7 +264,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42980/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -316,7 +316,7 @@
   },
   {
     "id": "sig-2026-11-27-1d77fddbbfa1",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EFREI PARIS",
@@ -327,7 +327,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42982/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -379,7 +379,7 @@
   },
   {
     "id": "sig-2026-11-27-43f7c1cb0bc0",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "UNIVERSITE D EVRY VAL D ESSONNE",
@@ -390,7 +390,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42987/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -442,7 +442,7 @@
   },
   {
     "id": "sig-2026-11-27-c2ee5fbb458b",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "IMPARARE",
@@ -453,7 +453,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42988/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -505,7 +505,7 @@
   },
   {
     "id": "sig-2026-11-27-86151dd1effc",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "ASSOCIATION INTERNATIONALE POUR LA FORMATION",
@@ -516,7 +516,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42989/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -568,7 +568,7 @@
   },
   {
     "id": "sig-2026-11-27-3abb9eacbd58",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "INSTITUT VATEL",
@@ -579,7 +579,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42991/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -631,7 +631,7 @@
   },
   {
     "id": "sig-2026-11-27-21c28e22a75d",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EXCELIA GROUP",
@@ -642,7 +642,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42992/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -694,7 +694,7 @@
   },
   {
     "id": "sig-2026-11-27-08d4e0ad6ced",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EDUSERVICES",
@@ -705,7 +705,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42997/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -757,7 +757,7 @@
   },
   {
     "id": "sig-2026-11-27-63a59ccbb242",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "ASSOCIATION POUR LA FORMATION AU MANAGEMENT A LA GESTION ET A L'ENTREPRENEURIAT",
@@ -768,7 +768,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/43000/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -820,7 +820,7 @@
   },
   {
     "id": "sig-2026-11-27-a9048468e538",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "CERCLE MAGELLAN",
@@ -831,7 +831,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/43001/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -883,7 +883,7 @@
   },
   {
     "id": "sig-2026-11-27-7308ddf53991",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "COLLEGE DES TALENTS",
@@ -894,7 +894,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/43002/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -946,7 +946,7 @@
   },
   {
     "id": "sig-2026-11-27-3c5b76aaf0ea",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "HSCE",
@@ -957,7 +957,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/43007/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -1009,7 +1009,7 @@
   },
   {
     "id": "sig-2026-11-27-23618ab80312",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "QUEST EDUCATION GROUP",
@@ -1020,7 +1020,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/43008/",
     "signal_type": "rncp_open",
     "tier": 1,
-    "score": 88,
+    "score": 82,
     "produit_match": [
       "ITS"
     ],
@@ -1072,7 +1072,7 @@
   },
   {
     "id": "sig-2026-11-27-fe2e5221e55c",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "CCI FRANCE",
@@ -1082,8 +1082,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rs/7873/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 83,
+    "tier": 2,
+    "score": 77,
     "produit_match": [
       "ITS"
     ],
@@ -1135,7 +1135,7 @@
   },
   {
     "id": "sig-2026-11-27-9bbde5127f28",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "NORWAY PRODUCTION",
@@ -1145,8 +1145,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rs/7874/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 83,
+    "tier": 2,
+    "score": 77,
     "produit_match": [
       "ITS"
     ],
@@ -1198,7 +1198,7 @@
   },
   {
     "id": "sig-2026-11-27-c6aa4d52908e",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "CERTIF PRO",
@@ -1208,8 +1208,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rs/7886/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 83,
+    "tier": 2,
+    "score": 77,
     "produit_match": [
       "ITS"
     ],
@@ -1261,7 +1261,7 @@
   },
   {
     "id": "sig-2026-11-27-457548669ff8",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "CLOSER EVOLUTION",
@@ -1271,8 +1271,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rs/7890/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 83,
+    "tier": 2,
+    "score": 77,
     "produit_match": [
       "ITS"
     ],
@@ -1324,7 +1324,7 @@
   },
   {
     "id": "sig-2026-11-27-d5743be4ca5c",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "DIGIT FORMATIONS",
@@ -1334,8 +1334,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rs/7900/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 83,
+    "tier": 2,
+    "score": 77,
     "produit_match": [
       "ITS"
     ],
@@ -1387,7 +1387,7 @@
   },
   {
     "id": "sig-2026-11-27-3a638ef1d7d3",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 7",
     "compte": "UNIVERSITE DE MONTPELLIER",
@@ -1398,7 +1398,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42974/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 72,
+    "score": 66,
     "produit_match": [
       "ITS"
     ],
@@ -1450,7 +1450,7 @@
   },
   {
     "id": "sig-2026-11-27-2b14cb167af7",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 7",
     "compte": "INSTITUT TECHNOLOGIES ET COMMUNICATION",
@@ -1461,7 +1461,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42978/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 72,
+    "score": 66,
     "produit_match": [
       "ITS"
     ],
@@ -1513,7 +1513,7 @@
   },
   {
     "id": "sig-2026-11-27-363c2f0bc167",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 6",
     "compte": "ALLIANCE COACHS",
@@ -1524,7 +1524,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42983/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 72,
+    "score": 66,
     "produit_match": [
       "ITS"
     ],
@@ -1576,7 +1576,7 @@
   },
   {
     "id": "sig-2026-11-27-05a1fd6dc7da",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 6",
     "compte": "INSTITUT FORMAT CREDIT AGRICOLE MUTUEL",
@@ -1587,7 +1587,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42994/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 72,
+    "score": 66,
     "produit_match": [
       "ITS"
     ],
@@ -1639,7 +1639,7 @@
   },
   {
     "id": "sig-2026-11-27-c9710537ebfe",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 7",
     "compte": "CCIT DE L ALLIER",
@@ -1650,7 +1650,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42996/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 72,
+    "score": 66,
     "produit_match": [
       "ITS"
     ],
@@ -1702,7 +1702,7 @@
   },
   {
     "id": "sig-2026-11-27-833ac8162901",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 4",
     "compte": "LA CITE DES FORMATIONS",
@@ -1713,7 +1713,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42968/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -1765,7 +1765,7 @@
   },
   {
     "id": "sig-2026-11-27-faa682fc54f2",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 4",
     "compte": "CROIX ROUGE FRANCAISE",
@@ -1776,7 +1776,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42970/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -1828,7 +1828,7 @@
   },
   {
     "id": "sig-2026-11-27-fe3df5a32ed9",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 5",
     "compte": "FEDERATION FRANCAISE FOOTBALL - FFF",
@@ -1839,7 +1839,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42984/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -1891,7 +1891,7 @@
   },
   {
     "id": "sig-2026-11-27-d1b3be1d2d34",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 3",
     "compte": "CROIX ROUGE FRANCAISE",
@@ -1902,7 +1902,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42990/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -1954,7 +1954,7 @@
   },
   {
     "id": "sig-2026-11-27-2d6db7a4100d",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 5",
     "compte": "FORMATION DIAGNOSTIC TECHNIQUE IMMOBILIER",
@@ -1965,7 +1965,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/42998/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2017,7 +2017,7 @@
   },
   {
     "id": "sig-2026-11-27-09934e1eb6ee",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 3",
     "compte": "UNION INTER SECTEURS PAPIERS CARTONS POUR LE DIALOGUE INGENIERIE",
@@ -2028,7 +2028,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/43003/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2080,7 +2080,7 @@
   },
   {
     "id": "sig-2026-11-27-c566930896f8",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 5",
     "compte": "UNION INTER SECTEURS PAPIERS CARTONS POUR LE DIALOGUE INGENIERIE",
@@ -2091,7 +2091,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/43004/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2143,7 +2143,7 @@
   },
   {
     "id": "sig-2026-11-27-e310e7cb5424",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 4",
     "compte": "UNION INTER SECTEURS PAPIERS CARTONS POUR LE DIALOGUE INGENIERIE",
@@ -2154,7 +2154,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/43005/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2206,7 +2206,7 @@
   },
   {
     "id": "sig-2026-11-27-c69d23bd8b33",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 3",
     "compte": "UNION INTER SECTEURS PAPIERS CARTONS POUR LE DIALOGUE INGENIERIE",
@@ -2217,7 +2217,7 @@
     "url": "https://www.francecompetences.fr/recherche/rncp/43006/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2269,7 +2269,7 @@
   },
   {
     "id": "sig-2026-11-27-8def3c555caa",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "INSTITUT SUPERIEUR DES TECHNOLOGIES DE LA FORMATION",
@@ -2280,7 +2280,7 @@
     "url": "https://www.francecompetences.fr/recherche/rs/7871/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2332,7 +2332,7 @@
   },
   {
     "id": "sig-2026-11-27-6f5d9c4df56c",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "CETERI",
@@ -2343,7 +2343,7 @@
     "url": "https://www.francecompetences.fr/recherche/rs/7878/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2395,7 +2395,7 @@
   },
   {
     "id": "sig-2026-11-27-18f606af9206",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "CENTRE INTERNATIONAL DU COACH",
@@ -2406,7 +2406,7 @@
     "url": "https://www.francecompetences.fr/recherche/rs/7879/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2458,7 +2458,7 @@
   },
   {
     "id": "sig-2026-11-27-dbd9b12adcea",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "SCIROS",
@@ -2469,7 +2469,7 @@
     "url": "https://www.francecompetences.fr/recherche/rs/7880/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2521,7 +2521,7 @@
   },
   {
     "id": "sig-2026-11-27-f8b0251bdb4f",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "ECSPLICITE",
@@ -2532,7 +2532,7 @@
     "url": "https://www.francecompetences.fr/recherche/rs/7881/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2584,7 +2584,7 @@
   },
   {
     "id": "sig-2026-11-27-059e13ef5b1a",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "ECSPLICITE",
@@ -2595,7 +2595,7 @@
     "url": "https://www.francecompetences.fr/recherche/rs/7882/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2647,7 +2647,7 @@
   },
   {
     "id": "sig-2026-11-27-a01f5ccf3cd4",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "DRONESTUDIO",
@@ -2658,7 +2658,7 @@
     "url": "https://www.francecompetences.fr/recherche/rs/7883/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2710,7 +2710,7 @@
   },
   {
     "id": "sig-2026-11-27-384c82942d08",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "ECSPLICITE",
@@ -2721,7 +2721,7 @@
     "url": "https://www.francecompetences.fr/recherche/rs/7884/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2773,7 +2773,7 @@
   },
   {
     "id": "sig-2026-11-27-da17cc2b410f",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "OCAPIAT",
@@ -2784,7 +2784,7 @@
     "url": "https://www.francecompetences.fr/recherche/rs/7885/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2836,7 +2836,7 @@
   },
   {
     "id": "sig-2026-11-27-070be64ba6f2",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "SASU MENDES",
@@ -2847,7 +2847,7 @@
     "url": "https://www.francecompetences.fr/recherche/rs/7887/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2899,7 +2899,7 @@
   },
   {
     "id": "sig-2026-11-27-7eb1ab29b404",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "ACTIONS PERSPECTIVES ET COMPETENCES",
@@ -2910,7 +2910,7 @@
     "url": "https://www.francecompetences.fr/recherche/rs/7888/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -2962,7 +2962,7 @@
   },
   {
     "id": "sig-2026-11-27-9be2118e68bd",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "ECSPLICITE",
@@ -2973,7 +2973,7 @@
     "url": "https://www.francecompetences.fr/recherche/rs/7891/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -3025,7 +3025,7 @@
   },
   {
     "id": "sig-2026-11-27-2137a342c822",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "OBJECTIF CHROME",
@@ -3036,7 +3036,7 @@
     "url": "https://www.francecompetences.fr/recherche/rs/7893/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],
@@ -3088,7 +3088,7 @@
   },
   {
     "id": "sig-2026-11-27-8e700e0910aa",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "DMDRONE",
@@ -3099,7 +3099,7 @@
     "url": "https://www.francecompetences.fr/recherche/rs/7895/",
     "signal_type": "rncp_open",
     "tier": 2,
-    "score": 67,
+    "score": 61,
     "produit_match": [
       "ITS"
     ],

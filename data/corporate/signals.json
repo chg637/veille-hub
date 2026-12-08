@@ -1,7 +1,7 @@
 [
   {
     "id": "sig-2026-12-03-3737b0e51720",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Picnic",
@@ -30,7 +30,7 @@
   },
   {
     "id": "sig-2026-11-12-41ad3be07956",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "filière du nucléaire",
@@ -59,7 +59,7 @@
   },
   {
     "id": "sig-2026-11-16-4dd497bbc6c1",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Air France",
@@ -88,7 +88,7 @@
   },
   {
     "id": "sig-2026-12-01-8203ee743300",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Septeo",
@@ -117,7 +117,7 @@
   },
   {
     "id": "sig-2026-11-16-d8a91263e3dc",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Renault",
@@ -145,46 +145,8 @@
     "contacts_cibles": []
   },
   {
-    "id": "sig-2026-11-21-825480b38357",
-    "date_capture": "2026-12-07",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "MNH",
-    "titre": "La MNH nomme Wassila Kriche DRH pour préparer la réforme de la PSC",
-    "description": "La MNH nomme Wassila Kriche DRH pour préparer la réforme de la PSC business-times.fr",
-    "source": "business-times.fr (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaVXRCdllMUXRfTVNhWUpBWFdWLUlKWUtjT0VyR2R1WFdVSFpHQmlJMzNzNl9KWVFTUFk2VXVPb0tCQjR1MjFHUVlWakdWcVEzT196Wk1MZTFzNHhDSUZFem1tQmRYemI3SE5nUGpR?oc=5",
-    "signal_type": "nomination_chro",
-    "tier": 1,
-    "score": 90,
-    "produit_match": [
-      "ITS",
-      "Tosa Corporate"
-    ],
-    "owner": null,
-    "action_reco": "Fenêtre prise de poste ~30j : InMail/email à la nouvelle DRH (MNH) — angle outillage évaluation des compétences (ITS + Tosa).",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-21",
-    "email_draft": {
-      "subject": "Félicitations pour votre nomination DRH chez MNH",
-      "body": "Bonjour,\n\nFélicitations pour votre prise de poste en tant que DRH chez MNH. Belle étape.\n\nJe me permets de vous écrire car beaucoup de DRH récemment nommés me partagent le même constat dans leurs premières semaines : un manque de visibilité sur le niveau réel des compétences en interne, et un process d'évaluation candidats hétérogène selon qui recrute.\n\nJe vends ITS chez Isograd — une plateforme d'évaluation utilisée par des entreprises comparables pour deux usages :\n\n1. **Cartographier les compétences existantes** (techniques, bureautiques) avec des tests calibrés. Vous obtenez en 2 semaines une photo objective de votre population.\n\n2. **Industrialiser le screening candidats** avec des tests automatisés intégrés à votre ATS. Standardise les décisions d'embauche.\n\nL'avantage de prendre 15 minutes maintenant : voir si ça peut vous servir d'argument dans vos premiers chantiers (audit compétences, refonte process recrutement, plan d'embauche, transition Qualiopi…).\n\nDisponible cette semaine ou la suivante ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'annonce : https://news.google.com/rss/articles/CBMibkFVX3lxTFBaVXRCdllMUXRfTVNhWUpBWFdWLUlKWUtjT0VyR2R1WFdVSFpHQmlJMzNzNl9KWVFTUFk2VXVPb0tCQjR1MjFHUVlWakdWcVEzT196Wk1MZTFzNHhDSUZFem1tQmRYemI3SE5nUGpR?oc=5"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "La personne nommée (cible directe)",
-        "alternatives": [],
-        "priorite": 1,
-        "raison": "Fenêtre 30j post-prise de poste = haute disposition aux nouveaux outils",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22La+personne+nomm%C3%A9e+%28cible+directe%29%22&currentCompany=MNH",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22MNH%22%20La%20personne%20nomm%C3%A9e%20%28cible%20directe%29"
-      }
-    ]
-  },
-  {
     "id": "sig-2026-11-19-c0ef56e5815c",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "groupe Systra",
@@ -221,8 +183,46 @@
     ]
   },
   {
+    "id": "sig-2026-11-21-825480b38357",
+    "date_capture": "2026-12-08",
+    "vertical": "corporate",
+    "sous_segment": "entreprise",
+    "compte": "MNH",
+    "titre": "La MNH nomme Wassila Kriche DRH pour préparer la réforme de la PSC",
+    "description": "La MNH nomme Wassila Kriche DRH pour préparer la réforme de la PSC business-times.fr",
+    "source": "business-times.fr (via Google News)",
+    "source_tier": 2,
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaVXRCdllMUXRfTVNhWUpBWFdWLUlKWUtjT0VyR2R1WFdVSFpHQmlJMzNzNl9KWVFTUFk2VXVPb0tCQjR1MjFHUVlWakdWcVEzT196Wk1MZTFzNHhDSUZFem1tQmRYemI3SE5nUGpR?oc=5",
+    "signal_type": "nomination_chro",
+    "tier": 1,
+    "score": 90,
+    "produit_match": [
+      "ITS",
+      "Tosa Corporate"
+    ],
+    "owner": null,
+    "action_reco": "Fenêtre prise de poste ~30j : InMail/email à la nouvelle DRH (MNH) — angle outillage évaluation des compétences (ITS + Tosa).",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-11-21",
+    "email_draft": {
+      "subject": "Félicitations pour votre nomination DRH chez MNH",
+      "body": "Bonjour,\n\nFélicitations pour votre prise de poste en tant que DRH chez MNH. Belle étape.\n\nJe me permets de vous écrire car beaucoup de DRH récemment nommés me partagent le même constat dans leurs premières semaines : un manque de visibilité sur le niveau réel des compétences en interne, et un process d'évaluation candidats hétérogène selon qui recrute.\n\nJe vends ITS chez Isograd — une plateforme d'évaluation utilisée par des entreprises comparables pour deux usages :\n\n1. **Cartographier les compétences existantes** (techniques, bureautiques) avec des tests calibrés. Vous obtenez en 2 semaines une photo objective de votre population.\n\n2. **Industrialiser le screening candidats** avec des tests automatisés intégrés à votre ATS. Standardise les décisions d'embauche.\n\nL'avantage de prendre 15 minutes maintenant : voir si ça peut vous servir d'argument dans vos premiers chantiers (audit compétences, refonte process recrutement, plan d'embauche, transition Qualiopi…).\n\nDisponible cette semaine ou la suivante ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'annonce : https://news.google.com/rss/articles/CBMibkFVX3lxTFBaVXRCdllMUXRfTVNhWUpBWFdWLUlKWUtjT0VyR2R1WFdVSFpHQmlJMzNzNl9KWVFTUFk2VXVPb0tCQjR1MjFHUVlWakdWcVEzT196Wk1MZTFzNHhDSUZFem1tQmRYemI3SE5nUGpR?oc=5"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "La personne nommée (cible directe)",
+        "alternatives": [],
+        "priorite": 1,
+        "raison": "Fenêtre 30j post-prise de poste = haute disposition aux nouveaux outils",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22La+personne+nomm%C3%A9e+%28cible+directe%29%22&currentCompany=MNH",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22MNH%22%20La%20personne%20nomm%C3%A9e%20%28cible%20directe%29"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-11-20-fb43e4586d2b",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "SYSTRA",
@@ -259,8 +259,71 @@
     ]
   },
   {
+    "id": "sig-2026-12-08-212c33a2a890",
+    "date_capture": "2026-12-08",
+    "vertical": "corporate",
+    "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
+    "compte": "White Circle",
+    "titre": "AI safety startup White Circle raises $60m at $500m valuation",
+    "description": "",
+    "source": "Sifted",
+    "source_tier": 1,
+    "url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
+    "signal_type": "levee_fonds",
+    "tier": 1,
+    "score": 80,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Source** : https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/\n🎯 **Décideur cible** : Chief People Officer / Head of Talent Acquisition / Head of Hiring\n💡 **Angle de valeur** : industrialiser l'évaluation des candidats à scale, standardiser les tests compétences (techniques + soft) sur ITS\n💰 Levée 60.0M USD (~55.2M€) → scale-up confirmé, plan de recrutement massif sur 12 mois\n🔥 PRIORITÉ — fenêtre 30j (avant que les RH s'organisent)\n🥊 **Concurrents probables** : AssessFirst, Central Test, Codingame, HackerRank, BrightHire (selon profil tech vs sales)\n📅 Date annonce : 2026-12-08",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-12-08",
+    "email_draft": {
+      "subject": "White Circle — votre Series — sur l'évaluation candidats à scale",
+      "body": "Bonjour,\n\nJe viens de voir que White Circle a bouclé une levée de 60.0M USD (~55.2M€). Bravo pour cette étape.\n\nSur les 12 prochains mois, vous allez probablement recruter 100+ profils. C'est exactement le moment où la qualité du process d'évaluation devient un goulot d'étranglement.\n\nChez Isograd, on opère ITS, une plateforme SaaS d'évaluation des compétences techniques utilisée par des scale-ups qui recrutent 50 à 500 personnes par an. Le principe : standardiser le screening technique des candidats (devs, data, ops, sales) avec des tests calibrés, automatisés, et opposables.\n\nTrois cas concrets de clients comparables :\n- Réduction du temps de qualif technique de 45min à 12min par candidat\n- Doublement du taux de présence en entretien final (candidats qualifiés en amont)\n- Standardisation entre les recruteurs (fini les évaluations subjectives selon qui interview)\n\n15 minutes pour vous montrer concrètement la plateforme ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'info : https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Chief People Officer",
+        "alternatives": [
+          "Head of People",
+          "VP People",
+          "DRH"
+        ],
+        "priorite": 1,
+        "raison": "Décide outils RH stratégiques post-levée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Chief+People+Officer%22+OR+%22Head+of+People%22+OR+%22VP+People%22+OR+%22DRH%22&currentCompany=White+Circle",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22White%20Circle%22%20Chief%20People%20Officer%20Head%20of%20People%20VP%20People%20DRH"
+      },
+      {
+        "poste": "Head of Talent Acquisition",
+        "alternatives": [
+          "Talent Acquisition Director",
+          "Head of Recruiting"
+        ],
+        "priorite": 2,
+        "raison": "Opérationnel — gère le plan de recrutement massif",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Head+of+Talent+Acquisition%22+OR+%22Talent+Acquisition+Director%22+OR+%22Head+of+Recruiting%22&currentCompany=White+Circle",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22White%20Circle%22%20Head%20of%20Talent%20Acquisition%20Talent%20Acquisition%20Director%20Head%20of%20Recruiting"
+      },
+      {
+        "poste": "Head of Hiring",
+        "alternatives": [
+          "Hiring Manager",
+          "Recruitment Director"
+        ],
+        "priorite": 3,
+        "raison": "Sous-décideur — peut tester l'outil rapidement",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Head+of+Hiring%22+OR+%22Hiring+Manager%22+OR+%22Recruitment+Director%22&currentCompany=White+Circle",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22White%20Circle%22%20Head%20of%20Hiring%20Hiring%20Manager%20Recruitment%20Director"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-12-07-2cf5062c314b",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "Viktor",
@@ -323,7 +386,7 @@
   },
   {
     "id": "sig-2026-12-03-3187536d57fe",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "Exclusive",
@@ -381,6 +444,69 @@
         "raison": "Sous-décideur — peut tester l'outil rapidement",
         "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Head+of+Hiring%22+OR+%22Hiring+Manager%22+OR+%22Recruitment+Director%22&currentCompany=Exclusive",
         "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Exclusive%22%20Head%20of%20Hiring%20Hiring%20Manager%20Recruitment%20Director"
+      }
+    ]
+  },
+  {
+    "id": "sig-2026-12-08-789881528aa0",
+    "date_capture": "2026-12-08",
+    "vertical": "corporate",
+    "sous_segment": "Scale-up / Levée Series B+ (Maddyness)",
+    "compte": "Dotfile",
+    "titre": "Dotfile lève 12 millions de dollars pour automatiser la conformité grâce à l’IA",
+    "description": "L’article Dotfile lève 12 millions de dollars pour automatiser la conformité grâce à l’IA est apparu en premier sur Maddyness - Le média pour comprendre l&#039;économie de demain .",
+    "source": "Maddyness",
+    "source_tier": 1,
+    "url": "https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/",
+    "signal_type": "levee_fonds",
+    "tier": 3,
+    "score": 50,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Source** : https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/\n🎯 **Décideur cible** : Chief People Officer / Head of Talent Acquisition / Head of Hiring\n💡 **Angle de valeur** : industrialiser l'évaluation des candidats à scale, standardiser les tests compétences (techniques + soft) sur ITS\n💰 Levée 12.0M USD (~11.0M€) → Series A late, signal mais startup encore early\n📌 À surveiller — relancer dans 3-6 mois quand ils auront recruté 30+\n🥊 **Concurrents probables** : AssessFirst, Central Test, Codingame, HackerRank, BrightHire (selon profil tech vs sales)\n📅 Date annonce : 2026-12-08",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-12-08",
+    "email_draft": {
+      "subject": "Dotfile — votre Series — sur l'évaluation candidats à scale",
+      "body": "Bonjour,\n\nJe viens de voir que Dotfile a bouclé une levée de 12.0M USD (~11.0M€). Bravo pour cette étape.\n\nUne levée à cette taille s'accompagne souvent d'un plan de recrutement ambitieux. Anticiper l'outillage évite la dette technique RH.\n\nChez Isograd, on opère ITS, une plateforme SaaS d'évaluation des compétences techniques utilisée par des scale-ups qui recrutent 50 à 500 personnes par an. Le principe : standardiser le screening technique des candidats (devs, data, ops, sales) avec des tests calibrés, automatisés, et opposables.\n\nTrois cas concrets de clients comparables :\n- Réduction du temps de qualif technique de 45min à 12min par candidat\n- Doublement du taux de présence en entretien final (candidats qualifiés en amont)\n- Standardisation entre les recruteurs (fini les évaluations subjectives selon qui interview)\n\n15 minutes pour vous montrer concrètement la plateforme ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'info : https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Chief People Officer",
+        "alternatives": [
+          "Head of People",
+          "VP People",
+          "DRH"
+        ],
+        "priorite": 1,
+        "raison": "Décide outils RH stratégiques post-levée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Chief+People+Officer%22+OR+%22Head+of+People%22+OR+%22VP+People%22+OR+%22DRH%22&currentCompany=Dotfile",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Dotfile%22%20Chief%20People%20Officer%20Head%20of%20People%20VP%20People%20DRH"
+      },
+      {
+        "poste": "Head of Talent Acquisition",
+        "alternatives": [
+          "Talent Acquisition Director",
+          "Head of Recruiting"
+        ],
+        "priorite": 2,
+        "raison": "Opérationnel — gère le plan de recrutement massif",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Head+of+Talent+Acquisition%22+OR+%22Talent+Acquisition+Director%22+OR+%22Head+of+Recruiting%22&currentCompany=Dotfile",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Dotfile%22%20Head%20of%20Talent%20Acquisition%20Talent%20Acquisition%20Director%20Head%20of%20Recruiting"
+      },
+      {
+        "poste": "Head of Hiring",
+        "alternatives": [
+          "Hiring Manager",
+          "Recruitment Director"
+        ],
+        "priorite": 3,
+        "raison": "Sous-décideur — peut tester l'outil rapidement",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Head+of+Hiring%22+OR+%22Hiring+Manager%22+OR+%22Recruitment+Director%22&currentCompany=Dotfile",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Dotfile%22%20Head%20of%20Hiring%20Hiring%20Manager%20Recruitment%20Director"
       }
     ]
   }

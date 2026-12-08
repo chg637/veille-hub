@@ -1,59 +1,7 @@
 [
   {
-    "id": "sig-2026-11-30-4423faf5baf9",
-    "date_capture": "2026-12-07",
-    "vertical": "ao",
-    "sous_segment": "Marché public Collectivité",
-    "compte": "Ecole Régionale d'Administration Publique asbl",
-    "titre": "DEVELOPPEMENT DE PROGRAMMES ET DE MODULES D’APPRENTISSAGE EN E-LEARNING DANS LES THEMATIQUES DES MARCHES PUBLICS ET DE L’ORGANISATION FINANCIERE DES ADMINISTRATIONS COMMUNALES ET DES CPAS BRUXELLOIS",
-    "description": "[CPV 72212190] Voorwerp van de diensten van de opdracht: ONTWIKKELING VAN E-LEARNINGOPLEIDINGSPROGRAMMA’S EN -MODULES OVER OVERHEIDSOPDRACHTEN EN DE FINANCIËLE ORGANISATIE VAN DE BRUSSELSE GEMEENTEBESTUREN EN OCMW’S.  De overheidsopdracht is opgedeeld in percelen. De inschrijvers kunnen naar keuze een offerte indienen voor één of meerdere percelen.   Alle percelen van deze opdracht hebben betrekking op de uitwer",
-    "source": "BOSA (via Radar AO)",
-    "source_tier": 2,
-    "url": "https://www.publicprocurement.be/publication-workspaces/097d96ea-31ca-495a-947b-e94be11b7394/general",
-    "signal_type": "ao_publie",
-    "tier": 1,
-    "score": 90,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Récupérer le DCE complet** sur https://www.publicprocurement.be/publication-workspaces/097d96ea-31ca-495a-947b-e94be11b7394/general\n🎯 **Décideur cible** : DRH + Direction Numérique + RAQ Qualiopi (rechercher CNFPT territorial si volet formation)\n💡 **Angle de valeur** : ITS comme back-end éval intégrable à votre SI : banque de questions paramétrable, exports complets, multi-rôles candidat/admin/OF\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS : prestataires SIRH territoriaux, plateformes internes maison, Sphinx, EvalandGo\n⏰ Deadline : 2026-12-14 → calculer J-jours et caler les ressources dès maintenant.",
-    "deadline_action": "2026-12-14",
-    "status": "new",
-    "date_publication": "2026-11-30",
-    "email_draft": {
-      "subject": "AO Ecole Régionale d'Administration Publique asbl — ISOGRAD souhaite candidater",
-      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"DEVELOPPEMENT DE PROGRAMMES ET DE MODULES D’APPRENTISSAGE EN E-LEARNING DANS LES THEMATIQUES DES MARCHES PUBLICS ET DE L’ORGANISATION FINANCIERE DES ADMINISTRATIONS COMMUNALES ET DES CPAS BRUXELLOIS\"\nDeadline : 2026-12-14\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://www.publicprocurement.be/publication-workspaces/097d96ea-31ca-495a-947b-e94be11b7394/general"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Acheteur public référencé sur l'AO",
-        "alternatives": [
-          "RAQ",
-          "Responsable des achats"
-        ],
-        "priorite": 1,
-        "raison": "Référent direct de la consultation",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=Ecole+R%C3%A9gionale+d%27Administration+Publique+asbl",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Ecole%20R%C3%A9gionale%20d%27Administration%20Publique%20asbl%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
-      },
-      {
-        "poste": "Décideur métier (variable selon segment)",
-        "alternatives": [
-          "Direction des examens (ESR)",
-          "Direction des soins (FPH)",
-          "DRH (Collectivité)"
-        ],
-        "priorite": 2,
-        "raison": "Sponsorise le besoin métier en amont",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=Ecole+R%C3%A9gionale+d%27Administration+Publique+asbl",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Ecole%20R%C3%A9gionale%20d%27Administration%20Publique%20asbl%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
-      }
-    ]
-  },
-  {
     "id": "sig-2026-05-19-c8342a26e939",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Université Paris-Saclay",
@@ -105,7 +53,7 @@
   },
   {
     "id": "sig-2026-05-11-64ab3dd75a34",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "NEOMA Business School (Reims)",
@@ -157,7 +105,7 @@
   },
   {
     "id": "sig-2026-11-27-6e9d94cfdfce",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Etablissement public territorial Grand Paris Grand Est",
@@ -209,7 +157,7 @@
   },
   {
     "id": "sig-2026-12-07-4fccc4bcef2b",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Gemeente Velsen",
@@ -261,7 +209,7 @@
   },
   {
     "id": "sig-2026-11-25-686f491fcfbb",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "KEDGE BUSINESS SCHOOL",
@@ -312,8 +260,60 @@
     ]
   },
   {
+    "id": "sig-2026-11-30-4423faf5baf9",
+    "date_capture": "2026-12-08",
+    "vertical": "ao",
+    "sous_segment": "Marché public Collectivité",
+    "compte": "Ecole Régionale d'Administration Publique asbl",
+    "titre": "DEVELOPPEMENT DE PROGRAMMES ET DE MODULES D’APPRENTISSAGE EN E-LEARNING DANS LES THEMATIQUES DES MARCHES PUBLICS ET DE L’ORGANISATION FINANCIERE DES ADMINISTRATIONS COMMUNALES ET DES CPAS BRUXELLOIS",
+    "description": "[CPV 72212190] Voorwerp van de diensten van de opdracht: ONTWIKKELING VAN E-LEARNINGOPLEIDINGSPROGRAMMA’S EN -MODULES OVER OVERHEIDSOPDRACHTEN EN DE FINANCIËLE ORGANISATIE VAN DE BRUSSELSE GEMEENTEBESTUREN EN OCMW’S.  De overheidsopdracht is opgedeeld in percelen. De inschrijvers kunnen naar keuze een offerte indienen voor één of meerdere percelen.   Alle percelen van deze opdracht hebben betrekking op de uitwer",
+    "source": "BOSA (via Radar AO)",
+    "source_tier": 2,
+    "url": "https://www.publicprocurement.be/publication-workspaces/097d96ea-31ca-495a-947b-e94be11b7394/general",
+    "signal_type": "ao_publie",
+    "tier": 2,
+    "score": 75,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Récupérer le DCE complet** sur https://www.publicprocurement.be/publication-workspaces/097d96ea-31ca-495a-947b-e94be11b7394/general\n🎯 **Décideur cible** : DRH + Direction Numérique + RAQ Qualiopi (rechercher CNFPT territorial si volet formation)\n💡 **Angle de valeur** : ITS comme back-end éval intégrable à votre SI : banque de questions paramétrable, exports complets, multi-rôles candidat/admin/OF\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS : prestataires SIRH territoriaux, plateformes internes maison, Sphinx, EvalandGo\n⏰ Deadline : 2026-12-14 → calculer J-jours et caler les ressources dès maintenant.",
+    "deadline_action": "2026-12-14",
+    "status": "new",
+    "date_publication": "2026-11-30",
+    "email_draft": {
+      "subject": "AO Ecole Régionale d'Administration Publique asbl — ISOGRAD souhaite candidater",
+      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"DEVELOPPEMENT DE PROGRAMMES ET DE MODULES D’APPRENTISSAGE EN E-LEARNING DANS LES THEMATIQUES DES MARCHES PUBLICS ET DE L’ORGANISATION FINANCIERE DES ADMINISTRATIONS COMMUNALES ET DES CPAS BRUXELLOIS\"\nDeadline : 2026-12-14\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://www.publicprocurement.be/publication-workspaces/097d96ea-31ca-495a-947b-e94be11b7394/general"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Acheteur public référencé sur l'AO",
+        "alternatives": [
+          "RAQ",
+          "Responsable des achats"
+        ],
+        "priorite": 1,
+        "raison": "Référent direct de la consultation",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=Ecole+R%C3%A9gionale+d%27Administration+Publique+asbl",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Ecole%20R%C3%A9gionale%20d%27Administration%20Publique%20asbl%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
+      },
+      {
+        "poste": "Décideur métier (variable selon segment)",
+        "alternatives": [
+          "Direction des examens (ESR)",
+          "Direction des soins (FPH)",
+          "DRH (Collectivité)"
+        ],
+        "priorite": 2,
+        "raison": "Sponsorise le besoin métier en amont",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=Ecole+R%C3%A9gionale+d%27Administration+Publique+asbl",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Ecole%20R%C3%A9gionale%20d%27Administration%20Publique%20asbl%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-12-03-178fc5f8aa9e",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Centrale d'achat Groupe MC-CM asbl",
@@ -365,7 +365,7 @@
   },
   {
     "id": "sig-2026-12-03-8e4bacb017c6",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Centrale d'achat Groupe MC-CM asbl",
@@ -417,7 +417,7 @@
   },
   {
     "id": "sig-2026-11-29-9d0147bd432d",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public OPCO",
     "compte": "OPCO 2i - Direction Appui aux branches et action prospective",
@@ -469,7 +469,7 @@
   },
   {
     "id": "sig-2026-11-19-ea5342ba2024",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "CA PAU BEARN PYRENEES",
@@ -521,7 +521,7 @@
   },
   {
     "id": "sig-2026-11-26-6318ae0cbd48",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "INASEP",
@@ -573,7 +573,7 @@
   },
   {
     "id": "sig-2026-12-03-392362d1d2af",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "SNCB",
@@ -625,7 +625,7 @@
   },
   {
     "id": "sig-2026-11-24-9c6bdc771e98",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Universiteit Gent",
@@ -677,7 +677,7 @@
   },
   {
     "id": "sig-2026-11-06-3b916fffd504",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "VISTA college",
@@ -728,8 +728,60 @@
     ]
   },
   {
+    "id": "sig-2026-12-08-64827ac550da",
+    "date_capture": "2026-12-08",
+    "vertical": "ao",
+    "sous_segment": "Marché public — secteur à qualifier",
+    "compte": "EPLEFPA Besançon",
+    "titre": "Conception et développement d'une solution de simulation pédagogique de centre de sciage permettant de reproduire les principales fonctions associées au Canter et à la scie de reprise ou déligneuse",
+    "description": "Conception et développement d'une solution de simulation pédagogique de centre de sciage permettant de reproduire les principales fonctions associées au Canter et à la scie de reprise ou déligneuse. Descripteurs : Logiciel.",
+    "source": "BOAMP (API directe)",
+    "source_tier": 1,
+    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118084",
+    "signal_type": "ao_publie",
+    "tier": 2,
+    "score": 68,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Récupérer le DCE complet** sur https://www.boamp.fr/pages/avis/?q=idweb:26-118084\n🎯 **Décideur cible** : À enrichir via LinkedIn Sales Nav + site officiel de l'acheteur\n💡 **Angle de valeur** : ITS : plateforme d'hébergement d'examens (tests recrutement, contrôles, certifications internes) avec correction auto et reporting\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS à mapper via questions de cadrage : Explorance, EvaluationKIT, Sphinx, EvalandGo, ExamSoft, plateformes internes\n⏰ Deadline : 2027-01-15 → calculer J-jours et caler les ressources dès maintenant.",
+    "deadline_action": "2027-01-15",
+    "status": "new",
+    "date_publication": "2026-12-08",
+    "email_draft": {
+      "subject": "AO EPLEFPA Besançon — ISOGRAD souhaite candidater",
+      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"Conception et développement d'une solution de simulation pédagogique de centre de sciage permettant de reproduire les principales fonctions associées au Canter et à la scie de reprise ou déligneuse\"\nDeadline : 2027-01-15\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://www.boamp.fr/pages/avis/?q=idweb:26-118084"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Acheteur public référencé sur l'AO",
+        "alternatives": [
+          "RAQ",
+          "Responsable des achats"
+        ],
+        "priorite": 1,
+        "raison": "Référent direct de la consultation",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=EPLEFPA+Besan%C3%A7on",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22EPLEFPA%20Besan%C3%A7on%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
+      },
+      {
+        "poste": "Décideur métier (variable selon segment)",
+        "alternatives": [
+          "Direction des examens (ESR)",
+          "Direction des soins (FPH)",
+          "DRH (Collectivité)"
+        ],
+        "priorite": 2,
+        "raison": "Sponsorise le besoin métier en amont",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=EPLEFPA+Besan%C3%A7on",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22EPLEFPA%20Besan%C3%A7on%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-12-03-a121d7a9ea44",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "SNCB-Procurement",
@@ -781,7 +833,7 @@
   },
   {
     "id": "sig-2026-11-26-8313e2456334",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Université d'Angers",
@@ -833,7 +885,7 @@
   },
   {
     "id": "sig-2026-12-07-a3a5c999f895",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
@@ -885,7 +937,7 @@
   },
   {
     "id": "sig-2026-11-10-5c97de354a4c",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "CENTRE NATIONAL D'ETUDES SPATIALES - TOULOUSE",
@@ -937,7 +989,7 @@
   },
   {
     "id": "sig-2026-11-24-0602132e4b9a",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Open Universiteit",
@@ -989,7 +1041,7 @@
   },
   {
     "id": "sig-2026-11-24-52126e74fdd6",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Institut National d'Assurance Maladie - Invalidité",
@@ -1041,7 +1093,7 @@
   },
   {
     "id": "sig-2026-11-30-7b3c81b2f9dc",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Opérateur de Transport de Wallonie",
@@ -1058,7 +1110,7 @@
     ],
     "owner": "Charles",
     "action_reco": "📋 **Récupérer le DCE complet** sur https://www.publicprocurement.be/publication-workspaces/e6e2afdc-2bbf-4d9a-9445-d4f9af192ca8/general\n🎯 **Décideur cible** : À enrichir via LinkedIn Sales Nav + site officiel de l'acheteur\n💡 **Angle de valeur** : ITS comme plateforme d'évaluation : sécurité examens, RGPD UE, accessibilité RGAA, intégration LMS/ERP\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS à mapper via questions de cadrage : Explorance, EvaluationKIT, Sphinx, EvalandGo, ExamSoft, plateformes internes",
-    "deadline_action": "2026-12-14",
+    "deadline_action": "2026-12-15",
     "status": "new",
     "date_publication": "2026-11-30",
     "email_draft": {
@@ -1093,7 +1145,7 @@
   },
   {
     "id": "sig-2026-11-18-fcbb309c9024",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "CMAR Occitanie",
@@ -1145,7 +1197,7 @@
   },
   {
     "id": "sig-2026-11-03-0330ca69cd02",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Société nationale SNCF",
@@ -1197,7 +1249,7 @@
   },
   {
     "id": "sig-2026-10-13-454eb1b96730",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "CENTRE FRANCOIS BACLESSE",
@@ -1249,7 +1301,7 @@
   },
   {
     "id": "sig-2026-10-27-18e39b0a6ead",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "AFNOR",
@@ -1301,7 +1353,7 @@
   },
   {
     "id": "sig-2026-11-02-f78701744e59",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Commissariat à l'énergie atomique et aux énergies alternatives",
@@ -1353,7 +1405,7 @@
   },
   {
     "id": "sig-2026-10-12-5dcca1ee2bdc",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "CLERMONT AUVERGNE INP",
@@ -1405,7 +1457,7 @@
   },
   {
     "id": "sig-2026-10-13-7d00e89d9337",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "WOONBOOG",
@@ -1457,7 +1509,7 @@
   },
   {
     "id": "sig-2026-10-13-bab3405e79b3",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Erasmus Universiteit Rotterdam",
@@ -1509,7 +1561,7 @@
   },
   {
     "id": "sig-2026-10-14-0d1990651226",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Direction de la Technique et de l'Innovation",
@@ -1561,7 +1613,7 @@
   },
   {
     "id": "sig-2026-10-15-3f6b6b45fbf6",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "CNRS Délégation ALSACE",
@@ -1613,7 +1665,7 @@
   },
   {
     "id": "sig-2026-10-20-cdee17d7eb6f",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Université de technologie de Compiègne (U.T.C.)",
@@ -1665,7 +1717,7 @@
   },
   {
     "id": "sig-2026-10-21-36d0de3e9d4e",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Ecole Régionale d'Administration publique ASBL",
@@ -1717,7 +1769,7 @@
   },
   {
     "id": "sig-2026-10-22-48b0b2c20181",
-    "date_capture": "2026-12-07",
+    "date_capture": "2026-12-08",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Ifremer",
