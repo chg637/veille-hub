@@ -1,7 +1,7 @@
 [
   {
     "id": "sig-2026-11-27-d07dc349d8c7",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "CTRE EUR EXAMENS FEDERATION EUR ECOLES",
@@ -63,8 +63,71 @@
     ]
   },
   {
+    "id": "sig-2026-11-27-6bf272cb0829",
+    "date_capture": "2026-12-11",
+    "vertical": "rncp",
+    "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
+    "compte": "FINANCIA BUSINESS SCHOOL",
+    "titre": "Nouvelle fiche RNCP42972 — Expert bancaire en ingénierie financière et patrimoniale",
+    "description": "Expert bancaire en ingénierie financière et patrimoniale. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : FINANCIA BUSINESS SCHOOL.",
+    "source": "France Compétences",
+    "source_tier": 1,
+    "url": "https://www.francecompetences.fr/recherche/rncp/42972/",
+    "signal_type": "rncp_open",
+    "tier": 1,
+    "score": 82,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RNCP42972 déposée le 27/11/2026 — Expert bancaire en ingénierie financière et patrimoniale\n\n🔥 **Cible prioritaire ITS** — domaine cœur de cible (tech/numérique/gestion), savoirs évaluables en QCM/épreuve écrite.\n\n🎯 **Action à mener**\nEmail à la direction certifications/RNCP sous 30j. Proposer une démo ITS avant que la 1re session d'examen soit calée avec un concurrent.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-11-27",
+    "email_draft": {
+      "subject": "FINANCIA BUSINESS SCHOOL — Expert bancaire en ingénierie financière et : comment vous outillez la passation ?",
+      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Expert bancaire en ingénierie financière et patrimoniale ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/42972/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Responsable RNCP / Référent certifications",
+        "alternatives": [
+          "Responsable RS",
+          "Responsable habilitation",
+          "Référent France Compétences"
+        ],
+        "priorite": 1,
+        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=FINANCIA+BUSINESS+SCHOOL",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FINANCIA%20BUSINESS%20SCHOOL%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+      },
+      {
+        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
+        "alternatives": [
+          "RAQ",
+          "Référent qualité"
+        ],
+        "priorite": 2,
+        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=FINANCIA+BUSINESS+SCHOOL",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FINANCIA%20BUSINESS%20SCHOOL%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+      },
+      {
+        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
+        "alternatives": [
+          "Directeur(rice) des programmes",
+          "Responsable ingénierie certification"
+        ],
+        "priorite": 3,
+        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=FINANCIA+BUSINESS+SCHOOL",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FINANCIA%20BUSINESS%20SCHOOL%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-11-27-b9a7ecc1dd60",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "GOBELINS-CCI PARIS ILE DE FRANCE",
@@ -127,7 +190,7 @@
   },
   {
     "id": "sig-2026-11-27-2a1f70074b9a",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "INSTITUT SUPERIEUR D'INFORMATIQUE ET DE MANAGEMENT DE L'INFORMATION",
@@ -190,7 +253,7 @@
   },
   {
     "id": "sig-2026-11-27-f4586a35f005",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EXCELIA GROUP",
@@ -253,7 +316,7 @@
   },
   {
     "id": "sig-2026-11-27-7d8c16307307",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "GROUPE KEDGE BUSINESS SCHOOL",
@@ -316,7 +379,7 @@
   },
   {
     "id": "sig-2026-11-27-1d77fddbbfa1",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EFREI PARIS",
@@ -379,7 +442,7 @@
   },
   {
     "id": "sig-2026-11-27-43f7c1cb0bc0",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "UNIVERSITE D EVRY VAL D ESSONNE",
@@ -442,7 +505,7 @@
   },
   {
     "id": "sig-2026-11-27-c2ee5fbb458b",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "IMPARARE",
@@ -505,7 +568,7 @@
   },
   {
     "id": "sig-2026-11-27-86151dd1effc",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "ASSOCIATION INTERNATIONALE POUR LA FORMATION",
@@ -568,7 +631,7 @@
   },
   {
     "id": "sig-2026-11-27-3abb9eacbd58",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "INSTITUT VATEL",
@@ -631,7 +694,7 @@
   },
   {
     "id": "sig-2026-11-27-21c28e22a75d",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EXCELIA GROUP",
@@ -694,7 +757,7 @@
   },
   {
     "id": "sig-2026-11-27-1f3dc9f8f8dc",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "IPAC",
@@ -757,7 +820,7 @@
   },
   {
     "id": "sig-2026-11-27-63a59ccbb242",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "ASSOCIATION POUR LA FORMATION AU MANAGEMENT A LA GESTION ET A L'ENTREPRENEURIAT",
@@ -820,7 +883,7 @@
   },
   {
     "id": "sig-2026-11-27-a9048468e538",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "CERCLE MAGELLAN",
@@ -883,7 +946,7 @@
   },
   {
     "id": "sig-2026-11-27-7308ddf53991",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "COLLEGE DES TALENTS",
@@ -946,7 +1009,7 @@
   },
   {
     "id": "sig-2026-11-27-3c5b76aaf0ea",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "HSCE",
@@ -1009,7 +1072,7 @@
   },
   {
     "id": "sig-2026-11-27-23618ab80312",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "QUEST EDUCATION GROUP",
@@ -1072,7 +1135,7 @@
   },
   {
     "id": "sig-2026-11-27-fe2e5221e55c",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "CCI FRANCE",
@@ -1135,7 +1198,7 @@
   },
   {
     "id": "sig-2026-11-27-9bbde5127f28",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "NORWAY PRODUCTION",
@@ -1198,7 +1261,7 @@
   },
   {
     "id": "sig-2026-11-27-c6aa4d52908e",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "CERTIF PRO",
@@ -1261,7 +1324,7 @@
   },
   {
     "id": "sig-2026-11-27-457548669ff8",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "CLOSER EVOLUTION",
@@ -1324,7 +1387,7 @@
   },
   {
     "id": "sig-2026-11-27-d5743be4ca5c",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "DIGIT FORMATIONS",
@@ -1387,7 +1450,7 @@
   },
   {
     "id": "sig-2026-11-27-3a638ef1d7d3",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 7",
     "compte": "UNIVERSITE DE MONTPELLIER",
@@ -1449,8 +1512,71 @@
     ]
   },
   {
+    "id": "sig-2026-11-27-7a7910ee7764",
+    "date_capture": "2026-12-11",
+    "vertical": "rncp",
+    "sous_segment": "🟡 À qualifier · Fiche Niveau 7",
+    "compte": "ECOLE SUP INFORM  COMMERCE",
+    "titre": "Nouvelle fiche RNCP42976 — Chargé d'affaires",
+    "description": "Chargé d'affaires. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : ECOLE SUP INFORM  COMMERCE.",
+    "source": "France Compétences",
+    "source_tier": 1,
+    "url": "https://www.francecompetences.fr/recherche/rncp/42976/",
+    "signal_type": "rncp_open",
+    "tier": 2,
+    "score": 66,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RNCP42976 déposée le 27/11/2026 — Chargé d'affaires\n\n🟡 **Cible à qualifier** — domaine tertiaire compatible ITS, mais vérifier que l'évaluation passe bien par des épreuves écrites/QCM.\n\n🎯 **Action à mener**\nQualifier le besoin avant d'investir : la fiche prévoit-elle une épreuve écrite/QCM ? Si oui, email à la direction certifications.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-11-27",
+    "email_draft": {
+      "subject": "ECOLE SUP INFORM  COMMERCE — Chargé d'affaires : comment vous outillez la passation ?",
+      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Chargé d'affaires ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/42976/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Responsable RNCP / Référent certifications",
+        "alternatives": [
+          "Responsable RS",
+          "Responsable habilitation",
+          "Référent France Compétences"
+        ],
+        "priorite": 1,
+        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=ECOLE+SUP+INFORM++COMMERCE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ECOLE%20SUP%20INFORM%20%20COMMERCE%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+      },
+      {
+        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
+        "alternatives": [
+          "RAQ",
+          "Référent qualité"
+        ],
+        "priorite": 2,
+        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=ECOLE+SUP+INFORM++COMMERCE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ECOLE%20SUP%20INFORM%20%20COMMERCE%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+      },
+      {
+        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
+        "alternatives": [
+          "Directeur(rice) des programmes",
+          "Responsable ingénierie certification"
+        ],
+        "priorite": 3,
+        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=ECOLE+SUP+INFORM++COMMERCE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ECOLE%20SUP%20INFORM%20%20COMMERCE%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-11-27-2b14cb167af7",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 7",
     "compte": "INSTITUT TECHNOLOGIES ET COMMUNICATION",
@@ -1513,7 +1639,7 @@
   },
   {
     "id": "sig-2026-11-27-363c2f0bc167",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 6",
     "compte": "ALLIANCE COACHS",
@@ -1576,7 +1702,7 @@
   },
   {
     "id": "sig-2026-11-27-05a1fd6dc7da",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 6",
     "compte": "INSTITUT FORMAT CREDIT AGRICOLE MUTUEL",
@@ -1639,7 +1765,7 @@
   },
   {
     "id": "sig-2026-11-27-c9710537ebfe",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 7",
     "compte": "CCIT DE L ALLIER",
@@ -1702,7 +1828,7 @@
   },
   {
     "id": "sig-2026-11-27-833ac8162901",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 4",
     "compte": "LA CITE DES FORMATIONS",
@@ -1765,7 +1891,7 @@
   },
   {
     "id": "sig-2026-11-27-faa682fc54f2",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 4",
     "compte": "CROIX ROUGE FRANCAISE",
@@ -1828,7 +1954,7 @@
   },
   {
     "id": "sig-2026-11-27-fe3df5a32ed9",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 5",
     "compte": "FEDERATION FRANCAISE FOOTBALL - FFF",
@@ -1891,7 +2017,7 @@
   },
   {
     "id": "sig-2026-11-27-d1b3be1d2d34",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 3",
     "compte": "CROIX ROUGE FRANCAISE",
@@ -1954,7 +2080,7 @@
   },
   {
     "id": "sig-2026-11-27-2d6db7a4100d",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 5",
     "compte": "FORMATION DIAGNOSTIC TECHNIQUE IMMOBILIER",
@@ -2017,7 +2143,7 @@
   },
   {
     "id": "sig-2026-11-27-09934e1eb6ee",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 3",
     "compte": "UNION INTER SECTEURS PAPIERS CARTONS POUR LE DIALOGUE INGENIERIE",
@@ -2080,7 +2206,7 @@
   },
   {
     "id": "sig-2026-11-27-c566930896f8",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 5",
     "compte": "UNION INTER SECTEURS PAPIERS CARTONS POUR LE DIALOGUE INGENIERIE",
@@ -2143,7 +2269,7 @@
   },
   {
     "id": "sig-2026-11-27-e310e7cb5424",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 4",
     "compte": "UNION INTER SECTEURS PAPIERS CARTONS POUR LE DIALOGUE INGENIERIE",
@@ -2206,7 +2332,7 @@
   },
   {
     "id": "sig-2026-11-27-c69d23bd8b33",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 3",
     "compte": "UNION INTER SECTEURS PAPIERS CARTONS POUR LE DIALOGUE INGENIERIE",
@@ -2269,7 +2395,7 @@
   },
   {
     "id": "sig-2026-11-27-8def3c555caa",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "INSTITUT SUPERIEUR DES TECHNOLOGIES DE LA FORMATION",
@@ -2332,7 +2458,7 @@
   },
   {
     "id": "sig-2026-11-27-6f5d9c4df56c",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "CETERI",
@@ -2395,7 +2521,7 @@
   },
   {
     "id": "sig-2026-11-27-18f606af9206",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "CENTRE INTERNATIONAL DU COACH",
@@ -2458,7 +2584,7 @@
   },
   {
     "id": "sig-2026-11-27-dbd9b12adcea",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "SCIROS",
@@ -2521,7 +2647,7 @@
   },
   {
     "id": "sig-2026-11-27-f8b0251bdb4f",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "ECSPLICITE",
@@ -2584,7 +2710,7 @@
   },
   {
     "id": "sig-2026-11-27-059e13ef5b1a",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "ECSPLICITE",
@@ -2647,7 +2773,7 @@
   },
   {
     "id": "sig-2026-11-27-a01f5ccf3cd4",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "DRONESTUDIO",
@@ -2710,7 +2836,7 @@
   },
   {
     "id": "sig-2026-11-27-384c82942d08",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "ECSPLICITE",
@@ -2773,7 +2899,7 @@
   },
   {
     "id": "sig-2026-11-27-da17cc2b410f",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "OCAPIAT",
@@ -2836,7 +2962,7 @@
   },
   {
     "id": "sig-2026-11-27-070be64ba6f2",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "SASU MENDES",
@@ -2899,7 +3025,7 @@
   },
   {
     "id": "sig-2026-11-27-7eb1ab29b404",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "ACTIONS PERSPECTIVES ET COMPETENCES",
@@ -2962,7 +3088,7 @@
   },
   {
     "id": "sig-2026-11-27-9be2118e68bd",
-    "date_capture": "2026-12-10",
+    "date_capture": "2026-12-11",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche",
     "compte": "ECSPLICITE",
@@ -3020,132 +3146,6 @@
         "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
         "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=ECSPLICITE",
         "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ECSPLICITE%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-11-27-2137a342c822",
-    "date_capture": "2026-12-10",
-    "vertical": "rncp",
-    "sous_segment": "🟡 À qualifier · Fiche",
-    "compte": "OBJECTIF CHROME",
-    "titre": "Nouvelle fiche RS7893 — Accompagner les transformations humaines et organisationnelles",
-    "description": "Accompagner les transformations humaines et organisationnelles. Type :  (). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : OBJECTIF CHROME.",
-    "source": "France Compétences",
-    "source_tier": 1,
-    "url": "https://www.francecompetences.fr/recherche/rs/7893/",
-    "signal_type": "rncp_open",
-    "tier": 2,
-    "score": 61,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RS7893 déposée le 27/11/2026 — Accompagner les transformations humaines et organisationnelles\n\n🟡 **Cible à qualifier** — domaine tertiaire compatible ITS, mais vérifier que l'évaluation passe bien par des épreuves écrites/QCM.\n\n🎯 **Action à mener**\nQualifier le besoin avant d'investir : la fiche prévoit-elle une épreuve écrite/QCM ? Si oui, email à la direction certifications.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-27",
-    "email_draft": {
-      "subject": "OBJECTIF CHROME — Accompagner les transformations humaines et organisationnelles : comment vous outillez la passation ?",
-      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Accompagner les transformations humaines et organisationnelles ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rs/7893/"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Responsable RNCP / Référent certifications",
-        "alternatives": [
-          "Responsable RS",
-          "Responsable habilitation",
-          "Référent France Compétences"
-        ],
-        "priorite": 1,
-        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=OBJECTIF+CHROME",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22OBJECTIF%20CHROME%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
-      },
-      {
-        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
-        "alternatives": [
-          "RAQ",
-          "Référent qualité"
-        ],
-        "priorite": 2,
-        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=OBJECTIF+CHROME",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22OBJECTIF%20CHROME%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
-      },
-      {
-        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
-        "alternatives": [
-          "Directeur(rice) des programmes",
-          "Responsable ingénierie certification"
-        ],
-        "priorite": 3,
-        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=OBJECTIF+CHROME",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22OBJECTIF%20CHROME%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-11-27-8e700e0910aa",
-    "date_capture": "2026-12-10",
-    "vertical": "rncp",
-    "sous_segment": "🟡 À qualifier · Fiche",
-    "compte": "DMDRONE",
-    "titre": "Nouvelle fiche RS7895 — Télépilotage professionnel de drone pour prises de vue aériennes, inspections aérienne techniques et environnementales",
-    "description": "Télépilotage professionnel de drone pour prises de vue aériennes, inspections aérienne techniques et environnementales. Type :  (). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : DMDRONE.",
-    "source": "France Compétences",
-    "source_tier": 1,
-    "url": "https://www.francecompetences.fr/recherche/rs/7895/",
-    "signal_type": "rncp_open",
-    "tier": 2,
-    "score": 61,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RS7895 déposée le 27/11/2026 — Télépilotage professionnel de drone pour prises de vue aériennes, inspections aérienne techniques et environnementales\n\n🟡 **Cible à qualifier** — domaine tertiaire compatible ITS, mais vérifier que l'évaluation passe bien par des épreuves écrites/QCM.\n\n🎯 **Action à mener**\nQualifier le besoin avant d'investir : la fiche prévoit-elle une épreuve écrite/QCM ? Si oui, email à la direction certifications.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-27",
-    "email_draft": {
-      "subject": "DMDRONE — Télépilotage professionnel de drone pour prises : comment vous outillez la passation ?",
-      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Télépilotage professionnel de drone pour prises de vue aériennes, inspections aérienne techniques et environnementales ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rs/7895/"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Responsable RNCP / Référent certifications",
-        "alternatives": [
-          "Responsable RS",
-          "Responsable habilitation",
-          "Référent France Compétences"
-        ],
-        "priorite": 1,
-        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=DMDRONE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22DMDRONE%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
-      },
-      {
-        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
-        "alternatives": [
-          "RAQ",
-          "Référent qualité"
-        ],
-        "priorite": 2,
-        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=DMDRONE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22DMDRONE%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
-      },
-      {
-        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
-        "alternatives": [
-          "Directeur(rice) des programmes",
-          "Responsable ingénierie certification"
-        ],
-        "priorite": 3,
-        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=DMDRONE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22DMDRONE%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
       }
     ]
   }
