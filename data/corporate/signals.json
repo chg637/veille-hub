@@ -1,7 +1,7 @@
 [
   {
     "id": "sig-2026-12-03-3737b0e51720",
-    "date_capture": "2026-12-11",
+    "date_capture": "2026-12-12",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Picnic",
@@ -29,66 +29,8 @@
     "contacts_cibles": []
   },
   {
-    "id": "sig-2026-11-12-41ad3be07956",
-    "date_capture": "2026-12-11",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "filière du nucléaire",
-    "titre": "La filière du nucléaire prévoit de recruter plus de 100.000 personnes en France dans les 10 ans à venir",
-    "description": "La filière du nucléaire prévoit de recruter plus de 100.000 personnes en France dans les 10 ans à venir ici.fr",
-    "source": "ici.fr (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOWg5X09QMEttV1RoTU5kQVlqWWp1c3lkUXYybGFhX28xMm5tTVJBSHNqWUh5X082YUJlNWF5NnF1X29UTzVBdTVtcnJHYjlORHozMUR1SjZadjlQN1RXSE1yMmtBY2JkMXJkLWtSRW5wbWVTTVJENGJwclFrSVdhVU0wZDdCbTlTUXhhanlBUzFrVkJ0OTZsZTVNZEVrTV9EM2dwNEh4QXZTcGVoektBMllDdDZjVU1WWW9CbHZNeHJzeHIwUlBCVVhtNUtzQUZqeEU5Ylhjb2JHMzJsMjlDUXdaUjNoM0U?oc=5",
-    "signal_type": "plan_recrutement",
-    "tier": 1,
-    "score": 93,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": null,
-    "action_reco": "filière du nucléaire : ~100000 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-12",
-    "email_draft": {
-      "subject": "filière du nucléaire — fiabiliser la pré-qualification de vos recrutements",
-      "body": "Bonjour,\n\nJ'ai lu que filière du nucléaire prépare une campagne de recrutement importante (La filière du nucléaire prévoit de recruter plus de 100.000 personnes en France dans les 1…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
-      "url_source": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOWg5X09QMEttV1RoTU5kQVlqWWp1c3lkUXYybGFhX28xMm5tTVJBSHNqWUh5X082YUJlNWF5NnF1X29UTzVBdTVtcnJHYjlORHozMUR1SjZadjlQN1RXSE1yMmtBY2JkMXJkLWtSRW5wbWVTTVJENGJwclFrSVdhVU0wZDdCbTlTUXhhanlBUzFrVkJ0OTZsZTVNZEVrTV9EM2dwNEh4QXZTcGVoektBMllDdDZjVU1WWW9CbHZNeHJzeHIwUlBCVVhtNUtzQUZqeEU5Ylhjb2JHMzJsMjlDUXdaUjNoM0U?oc=5"
-    },
-    "contacts_cibles": []
-  },
-  {
-    "id": "sig-2026-11-16-d8a91263e3dc",
-    "date_capture": "2026-12-11",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "Renault",
-    "titre": "Renault va recruter 2 000 salariés dans ses usines françaises… tout en supprimant 1 000 postes",
-    "description": "Renault va recruter 2 000 salariés dans ses usines françaises… tout en supprimant 1 000 postes L'Automobile Magazine",
-    "source": "L'Automobile Magazine (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWE9sYVNrcURldnZOUVNlSjV2UTRnUWZJaTZmS1lJc05LZjNYNTFSM2g2azVjbDE3S09jTFY4OG5XSU1kc3I4c1ItbVdaQkJ1ZjJTUHVudjFhMDJVZ2FFTnNOMlA0T1dCMEM5WFBzN0ZKeVg3TUxmallhZ1R3UG1lTTNXZDdEaS1jbU5MbXN4eXo3VFFVRG9NS3NzRXhYUGlTMm5XQlUxYVZnRmViQmJxMkI4a0ozamtuUzdSSk1DSFppWlhlc09WbHFhaE92YUlZQ1J5WjhWa1lGUzNVUll6N0ZFM0NUS3dLU3hmbkxyR0RKQlE?oc=5",
-    "signal_type": "plan_recrutement",
-    "tier": 1,
-    "score": 93,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": null,
-    "action_reco": "Renault : ~2000 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-16",
-    "email_draft": {
-      "subject": "Renault — fiabiliser la pré-qualification de vos recrutements",
-      "body": "Bonjour,\n\nJ'ai lu que Renault prépare une campagne de recrutement importante (Renault va recruter 2 000 salariés dans ses usines françaises… tout en supprimant 1 000 po…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
-      "url_source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWE9sYVNrcURldnZOUVNlSjV2UTRnUWZJaTZmS1lJc05LZjNYNTFSM2g2azVjbDE3S09jTFY4OG5XSU1kc3I4c1ItbVdaQkJ1ZjJTUHVudjFhMDJVZ2FFTnNOMlA0T1dCMEM5WFBzN0ZKeVg3TUxmallhZ1R3UG1lTTNXZDdEaS1jbU5MbXN4eXo3VFFVRG9NS3NzRXhYUGlTMm5XQlUxYVZnRmViQmJxMkI4a0ozamtuUzdSSk1DSFppWlhlc09WbHFhaE92YUlZQ1J5WjhWa1lGUzNVUll6N0ZFM0NUS3dLU3hmbkxyR0RKQlE?oc=5"
-    },
-    "contacts_cibles": []
-  },
-  {
     "id": "sig-2026-12-01-8203ee743300",
-    "date_capture": "2026-12-11",
+    "date_capture": "2026-12-12",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Septeo",
@@ -116,8 +58,66 @@
     "contacts_cibles": []
   },
   {
+    "id": "sig-2026-11-13-16a2ac6ff302",
+    "date_capture": "2026-12-12",
+    "vertical": "corporate",
+    "sous_segment": "entreprise",
+    "compte": "filière du nucléaire",
+    "titre": "La filière du nucléaire va recruter 12000 salariés d’ici à 2036, MBDA monte en puissance dans le Loiret, Stellantis cède son site canadien... Les cinq articles les plus lus",
+    "description": "La filière du nucléaire va recruter 12000 salariés d’ici à 2036, MBDA monte en puissance dans le Loiret, Stellantis cède son site canadien... Les cinq articles les plus lus L'Usine Nouvelle",
+    "source": "L'Usine Nouvelle (via Google News)",
+    "source_tier": 2,
+    "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPbGRrYTVKb1AtNkoyZ3NFS1ZETXdFaHV2QlBwM3IxRjMtVENTVnFRdENUYnBFMGsyX3E2blZNR3ByeS1uNG11Z291cFZQMU1waFplUldObFVnaHIteVNXanlmUzhQMVZLdnR6R0s4d2MzendfdWFxRzlHemd2T3RhNUthQWtqM0lLUDdWTFJLeGxUNnFfZHBUdHI0QUIxOFZCalVpMEQ4QTZRcGE5TjhvZ3lUa2o2Yzg1UkRIM0V4anBqQVFCcjdyVFVHdzFXNy1wa3BId3RSNmlqcm9zalJGQV9nTzZkMEdNeUFUMDdmSnh4Y0Z1OVU1ZGJIVHNKNTliSW04dk9IazkyYS1fMExnMElGc19ubWR3d3k2Slh4V1ZvSTdlTUN3UjRQYTdmNlpaLURqV2x1bE9mTkhBX2REMjJhZzJBd0lVRFhGNVR4eDJZMS1yeXgxWmhUZUM5MjczdVBBa2tFd0V2aVN2UVNNcXkyMERjWmxJTGhCRElrTThXd2pQU0Q3RDZWbw?oc=5",
+    "signal_type": "plan_recrutement",
+    "tier": 1,
+    "score": 93,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": null,
+    "action_reco": "filière du nucléaire : ~12000 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-11-13",
+    "email_draft": {
+      "subject": "filière du nucléaire — fiabiliser la pré-qualification de vos recrutements",
+      "body": "Bonjour,\n\nJ'ai lu que filière du nucléaire prépare une campagne de recrutement importante (La filière du nucléaire va recruter 12000 salariés d’ici à 2036, MBDA monte en puissance d…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
+      "url_source": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPbGRrYTVKb1AtNkoyZ3NFS1ZETXdFaHV2QlBwM3IxRjMtVENTVnFRdENUYnBFMGsyX3E2blZNR3ByeS1uNG11Z291cFZQMU1waFplUldObFVnaHIteVNXanlmUzhQMVZLdnR6R0s4d2MzendfdWFxRzlHemd2T3RhNUthQWtqM0lLUDdWTFJLeGxUNnFfZHBUdHI0QUIxOFZCalVpMEQ4QTZRcGE5TjhvZ3lUa2o2Yzg1UkRIM0V4anBqQVFCcjdyVFVHdzFXNy1wa3BId3RSNmlqcm9zalJGQV9nTzZkMEdNeUFUMDdmSnh4Y0Z1OVU1ZGJIVHNKNTliSW04dk9IazkyYS1fMExnMElGc19ubWR3d3k2Slh4V1ZvSTdlTUN3UjRQYTdmNlpaLURqV2x1bE9mTkhBX2REMjJhZzJBd0lVRFhGNVR4eDJZMS1yeXgxWmhUZUM5MjczdVBBa2tFd0V2aVN2UVNNcXkyMERjWmxJTGhCRElrTThXd2pQU0Q3RDZWbw?oc=5"
+    },
+    "contacts_cibles": []
+  },
+  {
+    "id": "sig-2026-11-16-d8a91263e3dc",
+    "date_capture": "2026-12-12",
+    "vertical": "corporate",
+    "sous_segment": "entreprise",
+    "compte": "Renault",
+    "titre": "Renault va recruter 2 000 salariés dans ses usines françaises… tout en supprimant 1 000 postes",
+    "description": "Renault va recruter 2 000 salariés dans ses usines françaises… tout en supprimant 1 000 postes L'Automobile Magazine",
+    "source": "L'Automobile Magazine (via Google News)",
+    "source_tier": 2,
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWE9sYVNrcURldnZOUVNlSjV2UTRnUWZJaTZmS1lJc05LZjNYNTFSM2g2azVjbDE3S09jTFY4OG5XSU1kc3I4c1ItbVdaQkJ1ZjJTUHVudjFhMDJVZ2FFTnNOMlA0T1dCMEM5WFBzN0ZKeVg3TUxmallhZ1R3UG1lTTNXZDdEaS1jbU5MbXN4eXo3VFFVRG9NS3NzRXhYUGlTMm5XQlUxYVZnRmViQmJxMkI4a0ozamtuUzdSSk1DSFppWlhlc09WbHFhaE92YUlZQ1J5WjhWa1lGUzNVUll6N0ZFM0NUS3dLU3hmbkxyR0RKQlE?oc=5",
+    "signal_type": "plan_recrutement",
+    "tier": 1,
+    "score": 93,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": null,
+    "action_reco": "Renault : ~2000 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-11-16",
+    "email_draft": {
+      "subject": "Renault — fiabiliser la pré-qualification de vos recrutements",
+      "body": "Bonjour,\n\nJ'ai lu que Renault prépare une campagne de recrutement importante (Renault va recruter 2 000 salariés dans ses usines françaises… tout en supprimant 1 000 po…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
+      "url_source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWE9sYVNrcURldnZOUVNlSjV2UTRnUWZJaTZmS1lJc05LZjNYNTFSM2g2azVjbDE3S09jTFY4OG5XSU1kc3I4c1ItbVdaQkJ1ZjJTUHVudjFhMDJVZ2FFTnNOMlA0T1dCMEM5WFBzN0ZKeVg3TUxmallhZ1R3UG1lTTNXZDdEaS1jbU5MbXN4eXo3VFFVRG9NS3NzRXhYUGlTMm5XQlUxYVZnRmViQmJxMkI4a0ozamtuUzdSSk1DSFppWlhlc09WbHFhaE92YUlZQ1J5WjhWa1lGUzNVUll6N0ZFM0NUS3dLU3hmbkxyR0RKQlE?oc=5"
+    },
+    "contacts_cibles": []
+  },
+  {
     "id": "sig-2026-11-16-4dd497bbc6c1",
-    "date_capture": "2026-12-11",
+    "date_capture": "2026-12-12",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Air France",
@@ -145,46 +145,37 @@
     "contacts_cibles": []
   },
   {
-    "id": "sig-2026-11-21-825480b38357",
-    "date_capture": "2026-12-11",
+    "id": "sig-2026-12-11-7c2573b34307",
+    "date_capture": "2026-12-12",
     "vertical": "corporate",
     "sous_segment": "entreprise",
-    "compte": "MNH",
-    "titre": "La MNH nomme Wassila Kriche DRH pour préparer la réforme de la PSC",
-    "description": "La MNH nomme Wassila Kriche DRH pour préparer la réforme de la PSC business-times.fr",
-    "source": "business-times.fr (via Google News)",
+    "compte": "Amazon",
+    "titre": "Amazon recrute près de 2 700 personnes pour la fin d'année : voici comment postuler",
+    "description": "Emploi. Amazon recrute près de 2 700 personnes pour la fin d'année : voici comment postuler horizonactu.fr",
+    "source": "horizonactu.fr (via Google News)",
     "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaVXRCdllMUXRfTVNhWUpBWFdWLUlKWUtjT0VyR2R1WFdVSFpHQmlJMzNzNl9KWVFTUFk2VXVPb0tCQjR1MjFHUVlWakdWcVEzT196Wk1MZTFzNHhDSUZFem1tQmRYemI3SE5nUGpR?oc=5",
-    "signal_type": "nomination_chro",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRGdYWVZEMXNXZklIT2NRMUhwNWFMYUc4U3FjTzlvVmlpVzJoX1Y1ZFNjTjNlMHRPYzdFUGdCamdSVlVmOG9pWWs3WlJFdWJBWjZSc3lmMVJ1cHI4QnpmWU5GOHFXY3c5akN6VzlVX296UTZLcnEybFpKUmRrU1MwUlh3Um13MGFUcmhSblo2NHhsVS1CMmFVODdXQmJWX2QxeFEySkpsSmVfMUlnY3UzSTFYYUxPVzNyUnlRdHJHUG9HQnVvODU4YVJicw?oc=5",
+    "signal_type": "plan_recrutement",
     "tier": 1,
-    "score": 90,
+    "score": 93,
     "produit_match": [
-      "ITS",
-      "Tosa Corporate"
+      "ITS"
     ],
     "owner": null,
-    "action_reco": "Fenêtre prise de poste ~30j : InMail/email à la nouvelle DRH (MNH) — angle outillage évaluation des compétences (ITS + Tosa).",
+    "action_reco": "Amazon : ~2700 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
     "deadline_action": null,
     "status": "new",
-    "date_publication": "2026-11-21",
+    "date_publication": "2026-12-11",
     "email_draft": {
-      "subject": "Félicitations pour votre nomination DRH chez MNH",
-      "body": "Bonjour,\n\nFélicitations pour votre prise de poste en tant que DRH chez MNH. Belle étape.\n\nJe me permets de vous écrire car beaucoup de DRH récemment nommés me partagent le même constat dans leurs premières semaines : un manque de visibilité sur le niveau réel des compétences en interne, et un process d'évaluation candidats hétérogène selon qui recrute.\n\nJe vends ITS chez Isograd — une plateforme d'évaluation utilisée par des entreprises comparables pour deux usages :\n\n1. **Cartographier les compétences existantes** (techniques, bureautiques) avec des tests calibrés. Vous obtenez en 2 semaines une photo objective de votre population.\n\n2. **Industrialiser le screening candidats** avec des tests automatisés intégrés à votre ATS. Standardise les décisions d'embauche.\n\nL'avantage de prendre 15 minutes maintenant : voir si ça peut vous servir d'argument dans vos premiers chantiers (audit compétences, refonte process recrutement, plan d'embauche, transition Qualiopi…).\n\nDisponible cette semaine ou la suivante ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'annonce : https://news.google.com/rss/articles/CBMibkFVX3lxTFBaVXRCdllMUXRfTVNhWUpBWFdWLUlKWUtjT0VyR2R1WFdVSFpHQmlJMzNzNl9KWVFTUFk2VXVPb0tCQjR1MjFHUVlWakdWcVEzT196Wk1MZTFzNHhDSUZFem1tQmRYemI3SE5nUGpR?oc=5"
+      "subject": "Amazon — fiabiliser la pré-qualification de vos recrutements",
+      "body": "Bonjour,\n\nJ'ai lu que Amazon prépare une campagne de recrutement importante (Amazon recrute près de 2 700 personnes pour la fin d'année : voici comment postuler…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
+      "url_source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRGdYWVZEMXNXZklIT2NRMUhwNWFMYUc4U3FjTzlvVmlpVzJoX1Y1ZFNjTjNlMHRPYzdFUGdCamdSVlVmOG9pWWs3WlJFdWJBWjZSc3lmMVJ1cHI4QnpmWU5GOHFXY3c5akN6VzlVX296UTZLcnEybFpKUmRrU1MwUlh3Um13MGFUcmhSblo2NHhsVS1CMmFVODdXQmJWX2QxeFEySkpsSmVfMUlnY3UzSTFYYUxPVzNyUnlRdHJHUG9HQnVvODU4YVJicw?oc=5"
     },
-    "contacts_cibles": [
-      {
-        "poste": "La personne nommée (cible directe)",
-        "alternatives": [],
-        "priorite": 1,
-        "raison": "Fenêtre 30j post-prise de poste = haute disposition aux nouveaux outils",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22La+personne+nomm%C3%A9e+%28cible+directe%29%22&currentCompany=MNH",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22MNH%22%20La%20personne%20nomm%C3%A9e%20%28cible%20directe%29"
-      }
-    ]
+    "contacts_cibles": []
   },
   {
     "id": "sig-2026-12-10-49bc51c76900",
-    "date_capture": "2026-12-11",
+    "date_capture": "2026-12-12",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Maddyness)",
     "compte": "Lemlist",
@@ -247,7 +238,7 @@
   },
   {
     "id": "sig-2026-12-08-212c33a2a890",
-    "date_capture": "2026-12-11",
+    "date_capture": "2026-12-12",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "White Circle",
@@ -310,7 +301,7 @@
   },
   {
     "id": "sig-2026-12-07-2cf5062c314b",
-    "date_capture": "2026-12-11",
+    "date_capture": "2026-12-12",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "Viktor",

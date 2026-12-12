@@ -1,13 +1,13 @@
 {
-  "last_run_utc": "2026-12-11T22:34:51+00:00",
-  "last_run_iso": "2026-12-11T22:34:51Z",
-  "total_signals": 111,
+  "last_run_utc": "2026-12-12T21:12:01+00:00",
+  "last_run_iso": "2026-12-12T21:12:01Z",
+  "total_signals": 110,
   "scrapers": {
     "education.radar_hebdo_tosa": 1,
     "education.presse_sup": 4,
     "ao.ao_curated": 2,
     "ao.boamp_direct": 4,
-    "ao.ted_europe": 23,
+    "ao.ted_europe": 22,
     "ao.france_marches": 0,
     "ao.seed_from_radar": 12,
     "ao.maximilien_idf": 0,
