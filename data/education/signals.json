@@ -1,7 +1,7 @@
 [
   {
     "id": "sig-2026-12-07-4c822f5f6037",
-    "date_capture": "2026-12-13",
+    "date_capture": "2026-12-14",
     "vertical": "education",
     "sous_segment": "grande-ecole",
     "compte": "Trystram",
@@ -18,7 +18,7 @@
     ],
     "owner": null,
     "action_reco": "📋 **Signal détecté**\nÀ la tête de la Commission des titres d’ingénieur (CTI) depuis septembre 2026, Gilles Trystram entend simplifier les procédures d’évaluation et adapter le référentiel aux évolutions des formations…\n\n🎯 **Action à mener**\nNote LinkedIn 100 premiers jours du nouveau DG. Angle « bilan rapide du dispositif certification ». Brief équipe sur les comptes Tosa déjà présents chez Trystram.\n\n💡 **Angle pitch ITS/Tosa**\nFenêtre stratégique post-prise de poste : nouveau directeur cherche à poser sa marque. Apport rapide = Tosa pour signal externe + ITS pour structurer la passation.\n\n📅 **Timing**\n30-90 jours après l'annonce. Au-delà, la roadmap est figée.",
-    "deadline_action": "2026-12-20",
+    "deadline_action": "2026-12-21",
     "status": "new",
     "date_publication": "2026-12-07",
     "email_draft": {
@@ -63,7 +63,7 @@
   },
   {
     "id": "sig-2026-12-08-a9c32d0f0bbe",
-    "date_capture": "2026-12-13",
+    "date_capture": "2026-12-14",
     "vertical": "education",
     "sous_segment": "programme-ia",
     "compte": "Rennes",
@@ -81,7 +81,7 @@
     ],
     "owner": null,
     "action_reco": "📋 **Signal détecté**\nRennes School of Business a annoncé le 25 novembre 2026 le renouvellement de son accréditation AMBA. L’école, qui conserve ainsi sa triple accréditation, a aussi revu le contenu de son Executive MBA…\n\n🎯 **Action à mener**\nEmail au responsable maquette + pitch « Pack Edu Tosa = preuve mesurable compétences digitales pour le dossier accréditation ». Joindre 2 cas pairs. RDV sous 14j.\n\n💡 **Angle pitch ITS/Tosa**\nTosa = preuve opposable de la qualité d'évaluation des compétences (audit Qualiopi, France Compétences). Doublement du signal extérieur dans la promotion du programme labellisé.\n\n📅 **Timing**\n3 mois post-annonce — fenêtre de capitalisation médiatique encore active.",
-    "deadline_action": "2026-12-20",
+    "deadline_action": "2026-12-21",
     "status": "new",
     "date_publication": "2026-12-08",
     "email_draft": {
@@ -127,8 +127,132 @@
     ]
   },
   {
+    "id": "sig-2026-12-14-4d65333b875d",
+    "date_capture": "2026-12-14",
+    "vertical": "education",
+    "sous_segment": "grande-ecole",
+    "compte": "Alex Carreteiro",
+    "titre": "HEINEKEN Americas : un dirigeant au cœur du brassage mondial – L’interview d’Alex Carreteiro",
+    "description": "14 déménagements, 8 pays : du Brésil aux Amériques, en passant par l’Europe, Alex Carreteiro (Université Paris Dauphine-PSL 01) a appris à changer de terrain sans perdre le cap. Aujourd’hui à la tête d’HEINEKEN Americas, il gère plus de 35 000 collaborateurs et pilote les marchés les plus stratégiques du groupe. Sa boussole ? L’écoute, [&#8230;] L’article HEINEKEN Americas : un dirigeant au cœur d",
+    "source": "Monde des Grandes Écoles",
+    "source_tier": 2,
+    "url": "https://www.mondedesgrandesecoles.fr/heineken-americas-un-dirigeant-au-coeur-du-brassage-mondial-linterview-dalex-carreteiro/",
+    "signal_type": "nomination_dg",
+    "tier": 1,
+    "score": 85,
+    "produit_match": [
+      "Pack Education Tosa"
+    ],
+    "owner": null,
+    "action_reco": "📋 **Signal détecté**\n14 déménagements, 8 pays : du Brésil aux Amériques, en passant par l’Europe, Alex Carreteiro (Université Paris Dauphine-PSL 01) a appris à changer de terrain sans perdre le cap. Aujourd’hui à la tête…\n\n🎯 **Action à mener**\nNote LinkedIn 100 premiers jours du nouveau DG. Angle « bilan rapide du dispositif certification ». Brief équipe sur les comptes Tosa déjà présents chez Alex Carreteiro.\n\n💡 **Angle pitch ITS/Tosa**\nFenêtre stratégique post-prise de poste : nouveau directeur cherche à poser sa marque. Apport rapide = Tosa pour signal externe + ITS pour structurer la passation.\n\n📅 **Timing**\n30-90 jours après l'annonce. Au-delà, la roadmap est figée.",
+    "deadline_action": "2026-12-21",
+    "status": "new",
+    "date_publication": "2026-12-14",
+    "email_draft": {
+      "subject": "Alex Carreteiro — nouvelle direction : quels chantiers évaluation prévus ?",
+      "body": "Bonjour,\n\nJ'ai noté votre arrivée à la direction chez Alex Carreteiro.\nContexte que j'ai vu passer : « 14 déménagements, 8 pays : du Brésil aux Amériques, en passant par l’Europe, Alex Carreteiro (Université Paris Dauphine-PSL 01) a… ».\n\nFélicitations pour cette prise de poste — belle étape.\n\nJe me permets de vous écrire car beaucoup de directeurs récemment nommés dans le supérieur partagent le même constat à 60-90 jours : besoin de poser rapidement une stratégie claire sur l'évaluation des compétences étudiants — pour répondre aux exigences Qualiopi/RNCP et aux attentes des entreprises partenaires.\n\nChez Isograd, deux solutions utilisées par des écoles comparables :\n\n1. **Tosa** — certification des compétences numériques étudiants (bureautique, code, digital). Argument fort en diplômation, CV, et classements.\n\n2. **ITS** — plateforme d'hébergement d'examens en ligne avec proctoring et banque de questions, opposable en audit.\n\n15 minutes pour vous montrer ce que d'autres directions ont mis en place dans leurs premiers mois ?\n\nCharles GOSSET\nSales Manager — Isograd / Tosa\n\nSource de l'info : https://www.mondedesgrandesecoles.fr/heineken-americas-un-dirigeant-au-coeur-du-brassage-mondial-linterview-dalex-carreteiro/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Le(la) nouveau(elle) directeur(rice) directement",
+        "alternatives": [
+          "Directeur(rice) général(e)",
+          "Présidence"
+        ],
+        "priorite": 1,
+        "raison": "Fenêtre 30-90j post-prise de poste — ouvert aux nouveaux chantiers",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Le%28la%29+nouveau%28elle%29+directeur%28rice%29+directement%22+OR+%22Directeur%28rice%29+g%C3%A9n%C3%A9ral%28e%29%22+OR+%22Pr%C3%A9sidence%22&currentCompany=Alex+Carreteiro",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Alex%20Carreteiro%22%20Le%28la%29%20nouveau%28elle%29%20directeur%28rice%29%20directement%20Directeur%28rice%29%20g%C3%A9n%C3%A9ral%28e%29%20Pr%C3%A9sidence"
+      },
+      {
+        "poste": "Directeur(rice) de cabinet / Adjoint(e)",
+        "alternatives": [
+          "Bras droit",
+          "Chief of Staff"
+        ],
+        "priorite": 2,
+        "raison": "Pré-qualifie les dossiers stratégiques du nouveau directeur",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+de+cabinet+%2F+Adjoint%28e%29%22+OR+%22Bras+droit%22+OR+%22Chief+of+Staff%22&currentCompany=Alex+Carreteiro",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Alex%20Carreteiro%22%20Directeur%28rice%29%20de%20cabinet%20/%20Adjoint%28e%29%20Bras%20droit%20Chief%20of%20Staff"
+      },
+      {
+        "poste": "Directeur(rice) des programmes / Académique",
+        "alternatives": [
+          "Doyen",
+          "VP Pédagogie"
+        ],
+        "priorite": 3,
+        "raison": "Souvent en pleine relecture de la roadmap pédagogique post-nomination",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+des+programmes+%2F+Acad%C3%A9mique%22+OR+%22Doyen%22+OR+%22VP+P%C3%A9dagogie%22&currentCompany=Alex+Carreteiro",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Alex%20Carreteiro%22%20Directeur%28rice%29%20des%20programmes%20/%20Acad%C3%A9mique%20Doyen%20VP%20P%C3%A9dagogie"
+      }
+    ]
+  },
+  {
+    "id": "sig-2026-12-14-0db42900bff4",
+    "date_capture": "2026-12-14",
+    "vertical": "education",
+    "sous_segment": "grande-ecole",
+    "compte": "GEM",
+    "titre": "GEM nomme Ahlem Abidi-Barthe à la tête de son campus parisien",
+    "description": "GEM a annoncé le 3 décembre 2026 la nomination d’Ahlem Abidi-Barthe à la direction de son implantation parisienne. Elle aura pour mission de développer l’offre de formation du campus, ouvert à Pantin en 2023, et de renforcer les liens de l’école avec les entreprises et les institutions franciliennes. GEM veut renforcer son offre de formation [&#8230;] Cet article GEM nomme Ahlem Abidi-Barthe à la ",
+    "source": "Business Cool",
+    "source_tier": 2,
+    "url": "https://business-cool.com/featured/gem-paris-nomination-ahlem-abidi-barthe/",
+    "signal_type": "nomination_dg",
+    "tier": 1,
+    "score": 85,
+    "produit_match": [
+      "Pack Education Tosa"
+    ],
+    "owner": null,
+    "action_reco": "📋 **Signal détecté**\nGEM a annoncé le 3 décembre 2026 la nomination d’Ahlem Abidi-Barthe à la direction de son implantation parisienne. Elle aura pour mission de développer l’offre de formation du campus, ouvert à Pantin…\n\n🎯 **Action à mener**\nNote LinkedIn 100 premiers jours du nouveau DG. Angle « bilan rapide du dispositif certification ». Brief équipe sur les comptes Tosa déjà présents chez GEM.\n\n💡 **Angle pitch ITS/Tosa**\nFenêtre stratégique post-prise de poste : nouveau directeur cherche à poser sa marque. Apport rapide = Tosa pour signal externe + ITS pour structurer la passation.\n\n📅 **Timing**\n30-90 jours après l'annonce. Au-delà, la roadmap est figée.",
+    "deadline_action": "2026-12-21",
+    "status": "new",
+    "date_publication": "2026-12-14",
+    "email_draft": {
+      "subject": "GEM — nouvelle direction : quels chantiers évaluation prévus ?",
+      "body": "Bonjour,\n\nJ'ai noté votre arrivée à la direction chez GEM.\nContexte que j'ai vu passer : « GEM a annoncé le 3 décembre 2026 la nomination d’Ahlem Abidi-Barthe à la direction de son implantation parisienne. Elle aura pour… ».\n\nFélicitations pour cette prise de poste — belle étape.\n\nJe me permets de vous écrire car beaucoup de directeurs récemment nommés dans le supérieur partagent le même constat à 60-90 jours : besoin de poser rapidement une stratégie claire sur l'évaluation des compétences étudiants — pour répondre aux exigences Qualiopi/RNCP et aux attentes des entreprises partenaires.\n\nChez Isograd, deux solutions utilisées par des écoles comparables :\n\n1. **Tosa** — certification des compétences numériques étudiants (bureautique, code, digital). Argument fort en diplômation, CV, et classements.\n\n2. **ITS** — plateforme d'hébergement d'examens en ligne avec proctoring et banque de questions, opposable en audit.\n\n15 minutes pour vous montrer ce que d'autres directions ont mis en place dans leurs premiers mois ?\n\nCharles GOSSET\nSales Manager — Isograd / Tosa\n\nSource de l'info : https://business-cool.com/featured/gem-paris-nomination-ahlem-abidi-barthe/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Le(la) nouveau(elle) directeur(rice) directement",
+        "alternatives": [
+          "Directeur(rice) général(e)",
+          "Présidence"
+        ],
+        "priorite": 1,
+        "raison": "Fenêtre 30-90j post-prise de poste — ouvert aux nouveaux chantiers",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Le%28la%29+nouveau%28elle%29+directeur%28rice%29+directement%22+OR+%22Directeur%28rice%29+g%C3%A9n%C3%A9ral%28e%29%22+OR+%22Pr%C3%A9sidence%22&currentCompany=GEM",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22GEM%22%20Le%28la%29%20nouveau%28elle%29%20directeur%28rice%29%20directement%20Directeur%28rice%29%20g%C3%A9n%C3%A9ral%28e%29%20Pr%C3%A9sidence"
+      },
+      {
+        "poste": "Directeur(rice) de cabinet / Adjoint(e)",
+        "alternatives": [
+          "Bras droit",
+          "Chief of Staff"
+        ],
+        "priorite": 2,
+        "raison": "Pré-qualifie les dossiers stratégiques du nouveau directeur",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+de+cabinet+%2F+Adjoint%28e%29%22+OR+%22Bras+droit%22+OR+%22Chief+of+Staff%22&currentCompany=GEM",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22GEM%22%20Directeur%28rice%29%20de%20cabinet%20/%20Adjoint%28e%29%20Bras%20droit%20Chief%20of%20Staff"
+      },
+      {
+        "poste": "Directeur(rice) des programmes / Académique",
+        "alternatives": [
+          "Doyen",
+          "VP Pédagogie"
+        ],
+        "priorite": 3,
+        "raison": "Souvent en pleine relecture de la roadmap pédagogique post-nomination",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+des+programmes+%2F+Acad%C3%A9mique%22+OR+%22Doyen%22+OR+%22VP+P%C3%A9dagogie%22&currentCompany=GEM",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22GEM%22%20Directeur%28rice%29%20des%20programmes%20/%20Acad%C3%A9mique%20Doyen%20VP%20P%C3%A9dagogie"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-12-11-ae4bc98de4fb",
-    "date_capture": "2026-12-13",
+    "date_capture": "2026-12-14",
     "vertical": "education",
     "sous_segment": "grande-ecole",
     "compte": "Prix",
@@ -146,7 +270,7 @@
     ],
     "owner": null,
     "action_reco": "📋 **Signal détecté**\nL’article Prix Jean-François FIORINA 2026 &#8211; Découvrez les lauréats de la 5e édition est apparu en premier sur Conférence des grandes écoles .\n\n🎯 **Action à mener**\nNote de connexion LinkedIn au directeur de programme Prix. Pitch « Intégrer la certification dans la maquette dès le lancement ». Demande de RDV 30 min.\n\n💡 **Angle pitch ITS/Tosa**\nCadrer le dispositif d'évaluation AVANT la 1re cohorte : Tosa pour certifier les compétences numériques, ITS pour héberger les examens. Si programme IA → Cert IA beta possible.\n\n📅 **Timing**\nAvant le lancement de la 1re promo (4-6 semaines de déploiement).",
-    "deadline_action": "2026-12-20",
+    "deadline_action": "2026-12-21",
     "status": "new",
     "date_publication": "2026-12-11",
     "email_draft": {
@@ -191,7 +315,7 @@
   },
   {
     "id": "sig-2026-12-08-16966ea1c786",
-    "date_capture": "2026-12-13",
+    "date_capture": "2026-12-14",
     "vertical": "education",
     "sous_segment": "grande-ecole",
     "compte": "Prix",
@@ -209,7 +333,7 @@
     ],
     "owner": null,
     "action_reco": "📋 **Signal détecté**\nL’article Prix Jean-François FIORINA 2026 : découvrez cinq des 25 projets sélectionnés 5/5 est apparu en premier sur Conférence des grandes écoles .\n\n🎯 **Action à mener**\nNote de connexion LinkedIn au directeur de programme Prix. Pitch « Intégrer la certification dans la maquette dès le lancement ». Demande de RDV 30 min.\n\n💡 **Angle pitch ITS/Tosa**\nCadrer le dispositif d'évaluation AVANT la 1re cohorte : Tosa pour certifier les compétences numériques, ITS pour héberger les examens. Si programme IA → Cert IA beta possible.\n\n📅 **Timing**\nAvant le lancement de la 1re promo (4-6 semaines de déploiement).",
-    "deadline_action": "2026-12-20",
+    "deadline_action": "2026-12-21",
     "status": "new",
     "date_publication": "2026-12-08",
     "email_draft": {
@@ -254,7 +378,7 @@
   },
   {
     "id": "sig-2026-12-02-8f83ea13d3cd",
-    "date_capture": "2026-12-13",
+    "date_capture": "2026-12-14",
     "vertical": "education",
     "sous_segment": "grande-ecole",
     "compte": "Prix",
@@ -272,7 +396,7 @@
     ],
     "owner": null,
     "action_reco": "📋 **Signal détecté**\nL’article Prix Jean-François FIORINA 2026 : découvrez cinq des 25 projets sélectionnés 4/5 est apparu en premier sur Conférence des grandes écoles .\n\n🎯 **Action à mener**\nNote de connexion LinkedIn au directeur de programme Prix. Pitch « Intégrer la certification dans la maquette dès le lancement ». Demande de RDV 30 min.\n\n💡 **Angle pitch ITS/Tosa**\nCadrer le dispositif d'évaluation AVANT la 1re cohorte : Tosa pour certifier les compétences numériques, ITS pour héberger les examens. Si programme IA → Cert IA beta possible.\n\n📅 **Timing**\nAvant le lancement de la 1re promo (4-6 semaines de déploiement).",
-    "deadline_action": "2026-12-20",
+    "deadline_action": "2026-12-21",
     "status": "new",
     "date_publication": "2026-12-02",
     "email_draft": {
@@ -317,7 +441,7 @@
   },
   {
     "id": "sig-2026-11-25-fa29f656af53",
-    "date_capture": "2026-12-13",
+    "date_capture": "2026-12-14",
     "vertical": "education",
     "sous_segment": "grande-ecole",
     "compte": "Prix",
@@ -335,7 +459,7 @@
     ],
     "owner": null,
     "action_reco": "📋 **Signal détecté**\nL’article Prix Jean-François FIORINA 2026 : découvrez cinq des 25 projets sélectionnés 3/5 est apparu en premier sur Conférence des grandes écoles .\n\n🎯 **Action à mener**\nNote de connexion LinkedIn au directeur de programme Prix. Pitch « Intégrer la certification dans la maquette dès le lancement ». Demande de RDV 30 min.\n\n💡 **Angle pitch ITS/Tosa**\nCadrer le dispositif d'évaluation AVANT la 1re cohorte : Tosa pour certifier les compétences numériques, ITS pour héberger les examens. Si programme IA → Cert IA beta possible.\n\n📅 **Timing**\nAvant le lancement de la 1re promo (4-6 semaines de déploiement).",
-    "deadline_action": "2026-12-20",
+    "deadline_action": "2026-12-21",
     "status": "new",
     "date_publication": "2026-11-25",
     "email_draft": {
@@ -380,7 +504,7 @@
   },
   {
     "id": "sig-2026-11-18-4f7bca8f270a",
-    "date_capture": "2026-12-13",
+    "date_capture": "2026-12-14",
     "vertical": "education",
     "sous_segment": "grande-ecole",
     "compte": "Prix",
@@ -398,7 +522,7 @@
     ],
     "owner": null,
     "action_reco": "📋 **Signal détecté**\nL’article Prix Jean-François FIORINA 2026 : découvrez cinq des 25 projets sélectionnés 2/5 est apparu en premier sur Conférence des grandes écoles .\n\n🎯 **Action à mener**\nNote de connexion LinkedIn au directeur de programme Prix. Pitch « Intégrer la certification dans la maquette dès le lancement ». Demande de RDV 30 min.\n\n💡 **Angle pitch ITS/Tosa**\nCadrer le dispositif d'évaluation AVANT la 1re cohorte : Tosa pour certifier les compétences numériques, ITS pour héberger les examens. Si programme IA → Cert IA beta possible.\n\n📅 **Timing**\nAvant le lancement de la 1re promo (4-6 semaines de déploiement).",
-    "deadline_action": "2026-12-20",
+    "deadline_action": "2026-12-21",
     "status": "new",
     "date_publication": "2026-11-18",
     "email_draft": {
@@ -442,8 +566,134 @@
     ]
   },
   {
+    "id": "sig-2026-12-14-540959434a71",
+    "date_capture": "2026-12-14",
+    "vertical": "education",
+    "sous_segment": "grande-ecole",
+    "compte": "Hub",
+    "titre": "JO d’hiver 2030 : l’emlyon lance son Hub Sport & Montagne 2030 pour les territoires alpins",
+    "description": "Avec les Jeux olympiques d&#8217;hiver 2030 dans les Alpes françaises, la question de l&#8217;héritage des grands événements sportifs prend de l&#8217;importance, en particulier pour des territoires de montagne fragilisés par le changement climatique. C&#8217;est dans ce cadre que s&#8217;inscrit le projet emlyon JO 2030 : l&#8217;école lance le Hub Sport &#38; Montagne 2030. Ce dispositif [&#8230",
+    "source": "Planète Grandes Écoles",
+    "source_tier": 2,
+    "url": "https://www.planetegrandesecoles.com/emlyon-hub-sport-montagne-jo-2030",
+    "signal_type": "nouvelle_formation",
+    "tier": 1,
+    "score": 80,
+    "produit_match": [
+      "Pack Education Tosa",
+      "Cert IA"
+    ],
+    "owner": null,
+    "action_reco": "📋 **Signal détecté**\nAvec les Jeux olympiques d&#8217;hiver 2030 dans les Alpes françaises, la question de l&#8217;héritage des grands événements sportifs prend de l&#8217;importance, en particulier pour des territoires…\n\n🎯 **Action à mener**\nNote de connexion LinkedIn au directeur de programme Hub. Pitch « Intégrer la certification dans la maquette dès le lancement ». Demande de RDV 30 min.\n\n💡 **Angle pitch ITS/Tosa**\nCadrer le dispositif d'évaluation AVANT la 1re cohorte : Tosa pour certifier les compétences numériques, ITS pour héberger les examens. Si programme IA → Cert IA beta possible.\n\n📅 **Timing**\nAvant le lancement de la 1re promo (4-6 semaines de déploiement).",
+    "deadline_action": "2026-12-21",
+    "status": "new",
+    "date_publication": "2026-12-14",
+    "email_draft": {
+      "subject": "Hub — Avec les Jeux olympiques d&#8217;hiver 2030 : quelle évaluation prévue ?",
+      "body": "Bonjour,\n\nJ'ai vu votre actualité : « Avec les Jeux olympiques d&#8217;hiver 2030 dans les Alpes françaises, la question de l&#8217;héritage des grands… ». Beau lancement.\n\nSur ce type de nouveau programme, le timing pour penser le dispositif d'évaluation des compétences est en général la période juste avant la première cohorte — ça permet de cadrer proprement la maquette pédagogique et les outils.\n\nChez Isograd, on opère 2 solutions complémentaires pour un programme comme le vôtre :\n\n1. **Tosa** pour certifier les compétences numériques de vos étudiants (bureautique, code, digital). Argument concret en diplômation, sur le CV et auprès des entreprises partenaires.\n\n2. **ITS** pour héberger les sessions d'examen en ligne avec banque de questions, surveillance à distance, traçabilité Qualiopi.\n\nDéploiement en 4-6 semaines, budget calibré sur le volume étudiants. 15 minutes pour échanger sur votre cible ?\n\nCharles GOSSET\nSales Manager — Isograd / Tosa\n\nSource : https://www.planetegrandesecoles.com/emlyon-hub-sport-montagne-jo-2030"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Responsable du programme / Directeur(rice) de la formation",
+        "alternatives": [
+          "Coordinateur(rice) pédagogique",
+          "Responsable de filière"
+        ],
+        "priorite": 1,
+        "raison": "Définit le dispositif d'évaluation du nouveau programme",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+du+programme+%2F+Directeur%28rice%29+de+la+formation%22+OR+%22Coordinateur%28rice%29+p%C3%A9dagogique%22+OR+%22Responsable+de+fili%C3%A8re%22&currentCompany=Hub",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Hub%22%20Responsable%20du%20programme%20/%20Directeur%28rice%29%20de%20la%20formation%20Coordinateur%28rice%29%20p%C3%A9dagogique%20Responsable%20de%20fili%C3%A8re"
+      },
+      {
+        "poste": "Doyen / Directeur(rice) académique",
+        "alternatives": [
+          "VP Pédagogie",
+          "Directeur(rice) des études"
+        ],
+        "priorite": 2,
+        "raison": "Arbitrage sur l'outillage évaluation à l'échelle de l'établissement",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Doyen+%2F+Directeur%28rice%29+acad%C3%A9mique%22+OR+%22VP+P%C3%A9dagogie%22+OR+%22Directeur%28rice%29+des+%C3%A9tudes%22&currentCompany=Hub",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Hub%22%20Doyen%20/%20Directeur%28rice%29%20acad%C3%A9mique%20VP%20P%C3%A9dagogie%20Directeur%28rice%29%20des%20%C3%A9tudes"
+      },
+      {
+        "poste": "Responsable RNCP / Certifications",
+        "alternatives": [
+          "Référent qualité",
+          "Responsable Qualiopi"
+        ],
+        "priorite": 3,
+        "raison": "Cadrage Qualiopi / preuve d'évaluation pour la certification",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+Certifications%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22+OR+%22Responsable+Qualiopi%22&currentCompany=Hub",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Hub%22%20Responsable%20RNCP%20/%20Certifications%20R%C3%A9f%C3%A9rent%20qualit%C3%A9%20Responsable%20Qualiopi"
+      }
+    ]
+  },
+  {
+    "id": "sig-2026-12-14-09e322ac1ae4",
+    "date_capture": "2026-12-14",
+    "vertical": "education",
+    "sous_segment": "grande-ecole",
+    "compte": "Roomia se",
+    "titre": "KEDGE Business School : la startup Roomia se lance à Marseille pour faciliter la colocation étudiante",
+    "description": "Après un premier déploiement à Bordeaux, Roomia étend sa plateforme de colocation étudiante à Marseille. Fondée par deux diplômés de KEDGE Business School et incubée au sein de l’école, la startup permet de chercher une chambre en fonction de son établissement et de découvrir le profil de ses futurs colocataires avant de candidater. À Marseille, [&#8230;] Cet article KEDGE Business School : la sta",
+    "source": "Business Cool",
+    "source_tier": 2,
+    "url": "https://business-cool.com/uncategorized/kedge-business-school-roomia-colocation-etudiante-marseille/",
+    "signal_type": "nouvelle_formation",
+    "tier": 1,
+    "score": 80,
+    "produit_match": [
+      "Pack Education Tosa",
+      "Cert IA"
+    ],
+    "owner": null,
+    "action_reco": "📋 **Signal détecté**\nAprès un premier déploiement à Bordeaux, Roomia étend sa plateforme de colocation étudiante à Marseille. Fondée par deux diplômés de KEDGE Business School et incubée au sein de l’école, la startup…\n\n🎯 **Action à mener**\nNote de connexion LinkedIn au directeur de programme Roomia se. Pitch « Intégrer la certification dans la maquette dès le lancement ». Demande de RDV 30 min.\n\n💡 **Angle pitch ITS/Tosa**\nCadrer le dispositif d'évaluation AVANT la 1re cohorte : Tosa pour certifier les compétences numériques, ITS pour héberger les examens. Si programme IA → Cert IA beta possible.\n\n📅 **Timing**\nAvant le lancement de la 1re promo (4-6 semaines de déploiement).",
+    "deadline_action": "2026-12-21",
+    "status": "new",
+    "date_publication": "2026-12-14",
+    "email_draft": {
+      "subject": "Roomia se — Après un premier déploiement à Bordeaux : quelle évaluation prévue ?",
+      "body": "Bonjour,\n\nJ'ai vu votre actualité : « Après un premier déploiement à Bordeaux, Roomia étend sa plateforme de colocation étudiante à Marseille. Fondée par… ». Beau lancement.\n\nSur ce type de nouveau programme, le timing pour penser le dispositif d'évaluation des compétences est en général la période juste avant la première cohorte — ça permet de cadrer proprement la maquette pédagogique et les outils.\n\nChez Isograd, on opère 2 solutions complémentaires pour un programme comme le vôtre :\n\n1. **Tosa** pour certifier les compétences numériques de vos étudiants (bureautique, code, digital). Argument concret en diplômation, sur le CV et auprès des entreprises partenaires.\n\n2. **ITS** pour héberger les sessions d'examen en ligne avec banque de questions, surveillance à distance, traçabilité Qualiopi.\n\n3. **Cert IA** — notre badge co-construit avec des écoles partenaires pour les programmes IA. Concrètement, vos étudiants ressortent du programme avec une certification externe sur les compétences IA appliquées. On a une program beta en cours, vous pourriez en faire partie.\n\nDéploiement en 4-6 semaines, budget calibré sur le volume étudiants. 15 minutes pour échanger sur votre cible ?\n\nCharles GOSSET\nSales Manager — Isograd / Tosa\n\nSource : https://business-cool.com/uncategorized/kedge-business-school-roomia-colocation-etudiante-marseille/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Responsable du programme / Directeur(rice) de la formation",
+        "alternatives": [
+          "Coordinateur(rice) pédagogique",
+          "Responsable de filière"
+        ],
+        "priorite": 1,
+        "raison": "Définit le dispositif d'évaluation du nouveau programme",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+du+programme+%2F+Directeur%28rice%29+de+la+formation%22+OR+%22Coordinateur%28rice%29+p%C3%A9dagogique%22+OR+%22Responsable+de+fili%C3%A8re%22&currentCompany=Roomia+se",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Roomia%20se%22%20Responsable%20du%20programme%20/%20Directeur%28rice%29%20de%20la%20formation%20Coordinateur%28rice%29%20p%C3%A9dagogique%20Responsable%20de%20fili%C3%A8re"
+      },
+      {
+        "poste": "Doyen / Directeur(rice) académique",
+        "alternatives": [
+          "VP Pédagogie",
+          "Directeur(rice) des études"
+        ],
+        "priorite": 2,
+        "raison": "Arbitrage sur l'outillage évaluation à l'échelle de l'établissement",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Doyen+%2F+Directeur%28rice%29+acad%C3%A9mique%22+OR+%22VP+P%C3%A9dagogie%22+OR+%22Directeur%28rice%29+des+%C3%A9tudes%22&currentCompany=Roomia+se",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Roomia%20se%22%20Doyen%20/%20Directeur%28rice%29%20acad%C3%A9mique%20VP%20P%C3%A9dagogie%20Directeur%28rice%29%20des%20%C3%A9tudes"
+      },
+      {
+        "poste": "Responsable RNCP / Certifications",
+        "alternatives": [
+          "Référent qualité",
+          "Responsable Qualiopi"
+        ],
+        "priorite": 3,
+        "raison": "Cadrage Qualiopi / preuve d'évaluation pour la certification",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+Certifications%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22+OR+%22Responsable+Qualiopi%22&currentCompany=Roomia+se",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Roomia%20se%22%20Responsable%20RNCP%20/%20Certifications%20R%C3%A9f%C3%A9rent%20qualit%C3%A9%20Responsable%20Qualiopi"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-12-11-a4be42031fde",
-    "date_capture": "2026-12-13",
+    "date_capture": "2026-12-14",
     "vertical": "education",
     "sous_segment": "grande-ecole",
     "compte": "L’EM Normandie et CESI",
@@ -461,7 +711,7 @@
     ],
     "owner": null,
     "action_reco": "📋 **Signal détecté**\nL’EM Normandie et CESI École d’Ingénieurs annoncent la création d’un double diplôme ouvert aux étudiants des deux établissements. À l’issue du parcours, ils pourront obtenir le diplôme du Programme…\n\n🎯 **Action à mener**\nNote de connexion LinkedIn au directeur de programme L’EM Normandie et CESI. Pitch « Intégrer la certification dans la maquette dès le lancement ». Demande de RDV 30 min.\n\n💡 **Angle pitch ITS/Tosa**\nCadrer le dispositif d'évaluation AVANT la 1re cohorte : Tosa pour certifier les compétences numériques, ITS pour héberger les examens. Si programme IA → Cert IA beta possible.\n\n📅 **Timing**\nAvant le lancement de la 1re promo (4-6 semaines de déploiement).",
-    "deadline_action": "2026-12-20",
+    "deadline_action": "2026-12-21",
     "status": "new",
     "date_publication": "2026-12-11",
     "email_draft": {
@@ -506,7 +756,7 @@
   },
   {
     "id": "sig-2026-12-10-72e93234daa0",
-    "date_capture": "2026-12-13",
+    "date_capture": "2026-12-14",
     "vertical": "education",
     "sous_segment": "grande-ecole",
     "compte": "NEOMA",
@@ -524,7 +774,7 @@
     ],
     "owner": null,
     "action_reco": "📋 **Signal détecté**\nÀ la rentrée 2027, NEOMA Business School remanie son Bachelor en Management des Services sur le campus de Rouen. Ce cursus en trois ans visé par l’État, proposera quatre parcours, du développement…\n\n🎯 **Action à mener**\nNote de connexion LinkedIn au directeur de programme NEOMA. Pitch « Intégrer la certification dans la maquette dès le lancement ». Demande de RDV 30 min.\n\n💡 **Angle pitch ITS/Tosa**\nCadrer le dispositif d'évaluation AVANT la 1re cohorte : Tosa pour certifier les compétences numériques, ITS pour héberger les examens. Si programme IA → Cert IA beta possible.\n\n📅 **Timing**\nAvant le lancement de la 1re promo (4-6 semaines de déploiement).",
-    "deadline_action": "2026-12-20",
+    "deadline_action": "2026-12-21",
     "status": "new",
     "date_publication": "2026-12-10",
     "email_draft": {
@@ -569,7 +819,7 @@
   },
   {
     "id": "sig-stable-4cc03b95f797",
-    "date_capture": "2026-12-13",
+    "date_capture": "2026-12-14",
     "vertical": "education",
     "sous_segment": "Cert IA — beta",
     "compte": "Universite de Technologie de Troyes (UTT)",
@@ -589,7 +839,7 @@
     "action_reco": "📋 **Signal détecté**\nBachelor IA - cursus 3 ans\n\n🎯 **Action à mener**\nA croiser site UTT + LinkedIn avant contact\n\n💡 **Angle pitch ITS/Tosa**\nCadrer le dispositif d'évaluation AVANT la 1re cohorte : Tosa pour certifier les compétences numériques, ITS pour héberger les examens. Si programme IA → Cert IA beta possible.\n\n📅 **Timing**\nAvant le lancement de la 1re promo (4-6 semaines de déploiement).",
     "deadline_action": null,
     "status": "new",
-    "date_publication": "2026-12-13",
+    "date_publication": "2026-12-14",
     "email_draft": {
       "subject": "Universite de Technologie de Troyes (UTT) — Bachelor IA - cursus 3 ans : quelle évaluation prévue ?",
       "body": "Bonjour,\n\nJ'ai vu votre actualité : « Bachelor IA - cursus 3 ans ». Beau lancement.\n\nSur ce type de nouveau programme, le timing pour penser le dispositif d'évaluation des compétences est en général la période juste avant la première cohorte — ça permet de cadrer proprement la maquette pédagogique et les outils.\n\nChez Isograd, on opère 2 solutions complémentaires pour un programme comme le vôtre :\n\n1. **Tosa** pour certifier les compétences numériques de vos étudiants (bureautique, code, digital). Argument concret en diplômation, sur le CV et auprès des entreprises partenaires.\n\n2. **ITS** pour héberger les sessions d'examen en ligne avec banque de questions, surveillance à distance, traçabilité Qualiopi.\n\n3. **Cert IA** — notre badge co-construit avec des écoles partenaires pour les programmes IA. Concrètement, vos étudiants ressortent du programme avec une certification externe sur les compétences IA appliquées. On a une program beta en cours, vous pourriez en faire partie.\n\nDéploiement en 4-6 semaines, budget calibré sur le volume étudiants. 15 minutes pour échanger sur votre cible ?\n\nCharles GOSSET\nSales Manager — Isograd / Tosa\n\nSource : https://www.letudiant.fr/etudes/lactu-des-formations-de-nouveaux-cursus-en-ia-dans-le-superieur.html"
