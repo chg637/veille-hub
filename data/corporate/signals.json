@@ -29,64 +29,6 @@
     "contacts_cibles": []
   },
   {
-    "id": "sig-2026-11-16-4dd497bbc6c1",
-    "date_capture": "2026-12-16",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "Air France",
-    "titre": "Air France va recruter 1 200 personnes sur trois ans pour sa division maintenance",
-    "description": "Air France va recruter 1 200 personnes sur trois ans pour sa division maintenance Le Journal de l’Aviation",
-    "source": "Le Journal de l’Aviation (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYmlDM2tmQXZmbDBlOERSWjVMQzlLWEM1dy1xOXctTlRzVU9ZcC13bnc5d2kwNW1WcHdpMU05N3NYWTNVakZZNUVBV2hpazJXaG5feUhBNDF6SzkyLTlCOUN0bnFwM3hTd0hTWFNxdFJXb3V2MUI5a0wzMkdrbUh4M3dWQUZmRzlhZzNiLU5VMjJEaHhqRzUtRjdfMnpFa214RmRmQWVfRkwyQ3NrYUF2cGlKZDFkV0hyVU9rY1RmZnR0VkZ1TlZSUTJiZWs4QWZQdkN0ZlRobkFwTW1tRmREZEI2aW5aUQ?oc=5",
-    "signal_type": "plan_recrutement",
-    "tier": 1,
-    "score": 93,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": null,
-    "action_reco": "Air France : ~1200 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-16",
-    "email_draft": {
-      "subject": "Air France — fiabiliser la pré-qualification de vos recrutements",
-      "body": "Bonjour,\n\nJ'ai lu que Air France prépare une campagne de recrutement importante (Air France va recruter 1 200 personnes sur trois ans pour sa division maintenance…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
-      "url_source": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYmlDM2tmQXZmbDBlOERSWjVMQzlLWEM1dy1xOXctTlRzVU9ZcC13bnc5d2kwNW1WcHdpMU05N3NYWTNVakZZNUVBV2hpazJXaG5feUhBNDF6SzkyLTlCOUN0bnFwM3hTd0hTWFNxdFJXb3V2MUI5a0wzMkdrbUh4M3dWQUZmRzlhZzNiLU5VMjJEaHhqRzUtRjdfMnpFa214RmRmQWVfRkwyQ3NrYUF2cGlKZDFkV0hyVU9rY1RmZnR0VkZ1TlZSUTJiZWs4QWZQdkN0ZlRobkFwTW1tRmREZEI2aW5aUQ?oc=5"
-    },
-    "contacts_cibles": []
-  },
-  {
-    "id": "sig-2026-11-16-d8a91263e3dc",
-    "date_capture": "2026-12-16",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "Renault",
-    "titre": "Renault va recruter 2 000 salariés dans ses usines françaises… tout en supprimant 1 000 postes",
-    "description": "Renault va recruter 2 000 salariés dans ses usines françaises… tout en supprimant 1 000 postes L'Automobile Magazine",
-    "source": "L'Automobile Magazine (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWE9sYVNrcURldnZOUVNlSjV2UTRnUWZJaTZmS1lJc05LZjNYNTFSM2g2azVjbDE3S09jTFY4OG5XSU1kc3I4c1ItbVdaQkJ1ZjJTUHVudjFhMDJVZ2FFTnNOMlA0T1dCMEM5WFBzN0ZKeVg3TUxmallhZ1R3UG1lTTNXZDdEaS1jbU5MbXN4eXo3VFFVRG9NS3NzRXhYUGlTMm5XQlUxYVZnRmViQmJxMkI4a0ozamtuUzdSSk1DSFppWlhlc09WbHFhaE92YUlZQ1J5WjhWa1lGUzNVUll6N0ZFM0NUS3dLU3hmbkxyR0RKQlE?oc=5",
-    "signal_type": "plan_recrutement",
-    "tier": 1,
-    "score": 93,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": null,
-    "action_reco": "Renault : ~2000 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-16",
-    "email_draft": {
-      "subject": "Renault — fiabiliser la pré-qualification de vos recrutements",
-      "body": "Bonjour,\n\nJ'ai lu que Renault prépare une campagne de recrutement importante (Renault va recruter 2 000 salariés dans ses usines françaises… tout en supprimant 1 000 po…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
-      "url_source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWE9sYVNrcURldnZOUVNlSjV2UTRnUWZJaTZmS1lJc05LZjNYNTFSM2g2azVjbDE3S09jTFY4OG5XSU1kc3I4c1ItbVdaQkJ1ZjJTUHVudjFhMDJVZ2FFTnNOMlA0T1dCMEM5WFBzN0ZKeVg3TUxmallhZ1R3UG1lTTNXZDdEaS1jbU5MbXN4eXo3VFFVRG9NS3NzRXhYUGlTMm5XQlUxYVZnRmViQmJxMkI4a0ozamtuUzdSSk1DSFppWlhlc09WbHFhaE92YUlZQ1J5WjhWa1lGUzNVUll6N0ZFM0NUS3dLU3hmbkxyR0RKQlE?oc=5"
-    },
-    "contacts_cibles": []
-  },
-  {
     "id": "sig-2026-12-01-8203ee743300",
     "date_capture": "2026-12-16",
     "vertical": "corporate",
@@ -112,6 +54,35 @@
       "subject": "Septeo — fiabiliser la pré-qualification de vos recrutements",
       "body": "Bonjour,\n\nJ'ai lu que Septeo prépare une campagne de recrutement importante (Le groupe Septeo va recruter environ 600 personnes en 2027…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
       "url_source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVZJU25NUXd4RnJsZVVSaVZHTDl4X3huSGFwOVpHUnZYdW9ack82M1J6Wm5JZWN0RExMdERGNDJqNHpNak9FRW0ySm40d2M5REY1VTZtMmxMZHFjbUlRa3FoYUlHRmZhMGZYSi1wZ1M4QW8zVDgxSmcwWTJYWmswUVhzRTNReFpsT01sTkVZbFVNdlhkc2R3STFwdjJ4YmdCdXlTNlpyT3pjOVk?oc=5"
+    },
+    "contacts_cibles": []
+  },
+  {
+    "id": "sig-2026-11-17-57d447baf35b",
+    "date_capture": "2026-12-16",
+    "vertical": "corporate",
+    "sous_segment": "entreprise",
+    "compte": "Renault",
+    "titre": "Renault va recruter 2 000 salariés en France, mais prévoit plus de 1 000 départs volontaires",
+    "description": "Renault va recruter 2 000 salariés en France, mais prévoit plus de 1 000 départs volontaires Motor1.com France",
+    "source": "Motor1.com France (via Google News)",
+    "source_tier": 2,
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZzVNUFlmS0tqN1FYSmhiZHdpSHJKUWxwT0JfOUREX0RKTXNsOTlrS01LcGlYWW1CN19LMkV3cVVIX2tRVmpfczNva3pXRnk1QS1tYkU2dEh6enFhYVFvMjlKakdTeDdPQ19hZk5ubGZNT3dreU8zYlRkV09vV0pjTjZpWmpYRE44c0s5eGVEYWEzZEFHOXJRSHlTZ190emJHM1ZMbWV2UWJRV1Vy?oc=5",
+    "signal_type": "plan_recrutement",
+    "tier": 1,
+    "score": 93,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": null,
+    "action_reco": "Renault : ~2000 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-11-17",
+    "email_draft": {
+      "subject": "Renault — fiabiliser la pré-qualification de vos recrutements",
+      "body": "Bonjour,\n\nJ'ai lu que Renault prépare une campagne de recrutement importante (Renault va recruter 2 000 salariés en France, mais prévoit plus de 1 000 départs volontair…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
+      "url_source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZzVNUFlmS0tqN1FYSmhiZHdpSHJKUWxwT0JfOUREX0RKTXNsOTlrS01LcGlYWW1CN19LMkV3cVVIX2tRVmpfczNva3pXRnk1QS1tYkU2dEh6enFhYVFvMjlKakdTeDdPQ19hZk5ubGZNT3dreU8zYlRkV09vV0pjTjZpWmpYRE44c0s5eGVEYWEzZEFHOXJRSHlTZ190emJHM1ZMbWV2UWJRV1Vy?oc=5"
     },
     "contacts_cibles": []
   },
