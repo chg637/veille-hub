@@ -1,7 +1,7 @@
 [
   {
     "id": "sig-2026-05-19-c8342a26e939",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Université Paris-Saclay",
@@ -53,7 +53,7 @@
   },
   {
     "id": "sig-2026-05-11-64ab3dd75a34",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "NEOMA Business School (Reims)",
@@ -105,7 +105,7 @@
   },
   {
     "id": "sig-2026-12-10-87b2af11b71c",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "SERVICE PUBLIC FÉDÉRAL STRATÉGIE ET APPUI",
@@ -157,7 +157,7 @@
   },
   {
     "id": "sig-2026-12-10-2da5adbc9769",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "DIRECTION GÉNÉRALE RECRUTEMENT & DÉVELOPPEMENT",
@@ -208,60 +208,8 @@
     ]
   },
   {
-    "id": "sig-2026-11-27-6e9d94cfdfce",
-    "date_capture": "2026-12-14",
-    "vertical": "ao",
-    "sous_segment": "Marché public — secteur à qualifier",
-    "compte": "Etablissement public territorial Grand Paris Grand Est",
-    "titre": "Prestations d'accompagnement linguistique (parcours vers l'emploi, la citoyenneté, l'autonomie sociale et familiale, la consolidation des compétences et la préparation aux évaluations linguistiques...",
-    "description": "Prestations d'accompagnement linguistique (parcours vers l'emploi, la citoyenneté, l'autonomie sociale et familiale, la consolidation des compétences et la préparation aux évaluations linguistiques.... Descripteurs : Prestations de services.",
-    "source": "BOAMP (API directe)",
-    "source_tier": 1,
-    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115232",
-    "signal_type": "ao_publie",
-    "tier": 2,
-    "score": 78,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Récupérer le DCE complet** sur https://www.boamp.fr/pages/avis/?q=idweb:26-115232\n🎯 **Décideur cible** : À enrichir via LinkedIn Sales Nav + site officiel de l'acheteur\n💡 **Angle de valeur** : ITS : plateforme d'hébergement d'examens (tests recrutement, contrôles, certifications internes) avec correction auto et reporting\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS à mapper via questions de cadrage : Explorance, EvaluationKIT, Sphinx, EvalandGo, ExamSoft, plateformes internes\n⏰ Deadline : 2026-12-21 → calculer J-jours et caler les ressources dès maintenant.",
-    "deadline_action": "2026-12-21",
-    "status": "new",
-    "date_publication": "2026-11-27",
-    "email_draft": {
-      "subject": "AO Etablissement public territorial Grand Paris Grand Est — ISOGRAD souhaite candidater",
-      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"Prestations d'accompagnement linguistique (parcours vers l'emploi, la citoyenneté, l'autonomie sociale et familiale, la consolidation des compétences et la préparation aux évaluations linguistiques...\"\nDeadline : 2026-12-21\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://www.boamp.fr/pages/avis/?q=idweb:26-115232"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Acheteur public référencé sur l'AO",
-        "alternatives": [
-          "RAQ",
-          "Responsable des achats"
-        ],
-        "priorite": 1,
-        "raison": "Référent direct de la consultation",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=Etablissement+public+territorial+Grand+Paris+Grand+Est",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Etablissement%20public%20territorial%20Grand%20Paris%20Grand%20Est%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
-      },
-      {
-        "poste": "Décideur métier (variable selon segment)",
-        "alternatives": [
-          "Direction des examens (ESR)",
-          "Direction des soins (FPH)",
-          "DRH (Collectivité)"
-        ],
-        "priorite": 2,
-        "raison": "Sponsorise le besoin métier en amont",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=Etablissement+public+territorial+Grand+Paris+Grand+Est",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Etablissement%20public%20territorial%20Grand%20Paris%20Grand%20Est%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
-      }
-    ]
-  },
-  {
     "id": "sig-2026-12-07-4fccc4bcef2b",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Gemeente Velsen",
@@ -313,7 +261,7 @@
   },
   {
     "id": "sig-2026-11-25-686f491fcfbb",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "KEDGE BUSINESS SCHOOL",
@@ -364,60 +312,8 @@
     ]
   },
   {
-    "id": "sig-2026-11-30-4423faf5baf9",
-    "date_capture": "2026-12-14",
-    "vertical": "ao",
-    "sous_segment": "Marché public Collectivité",
-    "compte": "Ecole Régionale d'Administration Publique asbl",
-    "titre": "DEVELOPPEMENT DE PROGRAMMES ET DE MODULES D’APPRENTISSAGE EN E-LEARNING DANS LES THEMATIQUES DES MARCHES PUBLICS ET DE L’ORGANISATION FINANCIERE DES ADMINISTRATIONS COMMUNALES ET DES CPAS BRUXELLOIS",
-    "description": "[CPV 72212190] Voorwerp van de diensten van de opdracht: ONTWIKKELING VAN E-LEARNINGOPLEIDINGSPROGRAMMA’S EN -MODULES OVER OVERHEIDSOPDRACHTEN EN DE FINANCIËLE ORGANISATIE VAN DE BRUSSELSE GEMEENTEBESTUREN EN OCMW’S.  De overheidsopdracht is opgedeeld in percelen. De inschrijvers kunnen naar keuze een offerte indienen voor één of meerdere percelen.   Alle percelen van deze opdracht hebben betrekking op de uitwer",
-    "source": "BOSA (via Radar AO)",
-    "source_tier": 2,
-    "url": "https://www.publicprocurement.be/publication-workspaces/097d96ea-31ca-495a-947b-e94be11b7394/general",
-    "signal_type": "ao_publie",
-    "tier": 2,
-    "score": 75,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Récupérer le DCE complet** sur https://www.publicprocurement.be/publication-workspaces/097d96ea-31ca-495a-947b-e94be11b7394/general\n🎯 **Décideur cible** : DRH + Direction Numérique + RAQ Qualiopi (rechercher CNFPT territorial si volet formation)\n💡 **Angle de valeur** : ITS comme back-end éval intégrable à votre SI : banque de questions paramétrable, exports complets, multi-rôles candidat/admin/OF\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS : prestataires SIRH territoriaux, plateformes internes maison, Sphinx, EvalandGo\n⏰ Deadline : 2026-12-14 → calculer J-jours et caler les ressources dès maintenant.",
-    "deadline_action": "2026-12-14",
-    "status": "new",
-    "date_publication": "2026-11-30",
-    "email_draft": {
-      "subject": "AO Ecole Régionale d'Administration Publique asbl — ISOGRAD souhaite candidater",
-      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"DEVELOPPEMENT DE PROGRAMMES ET DE MODULES D’APPRENTISSAGE EN E-LEARNING DANS LES THEMATIQUES DES MARCHES PUBLICS ET DE L’ORGANISATION FINANCIERE DES ADMINISTRATIONS COMMUNALES ET DES CPAS BRUXELLOIS\"\nDeadline : 2026-12-14\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://www.publicprocurement.be/publication-workspaces/097d96ea-31ca-495a-947b-e94be11b7394/general"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Acheteur public référencé sur l'AO",
-        "alternatives": [
-          "RAQ",
-          "Responsable des achats"
-        ],
-        "priorite": 1,
-        "raison": "Référent direct de la consultation",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=Ecole+R%C3%A9gionale+d%27Administration+Publique+asbl",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Ecole%20R%C3%A9gionale%20d%27Administration%20Publique%20asbl%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
-      },
-      {
-        "poste": "Décideur métier (variable selon segment)",
-        "alternatives": [
-          "Direction des examens (ESR)",
-          "Direction des soins (FPH)",
-          "DRH (Collectivité)"
-        ],
-        "priorite": 2,
-        "raison": "Sponsorise le besoin métier en amont",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=Ecole+R%C3%A9gionale+d%27Administration+Publique+asbl",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Ecole%20R%C3%A9gionale%20d%27Administration%20Publique%20asbl%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
-      }
-    ]
-  },
-  {
     "id": "sig-2026-12-10-0d383f8b9603",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Centre Hospitalier Universitaire de Liège",
@@ -434,7 +330,7 @@
     ],
     "owner": "Charles",
     "action_reco": "📋 **Récupérer le DCE complet** sur https://www.publicprocurement.be/publication-workspaces/afc15f8d-d5e4-43c6-981b-c3b74ad2765c/general\n🎯 **Décideur cible** : Direction des examens + VP Pédagogie + DSI (vérifier organigramme via site officiel + LinkedIn Sales Nav)\n💡 **Angle de valeur** : ITS : plateforme d'hébergement d'examens (tests recrutement, contrôles, certifications internes) avec correction auto et reporting\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS probables : Explorance (cas Neoma), EvaluationKIT, Bluepulse, Aurion (ERP scolarité), ExamSoft, Pearson VUE, Caveon",
-    "deadline_action": "2026-12-21",
+    "deadline_action": "2026-12-23",
     "status": "new",
     "date_publication": "2026-12-10",
     "email_draft": {
@@ -468,112 +364,8 @@
     ]
   },
   {
-    "id": "sig-2026-12-09-d84ee9807898",
-    "date_capture": "2026-12-14",
-    "vertical": "ao",
-    "sous_segment": "Marché public — secteur à qualifier",
-    "compte": "Centrale d'achat Groupe MC-CM asbl",
-    "titre": "Belgique – Services de centres d'évaluation en vue du recrutement – RH Assessment centers",
-    "description": "[CPV 79635000] CM wenst een raamovereenkomst af te sluiten met één opdrachtnemer voor de uitvoering van assessments voor verschillende profielen en functieniveaus binnen CM Vlaanderen.",
-    "source": "TED (via Radar AO)",
-    "source_tier": 1,
-    "url": "https://ted.europa.eu/fr/notice/-/detail/853927-2026",
-    "signal_type": "ao_publie",
-    "tier": 2,
-    "score": 74,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Récupérer le DCE complet** sur https://ted.europa.eu/fr/notice/-/detail/853927-2026\n🎯 **Décideur cible** : À enrichir via LinkedIn Sales Nav + site officiel de l'acheteur\n💡 **Angle de valeur** : ITS : plateforme d'hébergement d'examens (tests recrutement, contrôles, certifications internes) avec correction auto et reporting\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS à mapper via questions de cadrage : Explorance, EvaluationKIT, Sphinx, EvalandGo, ExamSoft, plateformes internes\n⏰ Deadline : 2026-12-21 → calculer J-jours et caler les ressources dès maintenant.",
-    "deadline_action": "2026-12-21",
-    "status": "new",
-    "date_publication": "2026-12-09",
-    "email_draft": {
-      "subject": "AO Centrale d'achat Groupe MC-CM asbl — ISOGRAD souhaite candidater",
-      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"Belgique – Services de centres d'évaluation en vue du recrutement – RH Assessment centers\"\nDeadline : 2026-12-21\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://ted.europa.eu/fr/notice/-/detail/853927-2026"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Acheteur public référencé sur l'AO",
-        "alternatives": [
-          "RAQ",
-          "Responsable des achats"
-        ],
-        "priorite": 1,
-        "raison": "Référent direct de la consultation",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=Centrale+d%27achat+Groupe+MC-CM+asbl",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Centrale%20d%27achat%20Groupe%20MC-CM%20asbl%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
-      },
-      {
-        "poste": "Décideur métier (variable selon segment)",
-        "alternatives": [
-          "Direction des examens (ESR)",
-          "Direction des soins (FPH)",
-          "DRH (Collectivité)"
-        ],
-        "priorite": 2,
-        "raison": "Sponsorise le besoin métier en amont",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=Centrale+d%27achat+Groupe+MC-CM+asbl",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Centrale%20d%27achat%20Groupe%20MC-CM%20asbl%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-12-09-26428ba6ef1f",
-    "date_capture": "2026-12-14",
-    "vertical": "ao",
-    "sous_segment": "Marché public — secteur à qualifier",
-    "compte": "Centrale d'achat Groupe MC-CM asbl",
-    "titre": "RH Assessment centers",
-    "description": "[CPV 79635000] CM wenst een raamovereenkomst af te sluiten met één opdrachtnemer voor de uitvoering van assessments voor verschillende profielen en functieniveaus binnen CM Vlaanderen. CM-MC 2026_042 - 1 CM wenst een raamovereenkomst af te sluiten met één opdrachtnemer voor de uitvoering van assessments voor verschillende profielen en functieniveaus binnen CM Vlaanderen. Diensten van beoordelingscentrum voor aan",
-    "source": "BOSA (via Radar AO)",
-    "source_tier": 2,
-    "url": "https://www.publicprocurement.be/publication-workspaces/bca7847b-13f8-48d9-ba88-03f8d6165243/general",
-    "signal_type": "ao_publie",
-    "tier": 2,
-    "score": 74,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Récupérer le DCE complet** sur https://www.publicprocurement.be/publication-workspaces/bca7847b-13f8-48d9-ba88-03f8d6165243/general\n🎯 **Décideur cible** : À enrichir via LinkedIn Sales Nav + site officiel de l'acheteur\n💡 **Angle de valeur** : ITS : plateforme d'hébergement d'examens (tests recrutement, contrôles, certifications internes) avec correction auto et reporting\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS à mapper via questions de cadrage : Explorance, EvaluationKIT, Sphinx, EvalandGo, ExamSoft, plateformes internes\n⏰ Deadline : 2026-12-21 → calculer J-jours et caler les ressources dès maintenant.",
-    "deadline_action": "2026-12-21",
-    "status": "new",
-    "date_publication": "2026-12-09",
-    "email_draft": {
-      "subject": "AO Centrale d'achat Groupe MC-CM asbl — ISOGRAD souhaite candidater",
-      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"RH Assessment centers\"\nDeadline : 2026-12-21\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://www.publicprocurement.be/publication-workspaces/bca7847b-13f8-48d9-ba88-03f8d6165243/general"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Acheteur public référencé sur l'AO",
-        "alternatives": [
-          "RAQ",
-          "Responsable des achats"
-        ],
-        "priorite": 1,
-        "raison": "Référent direct de la consultation",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=Centrale+d%27achat+Groupe+MC-CM+asbl",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Centrale%20d%27achat%20Groupe%20MC-CM%20asbl%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
-      },
-      {
-        "poste": "Décideur métier (variable selon segment)",
-        "alternatives": [
-          "Direction des examens (ESR)",
-          "Direction des soins (FPH)",
-          "DRH (Collectivité)"
-        ],
-        "priorite": 2,
-        "raison": "Sponsorise le besoin métier en amont",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=Centrale+d%27achat+Groupe+MC-CM+asbl",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Centrale%20d%27achat%20Groupe%20MC-CM%20asbl%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
-      }
-    ]
-  },
-  {
     "id": "sig-2026-11-29-9d0147bd432d",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public OPCO",
     "compte": "OPCO 2i - Direction Appui aux branches et action prospective",
@@ -624,8 +416,60 @@
     ]
   },
   {
+    "id": "sig-2026-12-15-b11c313ce0ac",
+    "date_capture": "2026-12-16",
+    "vertical": "ao",
+    "sous_segment": "Marché public — secteur à qualifier",
+    "compte": "Concejalía Delegada del Área Específica de Contratación Pública Estratégica del Ayuntamiento de Málaga",
+    "titre": "Espagne – Services de certification – Acuerdo Marco para la realización de auditorías externas de certificación de los sistemas de gestión de los departamentos municipales del Ayuntamiento de Málaga",
+    "description": "[CPV 79132000] Fomento empleo y actividad empresarial, seguridad y departamentos internos / Cultura, Turismo, Deporte y Medio Ambiente / Desarrollo urbano y servicios municipales / Servicios Sociales, Educativos y de Proximidad",
+    "source": "TED (via Radar AO)",
+    "source_tier": 1,
+    "url": "https://ted.europa.eu/fr/notice/-/detail/870105-2026",
+    "signal_type": "ao_publie",
+    "tier": 2,
+    "score": 72,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Récupérer le DCE complet** sur https://ted.europa.eu/fr/notice/-/detail/870105-2026\n🎯 **Décideur cible** : À enrichir via LinkedIn Sales Nav + site officiel de l'acheteur\n💡 **Angle de valeur** : ITS comme plateforme de passation de la certification : banque de questions, proctoring, attestations opposables en audit\n💰 Montant estimé : 241 k€ → opportunité moyenne, traitement standard\n🥊 Concurrents ITS à mapper via questions de cadrage : Explorance, EvaluationKIT, Sphinx, EvalandGo, ExamSoft, plateformes internes\n⏰ Deadline : 2027-01-12 → calculer J-jours et caler les ressources dès maintenant.",
+    "deadline_action": "2027-01-12",
+    "status": "new",
+    "date_publication": "2026-12-15",
+    "email_draft": {
+      "subject": "AO Concejalía Delegada del Área Específica de Contratación Pública Estratégica del Ayuntamiento de Málaga — ISOGRAD souhaite candidater",
+      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"Espagne – Services de certification – Acuerdo Marco para la realización de auditorías externas de certificación de los sistemas de gestión de los departamentos municipales del Ayuntamiento de Málaga\"\nDeadline : 2027-01-12\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://ted.europa.eu/fr/notice/-/detail/870105-2026"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Acheteur public référencé sur l'AO",
+        "alternatives": [
+          "RAQ",
+          "Responsable des achats"
+        ],
+        "priorite": 1,
+        "raison": "Référent direct de la consultation",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=Concejal%C3%ADa+Delegada+del+%C3%81rea+Espec%C3%ADfica+de+Contrataci%C3%B3n+P%C3%BAblica+Estrat%C3%A9gica+del+Ayuntamiento+de+M%C3%A1laga",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Concejal%C3%ADa%20Delegada%20del%20%C3%81rea%20Espec%C3%ADfica%20de%20Contrataci%C3%B3n%20P%C3%BAblica%20Estrat%C3%A9gica%20del%20Ayuntamiento%20de%20M%C3%A1laga%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
+      },
+      {
+        "poste": "Décideur métier (variable selon segment)",
+        "alternatives": [
+          "Direction des examens (ESR)",
+          "Direction des soins (FPH)",
+          "DRH (Collectivité)"
+        ],
+        "priorite": 2,
+        "raison": "Sponsorise le besoin métier en amont",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=Concejal%C3%ADa+Delegada+del+%C3%81rea+Espec%C3%ADfica+de+Contrataci%C3%B3n+P%C3%BAblica+Estrat%C3%A9gica+del+Ayuntamiento+de+M%C3%A1laga",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Concejal%C3%ADa%20Delegada%20del%20%C3%81rea%20Espec%C3%ADfica%20de%20Contrataci%C3%B3n%20P%C3%BAblica%20Estrat%C3%A9gica%20del%20Ayuntamiento%20de%20M%C3%A1laga%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-12-04-74d38a680094",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "York St John University",
@@ -676,8 +520,60 @@
     ]
   },
   {
+    "id": "sig-2026-12-09-d84ee9807898",
+    "date_capture": "2026-12-16",
+    "vertical": "ao",
+    "sous_segment": "Marché public — secteur à qualifier",
+    "compte": "Centrale d'achat Groupe MC-CM asbl",
+    "titre": "Belgique – Services de centres d'évaluation en vue du recrutement – RH Assessment centers",
+    "description": "[CPV 79635000] CM wenst een raamovereenkomst af te sluiten met één opdrachtnemer voor de uitvoering van assessments voor verschillende profielen en functieniveaus binnen CM Vlaanderen.",
+    "source": "TED (via Radar AO)",
+    "source_tier": 1,
+    "url": "https://ted.europa.eu/fr/notice/-/detail/853927-2026",
+    "signal_type": "ao_publie",
+    "tier": 2,
+    "score": 70,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Récupérer le DCE complet** sur https://ted.europa.eu/fr/notice/-/detail/853927-2026\n🎯 **Décideur cible** : À enrichir via LinkedIn Sales Nav + site officiel de l'acheteur\n💡 **Angle de valeur** : ITS : plateforme d'hébergement d'examens (tests recrutement, contrôles, certifications internes) avec correction auto et reporting\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS à mapper via questions de cadrage : Explorance, EvaluationKIT, Sphinx, EvalandGo, ExamSoft, plateformes internes\n⏰ Deadline : 2026-12-21 → calculer J-jours et caler les ressources dès maintenant.",
+    "deadline_action": "2026-12-21",
+    "status": "new",
+    "date_publication": "2026-12-09",
+    "email_draft": {
+      "subject": "AO Centrale d'achat Groupe MC-CM asbl — ISOGRAD souhaite candidater",
+      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"Belgique – Services de centres d'évaluation en vue du recrutement – RH Assessment centers\"\nDeadline : 2026-12-21\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://ted.europa.eu/fr/notice/-/detail/853927-2026"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Acheteur public référencé sur l'AO",
+        "alternatives": [
+          "RAQ",
+          "Responsable des achats"
+        ],
+        "priorite": 1,
+        "raison": "Référent direct de la consultation",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=Centrale+d%27achat+Groupe+MC-CM+asbl",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Centrale%20d%27achat%20Groupe%20MC-CM%20asbl%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
+      },
+      {
+        "poste": "Décideur métier (variable selon segment)",
+        "alternatives": [
+          "Direction des examens (ESR)",
+          "Direction des soins (FPH)",
+          "DRH (Collectivité)"
+        ],
+        "priorite": 2,
+        "raison": "Sponsorise le besoin métier en amont",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=Centrale+d%27achat+Groupe+MC-CM+asbl",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Centrale%20d%27achat%20Groupe%20MC-CM%20asbl%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-12-14-b6aa50a980da",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "SNCB",
@@ -729,7 +625,7 @@
   },
   {
     "id": "sig-2026-11-24-9c6bdc771e98",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Universiteit Gent",
@@ -781,7 +677,7 @@
   },
   {
     "id": "sig-2026-11-06-3b916fffd504",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "VISTA college",
@@ -833,7 +729,7 @@
   },
   {
     "id": "sig-2026-12-08-64827ac550da",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "EPLEFPA Besançon",
@@ -885,7 +781,7 @@
   },
   {
     "id": "sig-2026-12-14-787232723dc8",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "SNCB-Procurement",
@@ -937,7 +833,7 @@
   },
   {
     "id": "sig-2026-11-26-8313e2456334",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Université d'Angers",
@@ -989,7 +885,7 @@
   },
   {
     "id": "sig-2026-12-07-a3a5c999f895",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
@@ -1041,7 +937,7 @@
   },
   {
     "id": "sig-2026-11-11-8fbeb105528b",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "CENTRE FRANCOIS BACLESSE",
@@ -1093,7 +989,7 @@
   },
   {
     "id": "sig-2026-11-24-0602132e4b9a",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Open Universiteit",
@@ -1145,7 +1041,7 @@
   },
   {
     "id": "sig-2026-11-24-52126e74fdd6",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Institut National d'Assurance Maladie - Invalidité",
@@ -1197,7 +1093,7 @@
   },
   {
     "id": "sig-2026-12-09-c7cfd0e72707",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Direction de la Technique et de l'Innovation",
@@ -1249,7 +1145,7 @@
   },
   {
     "id": "sig-2026-12-10-97328b98dd21",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Universitair Medisch Centrum Groningen (UMCG) / Poliklinische Apotheek UMCG",
@@ -1301,7 +1197,7 @@
   },
   {
     "id": "sig-2026-12-11-8908a5149b5c",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Stichting Gilde Opleidingen",
@@ -1352,30 +1248,30 @@
     ]
   },
   {
-    "id": "sig-2026-11-30-7b3c81b2f9dc",
-    "date_capture": "2026-12-14",
+    "id": "sig-2026-11-27-6e9d94cfdfce",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
-    "compte": "Opérateur de Transport de Wallonie",
-    "titre": "Outil d'évaluation du préjudice corporel",
-    "description": "[CPV 72268000] L'OTW a besoin d'acquérir et d'utiliser un outil en ligne lui facilitant le calcul de préjudice corporel et matériel du tiers afin de pouvoir indemniser la victime sur base de la législation en vigueur en Belgique.  DT-SEP-2026-02 - 1 L'OTW a besoin d'acquérir et d'utiliser un outil en ligne lui facilitant le calcul de préjudice corporel et matériel du tiers afin de pouvoir indemniser la victime s",
-    "source": "BOSA (via Radar AO)",
-    "source_tier": 2,
-    "url": "https://www.publicprocurement.be/publication-workspaces/e6e2afdc-2bbf-4d9a-9445-d4f9af192ca8/general",
+    "compte": "Etablissement public territorial Grand Paris Grand Est",
+    "titre": "Prestations d'accompagnement linguistique (parcours vers l'emploi, la citoyenneté, l'autonomie sociale et familiale, la consolidation des compétences et la préparation aux évaluations linguistiques...",
+    "description": "Prestations d'accompagnement linguistique (parcours vers l'emploi, la citoyenneté, l'autonomie sociale et familiale, la consolidation des compétences et la préparation aux évaluations linguistiques.... Descripteurs : Prestations de services.",
+    "source": "BOAMP (API directe)",
+    "source_tier": 1,
+    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115232",
     "signal_type": "ao_publie",
     "tier": 2,
-    "score": 65,
+    "score": 63,
     "produit_match": [
       "ITS"
     ],
     "owner": "Charles",
-    "action_reco": "📋 **Récupérer le DCE complet** sur https://www.publicprocurement.be/publication-workspaces/e6e2afdc-2bbf-4d9a-9445-d4f9af192ca8/general\n🎯 **Décideur cible** : À enrichir via LinkedIn Sales Nav + site officiel de l'acheteur\n💡 **Angle de valeur** : ITS comme plateforme d'évaluation : sécurité examens, RGPD UE, accessibilité RGAA, intégration LMS/ERP\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS à mapper via questions de cadrage : Explorance, EvaluationKIT, Sphinx, EvalandGo, ExamSoft, plateformes internes",
+    "action_reco": "📋 **Récupérer le DCE complet** sur https://www.boamp.fr/pages/avis/?q=idweb:26-115232\n🎯 **Décideur cible** : À enrichir via LinkedIn Sales Nav + site officiel de l'acheteur\n💡 **Angle de valeur** : ITS : plateforme d'hébergement d'examens (tests recrutement, contrôles, certifications internes) avec correction auto et reporting\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS à mapper via questions de cadrage : Explorance, EvaluationKIT, Sphinx, EvalandGo, ExamSoft, plateformes internes\n⏰ Deadline : 2026-12-21 → calculer J-jours et caler les ressources dès maintenant.",
     "deadline_action": "2026-12-21",
     "status": "new",
-    "date_publication": "2026-11-30",
+    "date_publication": "2026-11-27",
     "email_draft": {
-      "subject": "AO Opérateur de Transport de Wallonie — ISOGRAD souhaite candidater",
-      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"Outil d'évaluation du préjudice corporel\"\nDeadline : à définir\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://www.publicprocurement.be/publication-workspaces/e6e2afdc-2bbf-4d9a-9445-d4f9af192ca8/general"
+      "subject": "AO Etablissement public territorial Grand Paris Grand Est — ISOGRAD souhaite candidater",
+      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"Prestations d'accompagnement linguistique (parcours vers l'emploi, la citoyenneté, l'autonomie sociale et familiale, la consolidation des compétences et la préparation aux évaluations linguistiques...\"\nDeadline : 2026-12-21\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://www.boamp.fr/pages/avis/?q=idweb:26-115232"
     },
     "contacts_cibles": [
       {
@@ -1386,8 +1282,8 @@
         ],
         "priorite": 1,
         "raison": "Référent direct de la consultation",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=Op%C3%A9rateur+de+Transport+de+Wallonie",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Op%C3%A9rateur%20de%20Transport%20de%20Wallonie%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=Etablissement+public+territorial+Grand+Paris+Grand+Est",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Etablissement%20public%20territorial%20Grand%20Paris%20Grand%20Est%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
       },
       {
         "poste": "Décideur métier (variable selon segment)",
@@ -1398,14 +1294,14 @@
         ],
         "priorite": 2,
         "raison": "Sponsorise le besoin métier en amont",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=Op%C3%A9rateur+de+Transport+de+Wallonie",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Op%C3%A9rateur%20de%20Transport%20de%20Wallonie%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=Etablissement+public+territorial+Grand+Paris+Grand+Est",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Etablissement%20public%20territorial%20Grand%20Paris%20Grand%20Est%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
       }
     ]
   },
   {
     "id": "sig-2026-11-18-fcbb309c9024",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "CMAR Occitanie",
@@ -1457,7 +1353,7 @@
   },
   {
     "id": "sig-2026-11-03-0330ca69cd02",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Société nationale SNCF",
@@ -1508,8 +1404,60 @@
     ]
   },
   {
+    "id": "sig-2026-12-09-26428ba6ef1f",
+    "date_capture": "2026-12-16",
+    "vertical": "ao",
+    "sous_segment": "Marché public — secteur à qualifier",
+    "compte": "Centrale d'achat Groupe MC-CM asbl",
+    "titre": "RH Assessment centers",
+    "description": "[CPV 79635000] CM wenst een raamovereenkomst af te sluiten met één opdrachtnemer voor de uitvoering van assessments voor verschillende profielen en functieniveaus binnen CM Vlaanderen. CM-MC 2026_042 - 1 CM wenst een raamovereenkomst af te sluiten met één opdrachtnemer voor de uitvoering van assessments voor verschillende profielen en functieniveaus binnen CM Vlaanderen. Diensten van beoordelingscentrum voor aan",
+    "source": "BOSA (via Radar AO)",
+    "source_tier": 2,
+    "url": "https://www.publicprocurement.be/publication-workspaces/bca7847b-13f8-48d9-ba88-03f8d6165243/general",
+    "signal_type": "ao_publie",
+    "tier": 3,
+    "score": 59,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Récupérer le DCE complet** sur https://www.publicprocurement.be/publication-workspaces/bca7847b-13f8-48d9-ba88-03f8d6165243/general\n🎯 **Décideur cible** : À enrichir via LinkedIn Sales Nav + site officiel de l'acheteur\n💡 **Angle de valeur** : ITS : plateforme d'hébergement d'examens (tests recrutement, contrôles, certifications internes) avec correction auto et reporting\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS à mapper via questions de cadrage : Explorance, EvaluationKIT, Sphinx, EvalandGo, ExamSoft, plateformes internes\n⏰ Deadline : 2026-12-21 → calculer J-jours et caler les ressources dès maintenant.",
+    "deadline_action": "2026-12-21",
+    "status": "new",
+    "date_publication": "2026-12-09",
+    "email_draft": {
+      "subject": "AO Centrale d'achat Groupe MC-CM asbl — ISOGRAD souhaite candidater",
+      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"RH Assessment centers\"\nDeadline : 2026-12-21\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://www.publicprocurement.be/publication-workspaces/bca7847b-13f8-48d9-ba88-03f8d6165243/general"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Acheteur public référencé sur l'AO",
+        "alternatives": [
+          "RAQ",
+          "Responsable des achats"
+        ],
+        "priorite": 1,
+        "raison": "Référent direct de la consultation",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=Centrale+d%27achat+Groupe+MC-CM+asbl",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Centrale%20d%27achat%20Groupe%20MC-CM%20asbl%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
+      },
+      {
+        "poste": "Décideur métier (variable selon segment)",
+        "alternatives": [
+          "Direction des examens (ESR)",
+          "Direction des soins (FPH)",
+          "DRH (Collectivité)"
+        ],
+        "priorite": 2,
+        "raison": "Sponsorise le besoin métier en amont",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=Centrale+d%27achat+Groupe+MC-CM+asbl",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Centrale%20d%27achat%20Groupe%20MC-CM%20asbl%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-11-02-f78701744e59",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Commissariat à l'énergie atomique et aux énergies alternatives",
@@ -1561,7 +1509,7 @@
   },
   {
     "id": "sig-2026-11-10-5c97de354a4c",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "CENTRE NATIONAL D'ETUDES SPATIALES - TOULOUSE",
@@ -1612,112 +1560,8 @@
     ]
   },
   {
-    "id": "sig-2026-11-26-6318ae0cbd48",
-    "date_capture": "2026-12-14",
-    "vertical": "ao",
-    "sous_segment": "Marché public — secteur à qualifier",
-    "compte": "INASEP",
-    "titre": "Audit externe de certification ISO 9001, 14001, et EMAS des Services de distribution d'eau, d'épuration des eaux usées, et des services supports de l'INASEP (période 2027-2029)",
-    "description": "[CPV 79132000] Objet des services :  AUDITS EXTERNES DE SUIVI ET DE CERTIFICATION DES REFERENTIELS CI-DESSOUS POUR LA PÉRIODE 2027-2029 :  • Norme ISO 9001 : 2015 ou sa version ultérieure éventuelle publiée en cours de marché • Norme ISO 14001 : 2015 ou sa version ultérieure éventuelle publiée en cours de marché ; • Règlement EMAS en vigueur à la date de l’audit. Au jour de l’établissement du cahier des charges,",
-    "source": "BOSA (via Radar AO)",
-    "source_tier": 2,
-    "url": "https://www.publicprocurement.be/publication-workspaces/04ae8e2c-6d7d-40e3-a0f4-6061caf311a3/general",
-    "signal_type": "ao_publie",
-    "tier": 3,
-    "score": 57,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Récupérer le DCE complet** sur https://www.publicprocurement.be/publication-workspaces/04ae8e2c-6d7d-40e3-a0f4-6061caf311a3/general\n🎯 **Décideur cible** : À enrichir via LinkedIn Sales Nav + site officiel de l'acheteur\n💡 **Angle de valeur** : ITS comme plateforme de passation de la certification : banque de questions, proctoring, attestations opposables en audit\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS à mapper via questions de cadrage : Explorance, EvaluationKIT, Sphinx, EvalandGo, ExamSoft, plateformes internes\n⏰ Deadline : 2026-12-15 → calculer J-jours et caler les ressources dès maintenant.",
-    "deadline_action": "2026-12-15",
-    "status": "new",
-    "date_publication": "2026-11-26",
-    "email_draft": {
-      "subject": "AO INASEP — ISOGRAD souhaite candidater",
-      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"Audit externe de certification ISO 9001, 14001, et EMAS des Services de distribution d'eau, d'épuration des eaux usées, et des services supports de l'INASEP (période 2027-2029)\"\nDeadline : 2026-12-15\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://www.publicprocurement.be/publication-workspaces/04ae8e2c-6d7d-40e3-a0f4-6061caf311a3/general"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Acheteur public référencé sur l'AO",
-        "alternatives": [
-          "RAQ",
-          "Responsable des achats"
-        ],
-        "priorite": 1,
-        "raison": "Référent direct de la consultation",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=INASEP",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22INASEP%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
-      },
-      {
-        "poste": "Décideur métier (variable selon segment)",
-        "alternatives": [
-          "Direction des examens (ESR)",
-          "Direction des soins (FPH)",
-          "DRH (Collectivité)"
-        ],
-        "priorite": 2,
-        "raison": "Sponsorise le besoin métier en amont",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=INASEP",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22INASEP%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-10-15-3f6b6b45fbf6",
-    "date_capture": "2026-12-14",
-    "vertical": "ao",
-    "sous_segment": "Marché public — secteur à qualifier",
-    "compte": "CNRS Délégation ALSACE",
-    "titre": "Procédure négociée sans publicité ni mise en concurrence",
-    "description": "Maintenance préventive et curative d’un microscope électronique en transmission (MET) à haute résolution",
-    "source": "TED (Tenders Electronic Daily UE)",
-    "source_tier": 1,
-    "url": "https://ted.europa.eu/fr/notice/-/detail/712088-2026",
-    "signal_type": "ao_publie",
-    "tier": 3,
-    "score": 50,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Récupérer le DCE complet** sur https://ted.europa.eu/fr/notice/-/detail/712088-2026\n🎯 **Décideur cible** : À enrichir via LinkedIn Sales Nav + site officiel de l'acheteur\n💡 **Angle de valeur** : ITS pour la passation des batteries psychométriques : tests adaptatifs, banque de questions calibrées, rapports automatiques\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS à mapper via questions de cadrage : Explorance, EvaluationKIT, Sphinx, EvalandGo, ExamSoft, plateformes internes",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-10-15",
-    "email_draft": {
-      "subject": "AO CNRS Délégation ALSACE — ISOGRAD souhaite candidater",
-      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"Procédure négociée sans publicité ni mise en concurrence\"\nDeadline : à définir\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://ted.europa.eu/fr/notice/-/detail/712088-2026"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Acheteur public référencé sur l'AO",
-        "alternatives": [
-          "RAQ",
-          "Responsable des achats"
-        ],
-        "priorite": 1,
-        "raison": "Référent direct de la consultation",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=CNRS+D%C3%A9l%C3%A9gation+ALSACE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CNRS%20D%C3%A9l%C3%A9gation%20ALSACE%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
-      },
-      {
-        "poste": "Décideur métier (variable selon segment)",
-        "alternatives": [
-          "Direction des examens (ESR)",
-          "Direction des soins (FPH)",
-          "DRH (Collectivité)"
-        ],
-        "priorite": 2,
-        "raison": "Sponsorise le besoin métier en amont",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=CNRS+D%C3%A9l%C3%A9gation+ALSACE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CNRS%20D%C3%A9l%C3%A9gation%20ALSACE%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
-      }
-    ]
-  },
-  {
     "id": "sig-2026-10-20-cdee17d7eb6f",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Université de technologie de Compiègne (U.T.C.)",
@@ -1769,7 +1613,7 @@
   },
   {
     "id": "sig-2026-10-21-36d0de3e9d4e",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Ecole Régionale d'Administration publique ASBL",
@@ -1821,7 +1665,7 @@
   },
   {
     "id": "sig-2026-10-22-48b0b2c20181",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Ifremer",
@@ -1873,7 +1717,7 @@
   },
   {
     "id": "sig-2026-10-27-18e39b0a6ead",
-    "date_capture": "2026-12-14",
+    "date_capture": "2026-12-16",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "AFNOR",
