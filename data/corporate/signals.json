@@ -1,94 +1,7 @@
 [
   {
-    "id": "sig-2026-12-03-3737b0e51720",
-    "date_capture": "2026-12-16",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "Picnic",
-    "titre": "Picnic va recruter plus de 230 personnes d'ici fin janvier",
-    "description": "Picnic va recruter plus de 230 personnes d'ici fin janvier Lineaires",
-    "source": "Lineaires (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWNSOGdMUUNONkE3WGw2LWFxSzN4bXFQY29vOVVJZHRuV1pmZ0ZzVGYtcXVIVk9EeTQ4R3JjT3BvUTJBdVFLOEdaNER3ekVfTXNwUDVVXy1kbmZQODR5clEyZDdBY0tNMmRGQ3d5ZW53UFR3eExGdG5xTTZjNzM5VW9xemlkaE9ISWFxSllnd215QTJsTWtMeWJCQXY5XzNsRHc?oc=5",
-    "signal_type": "plan_recrutement",
-    "tier": 1,
-    "score": 93,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": null,
-    "action_reco": "Picnic : ~230 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-12-03",
-    "email_draft": {
-      "subject": "Picnic — fiabiliser la pré-qualification de vos recrutements",
-      "body": "Bonjour,\n\nJ'ai lu que Picnic prépare une campagne de recrutement importante (Picnic va recruter plus de 230 personnes d'ici fin janvier…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
-      "url_source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWNSOGdMUUNONkE3WGw2LWFxSzN4bXFQY29vOVVJZHRuV1pmZ0ZzVGYtcXVIVk9EeTQ4R3JjT3BvUTJBdVFLOEdaNER3ekVfTXNwUDVVXy1kbmZQODR5clEyZDdBY0tNMmRGQ3d5ZW53UFR3eExGdG5xTTZjNzM5VW9xemlkaE9ISWFxSllnd215QTJsTWtMeWJCQXY5XzNsRHc?oc=5"
-    },
-    "contacts_cibles": []
-  },
-  {
-    "id": "sig-2026-12-01-8203ee743300",
-    "date_capture": "2026-12-16",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "Septeo",
-    "titre": "Le groupe Septeo va recruter environ 600 personnes en 2027",
-    "description": "Le groupe Septeo va recruter environ 600 personnes en 2027 Midi Libre",
-    "source": "Midi Libre (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVZJU25NUXd4RnJsZVVSaVZHTDl4X3huSGFwOVpHUnZYdW9ack82M1J6Wm5JZWN0RExMdERGNDJqNHpNak9FRW0ySm40d2M5REY1VTZtMmxMZHFjbUlRa3FoYUlHRmZhMGZYSi1wZ1M4QW8zVDgxSmcwWTJYWmswUVhzRTNReFpsT01sTkVZbFVNdlhkc2R3STFwdjJ4YmdCdXlTNlpyT3pjOVk?oc=5",
-    "signal_type": "plan_recrutement",
-    "tier": 1,
-    "score": 93,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": null,
-    "action_reco": "Septeo : ~600 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-12-01",
-    "email_draft": {
-      "subject": "Septeo — fiabiliser la pré-qualification de vos recrutements",
-      "body": "Bonjour,\n\nJ'ai lu que Septeo prépare une campagne de recrutement importante (Le groupe Septeo va recruter environ 600 personnes en 2027…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
-      "url_source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVZJU25NUXd4RnJsZVVSaVZHTDl4X3huSGFwOVpHUnZYdW9ack82M1J6Wm5JZWN0RExMdERGNDJqNHpNak9FRW0ySm40d2M5REY1VTZtMmxMZHFjbUlRa3FoYUlHRmZhMGZYSi1wZ1M4QW8zVDgxSmcwWTJYWmswUVhzRTNReFpsT01sTkVZbFVNdlhkc2R3STFwdjJ4YmdCdXlTNlpyT3pjOVk?oc=5"
-    },
-    "contacts_cibles": []
-  },
-  {
-    "id": "sig-2026-11-17-57d447baf35b",
-    "date_capture": "2026-12-16",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "Renault",
-    "titre": "Renault va recruter 2 000 salariés en France, mais prévoit plus de 1 000 départs volontaires",
-    "description": "Renault va recruter 2 000 salariés en France, mais prévoit plus de 1 000 départs volontaires Motor1.com France",
-    "source": "Motor1.com France (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZzVNUFlmS0tqN1FYSmhiZHdpSHJKUWxwT0JfOUREX0RKTXNsOTlrS01LcGlYWW1CN19LMkV3cVVIX2tRVmpfczNva3pXRnk1QS1tYkU2dEh6enFhYVFvMjlKakdTeDdPQ19hZk5ubGZNT3dreU8zYlRkV09vV0pjTjZpWmpYRE44c0s5eGVEYWEzZEFHOXJRSHlTZ190emJHM1ZMbWV2UWJRV1Vy?oc=5",
-    "signal_type": "plan_recrutement",
-    "tier": 1,
-    "score": 93,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": null,
-    "action_reco": "Renault : ~2000 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-17",
-    "email_draft": {
-      "subject": "Renault — fiabiliser la pré-qualification de vos recrutements",
-      "body": "Bonjour,\n\nJ'ai lu que Renault prépare une campagne de recrutement importante (Renault va recruter 2 000 salariés en France, mais prévoit plus de 1 000 départs volontair…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
-      "url_source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZzVNUFlmS0tqN1FYSmhiZHdpSHJKUWxwT0JfOUREX0RKTXNsOTlrS01LcGlYWW1CN19LMkV3cVVIX2tRVmpfczNva3pXRnk1QS1tYkU2dEh6enFhYVFvMjlKakdTeDdPQ19hZk5ubGZNT3dreU8zYlRkV09vV0pjTjZpWmpYRE44c0s5eGVEYWEzZEFHOXJRSHlTZ190emJHM1ZMbWV2UWJRV1Vy?oc=5"
-    },
-    "contacts_cibles": []
-  },
-  {
     "id": "sig-2026-12-15-d33b39dc480d",
-    "date_capture": "2026-12-16",
+    "date_capture": "2026-12-17",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Maddyness)",
     "compte": "Mistral",
@@ -151,7 +64,7 @@
   },
   {
     "id": "sig-2026-12-14-58291fd6ba5e",
-    "date_capture": "2026-12-16",
+    "date_capture": "2026-12-17",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "Monzo",
