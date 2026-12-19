@@ -1,7 +1,7 @@
 [
   {
     "id": "sig-2026-12-15-8b304f5c84a6",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "ACE EDUCATION",
@@ -64,7 +64,7 @@
   },
   {
     "id": "sig-2026-12-15-f7973e98955a",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "CESI",
@@ -127,12 +127,12 @@
   },
   {
     "id": "sig-2026-12-15-ff7c7f6e6a63",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EFAP LILLE-EUROPE SAS",
     "titre": "Nouvelle fiche RNCP43132 — Manager de contenu audiovisuel",
-    "description": "Manager de contenu audiovisuel. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : EFAP LILLE-EUROPE SAS, EFAP RHONE-ALPES SAS, EFAP-ICART AQUITAINE SAS ….",
+    "description": "Manager de contenu audiovisuel. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : EFAP LILLE-EUROPE SAS, EFAP-ICART AQUITAINE SAS, EFAP RHONE-ALPES SAS ….",
     "source": "France Compétences",
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/43132/",
@@ -190,7 +190,7 @@
   },
   {
     "id": "sig-2026-12-15-afc88d59a55f",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "PAZEL",
@@ -252,13 +252,13 @@
     ]
   },
   {
-    "id": "sig-2026-12-15-7a4732f6063a",
-    "date_capture": "2026-12-18",
+    "id": "sig-2026-12-15-0041fd589fb6",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
-    "compte": "EFAP-ICART AQUITAINE SAS",
+    "compte": "EFAP LILLE-EUROPE SAS",
     "titre": "Nouvelle fiche RNCP43135 — Manager de l'événementiel",
-    "description": "Manager de l'événementiel. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : EFAP-ICART AQUITAINE SAS, GROUPE EDH SAS, EFAP LILLE-EUROPE SAS ….",
+    "description": "Manager de l'événementiel. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : EFAP LILLE-EUROPE SAS, EFAP-ICART AQUITAINE SAS, GROUPE EDH SAS ….",
     "source": "France Compétences",
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/43135/",
@@ -274,7 +274,7 @@
     "status": "new",
     "date_publication": "2026-12-15",
     "email_draft": {
-      "subject": "EFAP-ICART AQUITAINE SAS — Manager de l'événementiel : comment vous outillez la passation ?",
+      "subject": "EFAP LILLE-EUROPE SAS — Manager de l'événementiel : comment vous outillez la passation ?",
       "body": "Bonjour,\n\nJ'ai noté votre actualité : « Manager de l'événementiel ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43135/"
     },
     "contacts_cibles": [
@@ -287,8 +287,8 @@
         ],
         "priorite": 1,
         "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=EFAP-ICART+AQUITAINE+SAS",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22EFAP-ICART%20AQUITAINE%20SAS%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=EFAP+LILLE-EUROPE+SAS",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22EFAP%20LILLE-EUROPE%20SAS%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
       },
       {
         "poste": "Directeur(rice) qualité / Responsable Qualiopi",
@@ -298,8 +298,8 @@
         ],
         "priorite": 2,
         "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=EFAP-ICART+AQUITAINE+SAS",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22EFAP-ICART%20AQUITAINE%20SAS%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=EFAP+LILLE-EUROPE+SAS",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22EFAP%20LILLE-EUROPE%20SAS%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
       },
       {
         "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
@@ -309,14 +309,14 @@
         ],
         "priorite": 3,
         "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=EFAP-ICART+AQUITAINE+SAS",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22EFAP-ICART%20AQUITAINE%20SAS%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=EFAP+LILLE-EUROPE+SAS",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22EFAP%20LILLE-EUROPE%20SAS%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
       }
     ]
   },
   {
     "id": "sig-2026-12-15-9d038b6f3d1c",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "LE WAGON",
@@ -379,7 +379,7 @@
   },
   {
     "id": "sig-2026-12-15-b198a9d8d3ca",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "LE WAGON",
@@ -441,13 +441,13 @@
     ]
   },
   {
-    "id": "sig-2026-12-15-d50e799dc938",
-    "date_capture": "2026-12-18",
+    "id": "sig-2026-12-15-34bed04bc02c",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
-    "compte": "CENTRE D'ETUDES EUROPEEN OUEST",
+    "compte": "CENTRE ETUDES EUROPEEN RHONE ALPES",
     "titre": "Nouvelle fiche RNCP43145 — Responsable d'activités commerciales",
-    "description": "Responsable d'activités commerciales. Type :  (Niveau 6). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : CENTRE D'ETUDES EUROPEEN OUEST, MBA INSTITUTE, ADEFI FORMATION ….",
+    "description": "Responsable d'activités commerciales. Type :  (Niveau 6). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : CENTRE ETUDES EUROPEEN RHONE ALPES, MBA INSTITUTE, ADEFI FORMATION ….",
     "source": "France Compétences",
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/43145/",
@@ -463,7 +463,7 @@
     "status": "new",
     "date_publication": "2026-12-15",
     "email_draft": {
-      "subject": "CENTRE D'ETUDES EUROPEEN OUEST — Responsable d'activités commerciales : comment vous outillez la passation ?",
+      "subject": "CENTRE ETUDES EUROPEEN RHONE ALPES — Responsable d'activités commerciales : comment vous outillez la passation ?",
       "body": "Bonjour,\n\nJ'ai noté votre actualité : « Responsable d'activités commerciales ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43145/"
     },
     "contacts_cibles": [
@@ -476,8 +476,8 @@
         ],
         "priorite": 1,
         "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+OUEST",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20OUEST%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CENTRE+ETUDES+EUROPEEN+RHONE+ALPES",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20ETUDES%20EUROPEEN%20RHONE%20ALPES%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
       },
       {
         "poste": "Directeur(rice) qualité / Responsable Qualiopi",
@@ -487,8 +487,8 @@
         ],
         "priorite": 2,
         "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+OUEST",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20OUEST%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CENTRE+ETUDES+EUROPEEN+RHONE+ALPES",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20ETUDES%20EUROPEEN%20RHONE%20ALPES%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
       },
       {
         "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
@@ -498,19 +498,19 @@
         ],
         "priorite": 3,
         "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+OUEST",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20OUEST%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CENTRE+ETUDES+EUROPEEN+RHONE+ALPES",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20ETUDES%20EUROPEEN%20RHONE%20ALPES%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
       }
     ]
   },
   {
-    "id": "sig-2026-12-15-6212d1a6b625",
-    "date_capture": "2026-12-18",
+    "id": "sig-2026-12-15-2e6384022591",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
-    "compte": "CENTRE D'ETUDES EUROPEEN MEDITERRANEE",
+    "compte": "ADEFI FORMATION",
     "titre": "Nouvelle fiche RNCP43146 — Responsable commercial en vins",
-    "description": "Responsable commercial en vins. Type :  (Niveau 6). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : CENTRE D'ETUDES EUROPEEN MEDITERRANEE, CENTRE D'ETUDES EUROPEEN DU SUD OUEST, ADEFI FORMATION ….",
+    "description": "Responsable commercial en vins. Type :  (Niveau 6). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : ADEFI FORMATION, CENTRE D'ETUDES EUROPEEN OUEST, CTRE ETUDES FORMATION ALPES SAVOIE ….",
     "source": "France Compétences",
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/43146/",
@@ -526,7 +526,7 @@
     "status": "new",
     "date_publication": "2026-12-15",
     "email_draft": {
-      "subject": "CENTRE D'ETUDES EUROPEEN MEDITERRANEE — Responsable commercial en vins : comment vous outillez la passation ?",
+      "subject": "ADEFI FORMATION — Responsable commercial en vins : comment vous outillez la passation ?",
       "body": "Bonjour,\n\nJ'ai noté votre actualité : « Responsable commercial en vins ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43146/"
     },
     "contacts_cibles": [
@@ -539,8 +539,8 @@
         ],
         "priorite": 1,
         "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+MEDITERRANEE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20MEDITERRANEE%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=ADEFI+FORMATION",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ADEFI%20FORMATION%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
       },
       {
         "poste": "Directeur(rice) qualité / Responsable Qualiopi",
@@ -550,8 +550,8 @@
         ],
         "priorite": 2,
         "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+MEDITERRANEE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20MEDITERRANEE%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=ADEFI+FORMATION",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ADEFI%20FORMATION%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
       },
       {
         "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
@@ -561,14 +561,14 @@
         ],
         "priorite": 3,
         "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+MEDITERRANEE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20MEDITERRANEE%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=ADEFI+FORMATION",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ADEFI%20FORMATION%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
       }
     ]
   },
   {
     "id": "sig-2026-12-15-66ec79cc6e5c",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "OPENCLASSROOMS",
@@ -631,7 +631,7 @@
   },
   {
     "id": "sig-2026-12-15-f5a072b0099a",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "IP-FORMATION",
@@ -694,7 +694,7 @@
   },
   {
     "id": "sig-2026-12-15-cdf71729b748",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "IKAI",
@@ -757,7 +757,7 @@
   },
   {
     "id": "sig-2026-12-15-1a536865ce74",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 5",
     "compte": "INSTITUT NAUTIQUE BRETAGNE",
@@ -819,8 +819,71 @@
     ]
   },
   {
+    "id": "sig-2026-12-15-bd09f5a37d54",
+    "date_capture": "2026-12-19",
+    "vertical": "rncp",
+    "sous_segment": "🔥 Cible prioritaire · Fiche",
+    "compte": "FEDERATION PROFESSIONNELLE DES METIERS DE L'ARME ET DE LA MUNITION",
+    "titre": "Nouvelle fiche RS7933 — Certification spécifique vente exclusive de munitions et d'éléments de munitions des catégories C et D",
+    "description": "Certification spécifique vente exclusive de munitions et d'éléments de munitions des catégories C et D. Type :  (). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : FEDERATION PROFESSIONNELLE DES METIERS DE L'ARME ET DE LA MUNITION.",
+    "source": "France Compétences",
+    "source_tier": 1,
+    "url": "https://www.francecompetences.fr/recherche/rs/7933/",
+    "signal_type": "rncp_open",
+    "tier": 1,
+    "score": 83,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RS7933 déposée le 15/12/2026 — Certification spécifique vente exclusive de munitions et d'éléments de munitions des catégories C et D\n\n🔥 **Cible prioritaire ITS** — domaine cœur de cible (tech/numérique/gestion), savoirs évaluables en QCM/épreuve écrite.\n\n🎯 **Action à mener**\nEmail à la direction certifications/RNCP sous 30j. Proposer une démo ITS avant que la 1re session d'examen soit calée avec un concurrent.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-12-15",
+    "email_draft": {
+      "subject": "FEDERATION PROFESSIONNELLE DES METIERS DE L'ARME ET DE LA MUNITION — Certification spécifique vente exclusive de munitions : comment vous outillez la passation ?",
+      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Certification spécifique vente exclusive de munitions et d'éléments de munitions des catégories C et D ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rs/7933/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Responsable RNCP / Référent certifications",
+        "alternatives": [
+          "Responsable RS",
+          "Responsable habilitation",
+          "Référent France Compétences"
+        ],
+        "priorite": 1,
+        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=FEDERATION+PROFESSIONNELLE+DES+METIERS+DE+L%27ARME+ET+DE+LA+MUNITION",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FEDERATION%20PROFESSIONNELLE%20DES%20METIERS%20DE%20L%27ARME%20ET%20DE%20LA%20MUNITION%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+      },
+      {
+        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
+        "alternatives": [
+          "RAQ",
+          "Référent qualité"
+        ],
+        "priorite": 2,
+        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=FEDERATION+PROFESSIONNELLE+DES+METIERS+DE+L%27ARME+ET+DE+LA+MUNITION",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FEDERATION%20PROFESSIONNELLE%20DES%20METIERS%20DE%20L%27ARME%20ET%20DE%20LA%20MUNITION%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+      },
+      {
+        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
+        "alternatives": [
+          "Directeur(rice) des programmes",
+          "Responsable ingénierie certification"
+        ],
+        "priorite": 3,
+        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=FEDERATION+PROFESSIONNELLE+DES+METIERS+DE+L%27ARME+ET+DE+LA+MUNITION",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FEDERATION%20PROFESSIONNELLE%20DES%20METIERS%20DE%20L%27ARME%20ET%20DE%20LA%20MUNITION%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-12-15-f55459d7c060",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "DEV - A",
@@ -882,8 +945,71 @@
     ]
   },
   {
+    "id": "sig-2026-12-15-ea165780e4c8",
+    "date_capture": "2026-12-19",
+    "vertical": "rncp",
+    "sous_segment": "🔥 Cible prioritaire · Fiche",
+    "compte": "ASSO FRANCAISE TRESORIERS ENTREPRISE",
+    "titre": "Nouvelle fiche RS7940 — Gestion quotidienne et prévisionnelle de trésorerie",
+    "description": "Gestion quotidienne et prévisionnelle de trésorerie. Type :  (). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : ASSO FRANCAISE TRESORIERS ENTREPRISE.",
+    "source": "France Compétences",
+    "source_tier": 1,
+    "url": "https://www.francecompetences.fr/recherche/rs/7940/",
+    "signal_type": "rncp_open",
+    "tier": 1,
+    "score": 83,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RS7940 déposée le 15/12/2026 — Gestion quotidienne et prévisionnelle de trésorerie\n\n🔥 **Cible prioritaire ITS** — domaine cœur de cible (tech/numérique/gestion), savoirs évaluables en QCM/épreuve écrite.\n\n🎯 **Action à mener**\nEmail à la direction certifications/RNCP sous 30j. Proposer une démo ITS avant que la 1re session d'examen soit calée avec un concurrent.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-12-15",
+    "email_draft": {
+      "subject": "ASSO FRANCAISE TRESORIERS ENTREPRISE — Gestion quotidienne et prévisionnelle de trésorerie : comment vous outillez la passation ?",
+      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Gestion quotidienne et prévisionnelle de trésorerie ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rs/7940/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Responsable RNCP / Référent certifications",
+        "alternatives": [
+          "Responsable RS",
+          "Responsable habilitation",
+          "Référent France Compétences"
+        ],
+        "priorite": 1,
+        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=ASSO+FRANCAISE+TRESORIERS+ENTREPRISE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ASSO%20FRANCAISE%20TRESORIERS%20ENTREPRISE%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+      },
+      {
+        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
+        "alternatives": [
+          "RAQ",
+          "Référent qualité"
+        ],
+        "priorite": 2,
+        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=ASSO+FRANCAISE+TRESORIERS+ENTREPRISE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ASSO%20FRANCAISE%20TRESORIERS%20ENTREPRISE%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+      },
+      {
+        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
+        "alternatives": [
+          "Directeur(rice) des programmes",
+          "Responsable ingénierie certification"
+        ],
+        "priorite": 3,
+        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=ASSO+FRANCAISE+TRESORIERS+ENTREPRISE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ASSO%20FRANCAISE%20TRESORIERS%20ENTREPRISE%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-12-15-ac63796e1f72",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "INSTITUT POLYTECHNIQUE DE BORDEAUX",
@@ -946,7 +1072,7 @@
   },
   {
     "id": "sig-2026-12-15-1bed35b4e29a",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "CCI FRANCE",
@@ -1009,7 +1135,7 @@
   },
   {
     "id": "sig-2026-12-15-c141f3552d65",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "CIRCULAR CONSULTING FRANCE",
@@ -1072,7 +1198,7 @@
   },
   {
     "id": "sig-2026-12-15-ee3b1d3a69d2",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "CIRCULAR CONSULTING FRANCE",
@@ -1134,8 +1260,71 @@
     ]
   },
   {
+    "id": "sig-2026-12-15-d95ee990ad7c",
+    "date_capture": "2026-12-19",
+    "vertical": "rncp",
+    "sous_segment": "🔥 Cible prioritaire · Fiche",
+    "compte": "ASSO FRANCAISE TRESORIERS ENTREPRISE",
+    "titre": "Nouvelle fiche RS7958 — Gestion des financements et placements",
+    "description": "Gestion des financements et placements. Type :  (). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : ASSO FRANCAISE TRESORIERS ENTREPRISE.",
+    "source": "France Compétences",
+    "source_tier": 1,
+    "url": "https://www.francecompetences.fr/recherche/rs/7958/",
+    "signal_type": "rncp_open",
+    "tier": 1,
+    "score": 83,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RS7958 déposée le 15/12/2026 — Gestion des financements et placements\n\n🔥 **Cible prioritaire ITS** — domaine cœur de cible (tech/numérique/gestion), savoirs évaluables en QCM/épreuve écrite.\n\n🎯 **Action à mener**\nEmail à la direction certifications/RNCP sous 30j. Proposer une démo ITS avant que la 1re session d'examen soit calée avec un concurrent.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-12-15",
+    "email_draft": {
+      "subject": "ASSO FRANCAISE TRESORIERS ENTREPRISE — Gestion des financements et placements : comment vous outillez la passation ?",
+      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Gestion des financements et placements ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rs/7958/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Responsable RNCP / Référent certifications",
+        "alternatives": [
+          "Responsable RS",
+          "Responsable habilitation",
+          "Référent France Compétences"
+        ],
+        "priorite": 1,
+        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=ASSO+FRANCAISE+TRESORIERS+ENTREPRISE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ASSO%20FRANCAISE%20TRESORIERS%20ENTREPRISE%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+      },
+      {
+        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
+        "alternatives": [
+          "RAQ",
+          "Référent qualité"
+        ],
+        "priorite": 2,
+        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=ASSO+FRANCAISE+TRESORIERS+ENTREPRISE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ASSO%20FRANCAISE%20TRESORIERS%20ENTREPRISE%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+      },
+      {
+        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
+        "alternatives": [
+          "Directeur(rice) des programmes",
+          "Responsable ingénierie certification"
+        ],
+        "priorite": 3,
+        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=ASSO+FRANCAISE+TRESORIERS+ENTREPRISE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ASSO%20FRANCAISE%20TRESORIERS%20ENTREPRISE%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-11-27-d07dc349d8c7",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "CTRE EUR EXAMENS FEDERATION EUR ECOLES",
@@ -1145,8 +1334,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/42971/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -1198,7 +1387,7 @@
   },
   {
     "id": "sig-2026-11-27-6bf272cb0829",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "FINANCIA BUSINESS SCHOOL",
@@ -1208,8 +1397,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/42972/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -1261,7 +1450,7 @@
   },
   {
     "id": "sig-2026-11-27-b9a7ecc1dd60",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "GOBELINS-CCI PARIS ILE DE FRANCE",
@@ -1271,8 +1460,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/42973/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -1324,7 +1513,7 @@
   },
   {
     "id": "sig-2026-11-27-2a1f70074b9a",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "INSTITUT SUPERIEUR D'INFORMATIQUE ET DE MANAGEMENT DE L'INFORMATION",
@@ -1334,8 +1523,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/42977/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -1387,7 +1576,7 @@
   },
   {
     "id": "sig-2026-11-27-f4586a35f005",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EXCELIA GROUP",
@@ -1397,8 +1586,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/42979/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -1450,7 +1639,7 @@
   },
   {
     "id": "sig-2026-11-27-7d8c16307307",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "GROUPE KEDGE BUSINESS SCHOOL",
@@ -1460,8 +1649,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/42980/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -1513,7 +1702,7 @@
   },
   {
     "id": "sig-2026-11-27-1d77fddbbfa1",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EFREI PARIS",
@@ -1523,8 +1712,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/42982/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -1576,7 +1765,7 @@
   },
   {
     "id": "sig-2026-11-27-43f7c1cb0bc0",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "UNIVERSITE D EVRY VAL D ESSONNE",
@@ -1586,8 +1775,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/42987/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -1639,7 +1828,7 @@
   },
   {
     "id": "sig-2026-11-27-c2ee5fbb458b",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "IMPARARE",
@@ -1649,8 +1838,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/42988/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -1702,7 +1891,7 @@
   },
   {
     "id": "sig-2026-11-27-86151dd1effc",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "ASSOCIATION INTERNATIONALE POUR LA FORMATION",
@@ -1712,8 +1901,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/42989/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -1765,7 +1954,7 @@
   },
   {
     "id": "sig-2026-11-27-3abb9eacbd58",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "INSTITUT VATEL",
@@ -1775,8 +1964,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/42991/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -1828,7 +2017,7 @@
   },
   {
     "id": "sig-2026-11-27-21c28e22a75d",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EXCELIA GROUP",
@@ -1838,8 +2027,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/42992/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -1891,7 +2080,7 @@
   },
   {
     "id": "sig-2026-11-27-08d4e0ad6ced",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EDUSERVICES",
@@ -1901,8 +2090,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/42997/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -1954,7 +2143,7 @@
   },
   {
     "id": "sig-2026-11-27-63a59ccbb242",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "ASSOCIATION POUR LA FORMATION AU MANAGEMENT A LA GESTION ET A L'ENTREPRENEURIAT",
@@ -1964,8 +2153,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/43000/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -2017,7 +2206,7 @@
   },
   {
     "id": "sig-2026-11-27-a9048468e538",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "CERCLE MAGELLAN",
@@ -2027,8 +2216,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/43001/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -2080,7 +2269,7 @@
   },
   {
     "id": "sig-2026-11-27-7308ddf53991",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "COLLEGE DES TALENTS",
@@ -2090,8 +2279,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/43002/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -2143,7 +2332,7 @@
   },
   {
     "id": "sig-2026-11-27-3c5b76aaf0ea",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "HSCE",
@@ -2153,8 +2342,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/43007/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -2206,7 +2395,7 @@
   },
   {
     "id": "sig-2026-11-27-23618ab80312",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "QUEST EDUCATION GROUP",
@@ -2216,8 +2405,8 @@
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/43008/",
     "signal_type": "rncp_open",
-    "tier": 1,
-    "score": 82,
+    "tier": 2,
+    "score": 76,
     "produit_match": [
       "ITS"
     ],
@@ -2268,328 +2457,76 @@
     ]
   },
   {
-    "id": "sig-2026-11-27-fe2e5221e55c",
-    "date_capture": "2026-12-18",
-    "vertical": "rncp",
-    "sous_segment": "🔥 Cible prioritaire · Fiche",
-    "compte": "CCI FRANCE",
-    "titre": "Nouvelle fiche RS7873 — Piloter la démarche de cybersécurité d’une TPE-PME",
-    "description": "Piloter la démarche de cybersécurité d’une TPE-PME. Type :  (). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : CCI FRANCE.",
-    "source": "France Compétences",
-    "source_tier": 1,
-    "url": "https://www.francecompetences.fr/recherche/rs/7873/",
-    "signal_type": "rncp_open",
-    "tier": 2,
-    "score": 77,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RS7873 déposée le 27/11/2026 — Piloter la démarche de cybersécurité d’une TPE-PME\n\n🔥 **Cible prioritaire ITS** — domaine cœur de cible (tech/numérique/gestion), savoirs évaluables en QCM/épreuve écrite.\n\n🎯 **Action à mener**\nEmail à la direction certifications/RNCP sous 30j. Proposer une démo ITS avant que la 1re session d'examen soit calée avec un concurrent.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-27",
-    "email_draft": {
-      "subject": "CCI FRANCE — Piloter la démarche de cybersécurité d’une : comment vous outillez la passation ?",
-      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Piloter la démarche de cybersécurité d’une TPE-PME ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rs/7873/"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Responsable RNCP / Référent certifications",
-        "alternatives": [
-          "Responsable RS",
-          "Responsable habilitation",
-          "Référent France Compétences"
-        ],
-        "priorite": 1,
-        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CCI+FRANCE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CCI%20FRANCE%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
-      },
-      {
-        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
-        "alternatives": [
-          "RAQ",
-          "Référent qualité"
-        ],
-        "priorite": 2,
-        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CCI+FRANCE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CCI%20FRANCE%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
-      },
-      {
-        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
-        "alternatives": [
-          "Directeur(rice) des programmes",
-          "Responsable ingénierie certification"
-        ],
-        "priorite": 3,
-        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CCI+FRANCE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CCI%20FRANCE%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-11-27-9bbde5127f28",
-    "date_capture": "2026-12-18",
-    "vertical": "rncp",
-    "sous_segment": "🔥 Cible prioritaire · Fiche",
-    "compte": "NORWAY PRODUCTION",
-    "titre": "Nouvelle fiche RS7874 — Optimiser la qualité de photographies grâce à l’intelligence artificielle",
-    "description": "Optimiser la qualité de photographies grâce à l’intelligence artificielle. Type :  (). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : NORWAY PRODUCTION.",
-    "source": "France Compétences",
-    "source_tier": 1,
-    "url": "https://www.francecompetences.fr/recherche/rs/7874/",
-    "signal_type": "rncp_open",
-    "tier": 2,
-    "score": 77,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RS7874 déposée le 27/11/2026 — Optimiser la qualité de photographies grâce à l’intelligence artificielle\n\n🔥 **Cible prioritaire ITS** — domaine cœur de cible (tech/numérique/gestion), savoirs évaluables en QCM/épreuve écrite.\n\n🎯 **Action à mener**\nEmail à la direction certifications/RNCP sous 30j. Proposer une démo ITS avant que la 1re session d'examen soit calée avec un concurrent.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-27",
-    "email_draft": {
-      "subject": "NORWAY PRODUCTION — Optimiser la qualité de photographies grâce : comment vous outillez la passation ?",
-      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Optimiser la qualité de photographies grâce à l’intelligence artificielle ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rs/7874/"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Responsable RNCP / Référent certifications",
-        "alternatives": [
-          "Responsable RS",
-          "Responsable habilitation",
-          "Référent France Compétences"
-        ],
-        "priorite": 1,
-        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=NORWAY+PRODUCTION",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22NORWAY%20PRODUCTION%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
-      },
-      {
-        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
-        "alternatives": [
-          "RAQ",
-          "Référent qualité"
-        ],
-        "priorite": 2,
-        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=NORWAY+PRODUCTION",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22NORWAY%20PRODUCTION%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
-      },
-      {
-        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
-        "alternatives": [
-          "Directeur(rice) des programmes",
-          "Responsable ingénierie certification"
-        ],
-        "priorite": 3,
-        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=NORWAY+PRODUCTION",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22NORWAY%20PRODUCTION%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-11-27-c6aa4d52908e",
-    "date_capture": "2026-12-18",
-    "vertical": "rncp",
-    "sous_segment": "🔥 Cible prioritaire · Fiche",
-    "compte": "CERTIF PRO",
-    "titre": "Nouvelle fiche RS7886 — Socle de connaissances et de compétences professionnelles numérique (CléA Numérique)",
-    "description": "Socle de connaissances et de compétences professionnelles numérique (CléA Numérique). Type :  (). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : CERTIF PRO.",
-    "source": "France Compétences",
-    "source_tier": 1,
-    "url": "https://www.francecompetences.fr/recherche/rs/7886/",
-    "signal_type": "rncp_open",
-    "tier": 2,
-    "score": 77,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RS7886 déposée le 27/11/2026 — Socle de connaissances et de compétences professionnelles numérique (CléA Numérique)\n\n🔥 **Cible prioritaire ITS** — domaine cœur de cible (tech/numérique/gestion), savoirs évaluables en QCM/épreuve écrite.\n\n🎯 **Action à mener**\nEmail à la direction certifications/RNCP sous 30j. Proposer une démo ITS avant que la 1re session d'examen soit calée avec un concurrent.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-27",
-    "email_draft": {
-      "subject": "CERTIF PRO — Socle de connaissances et de compétences : comment vous outillez la passation ?",
-      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Socle de connaissances et de compétences professionnelles numérique (CléA Numérique) ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rs/7886/"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Responsable RNCP / Référent certifications",
-        "alternatives": [
-          "Responsable RS",
-          "Responsable habilitation",
-          "Référent France Compétences"
-        ],
-        "priorite": 1,
-        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CERTIF+PRO",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CERTIF%20PRO%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
-      },
-      {
-        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
-        "alternatives": [
-          "RAQ",
-          "Référent qualité"
-        ],
-        "priorite": 2,
-        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CERTIF+PRO",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CERTIF%20PRO%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
-      },
-      {
-        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
-        "alternatives": [
-          "Directeur(rice) des programmes",
-          "Responsable ingénierie certification"
-        ],
-        "priorite": 3,
-        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CERTIF+PRO",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CERTIF%20PRO%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-11-27-457548669ff8",
-    "date_capture": "2026-12-18",
-    "vertical": "rncp",
-    "sous_segment": "🔥 Cible prioritaire · Fiche",
-    "compte": "CLOSER EVOLUTION",
-    "titre": "Nouvelle fiche RS7890 — Conduire un processus de vente avec un prospect inbound",
-    "description": "Conduire un processus de vente avec un prospect inbound. Type :  (). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : CLOSER EVOLUTION.",
-    "source": "France Compétences",
-    "source_tier": 1,
-    "url": "https://www.francecompetences.fr/recherche/rs/7890/",
-    "signal_type": "rncp_open",
-    "tier": 2,
-    "score": 77,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RS7890 déposée le 27/11/2026 — Conduire un processus de vente avec un prospect inbound\n\n🔥 **Cible prioritaire ITS** — domaine cœur de cible (tech/numérique/gestion), savoirs évaluables en QCM/épreuve écrite.\n\n🎯 **Action à mener**\nEmail à la direction certifications/RNCP sous 30j. Proposer une démo ITS avant que la 1re session d'examen soit calée avec un concurrent.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-27",
-    "email_draft": {
-      "subject": "CLOSER EVOLUTION — Conduire un processus de vente avec : comment vous outillez la passation ?",
-      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Conduire un processus de vente avec un prospect inbound ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rs/7890/"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Responsable RNCP / Référent certifications",
-        "alternatives": [
-          "Responsable RS",
-          "Responsable habilitation",
-          "Référent France Compétences"
-        ],
-        "priorite": 1,
-        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CLOSER+EVOLUTION",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CLOSER%20EVOLUTION%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
-      },
-      {
-        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
-        "alternatives": [
-          "RAQ",
-          "Référent qualité"
-        ],
-        "priorite": 2,
-        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CLOSER+EVOLUTION",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CLOSER%20EVOLUTION%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
-      },
-      {
-        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
-        "alternatives": [
-          "Directeur(rice) des programmes",
-          "Responsable ingénierie certification"
-        ],
-        "priorite": 3,
-        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CLOSER+EVOLUTION",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CLOSER%20EVOLUTION%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-11-27-d5743be4ca5c",
-    "date_capture": "2026-12-18",
-    "vertical": "rncp",
-    "sous_segment": "🔥 Cible prioritaire · Fiche",
-    "compte": "DIGIT FORMATIONS",
-    "titre": "Nouvelle fiche RS7900 — Concevoir et utiliser des agents IA  dans ses pratiques professionnelles",
-    "description": "Concevoir et utiliser des agents IA  dans ses pratiques professionnelles. Type :  (). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : DIGIT FORMATIONS.",
-    "source": "France Compétences",
-    "source_tier": 1,
-    "url": "https://www.francecompetences.fr/recherche/rs/7900/",
-    "signal_type": "rncp_open",
-    "tier": 2,
-    "score": 77,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RS7900 déposée le 27/11/2026 — Concevoir et utiliser des agents IA  dans ses pratiques professionnelles\n\n🔥 **Cible prioritaire ITS** — domaine cœur de cible (tech/numérique/gestion), savoirs évaluables en QCM/épreuve écrite.\n\n🎯 **Action à mener**\nEmail à la direction certifications/RNCP sous 30j. Proposer une démo ITS avant que la 1re session d'examen soit calée avec un concurrent.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-11-27",
-    "email_draft": {
-      "subject": "DIGIT FORMATIONS — Concevoir et utiliser des agents IA : comment vous outillez la passation ?",
-      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Concevoir et utiliser des agents IA  dans ses pratiques professionnelles ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rs/7900/"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Responsable RNCP / Référent certifications",
-        "alternatives": [
-          "Responsable RS",
-          "Responsable habilitation",
-          "Référent France Compétences"
-        ],
-        "priorite": 1,
-        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=DIGIT+FORMATIONS",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22DIGIT%20FORMATIONS%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
-      },
-      {
-        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
-        "alternatives": [
-          "RAQ",
-          "Référent qualité"
-        ],
-        "priorite": 2,
-        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=DIGIT+FORMATIONS",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22DIGIT%20FORMATIONS%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
-      },
-      {
-        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
-        "alternatives": [
-          "Directeur(rice) des programmes",
-          "Responsable ingénierie certification"
-        ],
-        "priorite": 3,
-        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=DIGIT+FORMATIONS",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22DIGIT%20FORMATIONS%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-12-15-42ad0ad0ea64",
-    "date_capture": "2026-12-18",
+    "id": "sig-2026-12-15-abef02a33a7d",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 7",
-    "compte": "CENTRE D'ETUDES EUROPEEN OUEST",
+    "compte": "JURISCAMPUS",
+    "titre": "Nouvelle fiche RNCP43125 — Expert en optimisation et transmission du patrimoine",
+    "description": "Expert en optimisation et transmission du patrimoine. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : JURISCAMPUS.",
+    "source": "France Compétences",
+    "source_tier": 1,
+    "url": "https://www.francecompetences.fr/recherche/rncp/43125/",
+    "signal_type": "rncp_open",
+    "tier": 2,
+    "score": 72,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RNCP43125 déposée le 15/12/2026 — Expert en optimisation et transmission du patrimoine\n\n🟡 **Cible à qualifier** — domaine tertiaire compatible ITS, mais vérifier que l'évaluation passe bien par des épreuves écrites/QCM.\n\n🎯 **Action à mener**\nQualifier le besoin avant d'investir : la fiche prévoit-elle une épreuve écrite/QCM ? Si oui, email à la direction certifications.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-12-15",
+    "email_draft": {
+      "subject": "JURISCAMPUS — Expert en optimisation et transmission du : comment vous outillez la passation ?",
+      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Expert en optimisation et transmission du patrimoine ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43125/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Responsable RNCP / Référent certifications",
+        "alternatives": [
+          "Responsable RS",
+          "Responsable habilitation",
+          "Référent France Compétences"
+        ],
+        "priorite": 1,
+        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=JURISCAMPUS",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22JURISCAMPUS%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+      },
+      {
+        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
+        "alternatives": [
+          "RAQ",
+          "Référent qualité"
+        ],
+        "priorite": 2,
+        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=JURISCAMPUS",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22JURISCAMPUS%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+      },
+      {
+        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
+        "alternatives": [
+          "Directeur(rice) des programmes",
+          "Responsable ingénierie certification"
+        ],
+        "priorite": 3,
+        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=JURISCAMPUS",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22JURISCAMPUS%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+      }
+    ]
+  },
+  {
+    "id": "sig-2026-12-15-35e54dd2afac",
+    "date_capture": "2026-12-19",
+    "vertical": "rncp",
+    "sous_segment": "🟡 À qualifier · Fiche Niveau 7",
+    "compte": "CENTRE ETUDES EUROPEEN RHONE ALPES",
     "titre": "Nouvelle fiche RNCP43128 — Directeur artistique",
-    "description": "Directeur artistique. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : CENTRE D'ETUDES EUROPEEN OUEST, CENTRE D'ETUDES EUROPEEN MEDITERRANEE, ADEFI FORMATION ….",
+    "description": "Directeur artistique. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : CENTRE ETUDES EUROPEEN RHONE ALPES, ADEFI FORMATION, SUP DE PUB (SUP DE PUB) (ISCM) ….",
     "source": "France Compétences",
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/43128/",
@@ -2605,7 +2542,7 @@
     "status": "new",
     "date_publication": "2026-12-15",
     "email_draft": {
-      "subject": "CENTRE D'ETUDES EUROPEEN OUEST — Directeur artistique : comment vous outillez la passation ?",
+      "subject": "CENTRE ETUDES EUROPEEN RHONE ALPES — Directeur artistique : comment vous outillez la passation ?",
       "body": "Bonjour,\n\nJ'ai noté votre actualité : « Directeur artistique ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43128/"
     },
     "contacts_cibles": [
@@ -2618,8 +2555,8 @@
         ],
         "priorite": 1,
         "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+OUEST",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20OUEST%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CENTRE+ETUDES+EUROPEEN+RHONE+ALPES",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20ETUDES%20EUROPEEN%20RHONE%20ALPES%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
       },
       {
         "poste": "Directeur(rice) qualité / Responsable Qualiopi",
@@ -2629,8 +2566,8 @@
         ],
         "priorite": 2,
         "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+OUEST",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20OUEST%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CENTRE+ETUDES+EUROPEEN+RHONE+ALPES",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20ETUDES%20EUROPEEN%20RHONE%20ALPES%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
       },
       {
         "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
@@ -2640,14 +2577,77 @@
         ],
         "priorite": 3,
         "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+OUEST",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20OUEST%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CENTRE+ETUDES+EUROPEEN+RHONE+ALPES",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20ETUDES%20EUROPEEN%20RHONE%20ALPES%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+      }
+    ]
+  },
+  {
+    "id": "sig-2026-12-15-75ed246a63ac",
+    "date_capture": "2026-12-19",
+    "vertical": "rncp",
+    "sous_segment": "🟡 À qualifier · Fiche Niveau 7",
+    "compte": "SUP SANTE",
+    "titre": "Nouvelle fiche RNCP43129 — Attaché de recherche clinique",
+    "description": "Attaché de recherche clinique. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : SUP SANTE.",
+    "source": "France Compétences",
+    "source_tier": 1,
+    "url": "https://www.francecompetences.fr/recherche/rncp/43129/",
+    "signal_type": "rncp_open",
+    "tier": 2,
+    "score": 72,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RNCP43129 déposée le 15/12/2026 — Attaché de recherche clinique\n\n🟡 **Cible à qualifier** — domaine tertiaire compatible ITS, mais vérifier que l'évaluation passe bien par des épreuves écrites/QCM.\n\n🎯 **Action à mener**\nQualifier le besoin avant d'investir : la fiche prévoit-elle une épreuve écrite/QCM ? Si oui, email à la direction certifications.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-12-15",
+    "email_draft": {
+      "subject": "SUP SANTE — Attaché de recherche clinique : comment vous outillez la passation ?",
+      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Attaché de recherche clinique ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43129/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Responsable RNCP / Référent certifications",
+        "alternatives": [
+          "Responsable RS",
+          "Responsable habilitation",
+          "Référent France Compétences"
+        ],
+        "priorite": 1,
+        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=SUP+SANTE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22SUP%20SANTE%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+      },
+      {
+        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
+        "alternatives": [
+          "RAQ",
+          "Référent qualité"
+        ],
+        "priorite": 2,
+        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=SUP+SANTE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22SUP%20SANTE%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+      },
+      {
+        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
+        "alternatives": [
+          "Directeur(rice) des programmes",
+          "Responsable ingénierie certification"
+        ],
+        "priorite": 3,
+        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=SUP+SANTE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22SUP%20SANTE%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
       }
     ]
   },
   {
     "id": "sig-2026-12-15-45a23c520c3e",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 6",
     "compte": "ASSOCIATION CPNEF AV",
@@ -2709,8 +2709,386 @@
     ]
   },
   {
+    "id": "sig-2026-12-15-9a25e9d84174",
+    "date_capture": "2026-12-19",
+    "vertical": "rncp",
+    "sous_segment": "🟡 À qualifier · Fiche Niveau 6",
+    "compte": "CENTRE DE FORMATION MONTESSORI FRANCOPHONIE",
+    "titre": "Nouvelle fiche RNCP43151 — Éducateur Montessori 6–12 ans",
+    "description": "Éducateur Montessori 6–12 ans. Type :  (Niveau 6). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : CENTRE DE FORMATION MONTESSORI FRANCOPHONIE.",
+    "source": "France Compétences",
+    "source_tier": 1,
+    "url": "https://www.francecompetences.fr/recherche/rncp/43151/",
+    "signal_type": "rncp_open",
+    "tier": 2,
+    "score": 72,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RNCP43151 déposée le 15/12/2026 — Éducateur Montessori 6–12 ans\n\n🟡 **Cible à qualifier** — domaine tertiaire compatible ITS, mais vérifier que l'évaluation passe bien par des épreuves écrites/QCM.\n\n🎯 **Action à mener**\nQualifier le besoin avant d'investir : la fiche prévoit-elle une épreuve écrite/QCM ? Si oui, email à la direction certifications.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-12-15",
+    "email_draft": {
+      "subject": "CENTRE DE FORMATION MONTESSORI FRANCOPHONIE — Éducateur Montessori 6–12 ans : comment vous outillez la passation ?",
+      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Éducateur Montessori 6–12 ans ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43151/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Responsable RNCP / Référent certifications",
+        "alternatives": [
+          "Responsable RS",
+          "Responsable habilitation",
+          "Référent France Compétences"
+        ],
+        "priorite": 1,
+        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CENTRE+DE+FORMATION+MONTESSORI+FRANCOPHONIE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20DE%20FORMATION%20MONTESSORI%20FRANCOPHONIE%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+      },
+      {
+        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
+        "alternatives": [
+          "RAQ",
+          "Référent qualité"
+        ],
+        "priorite": 2,
+        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CENTRE+DE+FORMATION+MONTESSORI+FRANCOPHONIE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20DE%20FORMATION%20MONTESSORI%20FRANCOPHONIE%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+      },
+      {
+        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
+        "alternatives": [
+          "Directeur(rice) des programmes",
+          "Responsable ingénierie certification"
+        ],
+        "priorite": 3,
+        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CENTRE+DE+FORMATION+MONTESSORI+FRANCOPHONIE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20DE%20FORMATION%20MONTESSORI%20FRANCOPHONIE%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+      }
+    ]
+  },
+  {
+    "id": "sig-2026-11-27-fe2e5221e55c",
+    "date_capture": "2026-12-19",
+    "vertical": "rncp",
+    "sous_segment": "🔥 Cible prioritaire · Fiche",
+    "compte": "CCI FRANCE",
+    "titre": "Nouvelle fiche RS7873 — Piloter la démarche de cybersécurité d’une TPE-PME",
+    "description": "Piloter la démarche de cybersécurité d’une TPE-PME. Type :  (). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : CCI FRANCE.",
+    "source": "France Compétences",
+    "source_tier": 1,
+    "url": "https://www.francecompetences.fr/recherche/rs/7873/",
+    "signal_type": "rncp_open",
+    "tier": 2,
+    "score": 71,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RS7873 déposée le 27/11/2026 — Piloter la démarche de cybersécurité d’une TPE-PME\n\n🔥 **Cible prioritaire ITS** — domaine cœur de cible (tech/numérique/gestion), savoirs évaluables en QCM/épreuve écrite.\n\n🎯 **Action à mener**\nEmail à la direction certifications/RNCP sous 30j. Proposer une démo ITS avant que la 1re session d'examen soit calée avec un concurrent.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-11-27",
+    "email_draft": {
+      "subject": "CCI FRANCE — Piloter la démarche de cybersécurité d’une : comment vous outillez la passation ?",
+      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Piloter la démarche de cybersécurité d’une TPE-PME ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rs/7873/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Responsable RNCP / Référent certifications",
+        "alternatives": [
+          "Responsable RS",
+          "Responsable habilitation",
+          "Référent France Compétences"
+        ],
+        "priorite": 1,
+        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CCI+FRANCE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CCI%20FRANCE%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+      },
+      {
+        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
+        "alternatives": [
+          "RAQ",
+          "Référent qualité"
+        ],
+        "priorite": 2,
+        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CCI+FRANCE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CCI%20FRANCE%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+      },
+      {
+        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
+        "alternatives": [
+          "Directeur(rice) des programmes",
+          "Responsable ingénierie certification"
+        ],
+        "priorite": 3,
+        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CCI+FRANCE",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CCI%20FRANCE%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+      }
+    ]
+  },
+  {
+    "id": "sig-2026-11-27-9bbde5127f28",
+    "date_capture": "2026-12-19",
+    "vertical": "rncp",
+    "sous_segment": "🔥 Cible prioritaire · Fiche",
+    "compte": "NORWAY PRODUCTION",
+    "titre": "Nouvelle fiche RS7874 — Optimiser la qualité de photographies grâce à l’intelligence artificielle",
+    "description": "Optimiser la qualité de photographies grâce à l’intelligence artificielle. Type :  (). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : NORWAY PRODUCTION.",
+    "source": "France Compétences",
+    "source_tier": 1,
+    "url": "https://www.francecompetences.fr/recherche/rs/7874/",
+    "signal_type": "rncp_open",
+    "tier": 2,
+    "score": 71,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RS7874 déposée le 27/11/2026 — Optimiser la qualité de photographies grâce à l’intelligence artificielle\n\n🔥 **Cible prioritaire ITS** — domaine cœur de cible (tech/numérique/gestion), savoirs évaluables en QCM/épreuve écrite.\n\n🎯 **Action à mener**\nEmail à la direction certifications/RNCP sous 30j. Proposer une démo ITS avant que la 1re session d'examen soit calée avec un concurrent.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-11-27",
+    "email_draft": {
+      "subject": "NORWAY PRODUCTION — Optimiser la qualité de photographies grâce : comment vous outillez la passation ?",
+      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Optimiser la qualité de photographies grâce à l’intelligence artificielle ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rs/7874/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Responsable RNCP / Référent certifications",
+        "alternatives": [
+          "Responsable RS",
+          "Responsable habilitation",
+          "Référent France Compétences"
+        ],
+        "priorite": 1,
+        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=NORWAY+PRODUCTION",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22NORWAY%20PRODUCTION%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+      },
+      {
+        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
+        "alternatives": [
+          "RAQ",
+          "Référent qualité"
+        ],
+        "priorite": 2,
+        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=NORWAY+PRODUCTION",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22NORWAY%20PRODUCTION%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+      },
+      {
+        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
+        "alternatives": [
+          "Directeur(rice) des programmes",
+          "Responsable ingénierie certification"
+        ],
+        "priorite": 3,
+        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=NORWAY+PRODUCTION",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22NORWAY%20PRODUCTION%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+      }
+    ]
+  },
+  {
+    "id": "sig-2026-11-27-c6aa4d52908e",
+    "date_capture": "2026-12-19",
+    "vertical": "rncp",
+    "sous_segment": "🔥 Cible prioritaire · Fiche",
+    "compte": "CERTIF PRO",
+    "titre": "Nouvelle fiche RS7886 — Socle de connaissances et de compétences professionnelles numérique (CléA Numérique)",
+    "description": "Socle de connaissances et de compétences professionnelles numérique (CléA Numérique). Type :  (). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : CERTIF PRO.",
+    "source": "France Compétences",
+    "source_tier": 1,
+    "url": "https://www.francecompetences.fr/recherche/rs/7886/",
+    "signal_type": "rncp_open",
+    "tier": 2,
+    "score": 71,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RS7886 déposée le 27/11/2026 — Socle de connaissances et de compétences professionnelles numérique (CléA Numérique)\n\n🔥 **Cible prioritaire ITS** — domaine cœur de cible (tech/numérique/gestion), savoirs évaluables en QCM/épreuve écrite.\n\n🎯 **Action à mener**\nEmail à la direction certifications/RNCP sous 30j. Proposer une démo ITS avant que la 1re session d'examen soit calée avec un concurrent.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-11-27",
+    "email_draft": {
+      "subject": "CERTIF PRO — Socle de connaissances et de compétences : comment vous outillez la passation ?",
+      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Socle de connaissances et de compétences professionnelles numérique (CléA Numérique) ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rs/7886/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Responsable RNCP / Référent certifications",
+        "alternatives": [
+          "Responsable RS",
+          "Responsable habilitation",
+          "Référent France Compétences"
+        ],
+        "priorite": 1,
+        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CERTIF+PRO",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CERTIF%20PRO%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+      },
+      {
+        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
+        "alternatives": [
+          "RAQ",
+          "Référent qualité"
+        ],
+        "priorite": 2,
+        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CERTIF+PRO",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CERTIF%20PRO%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+      },
+      {
+        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
+        "alternatives": [
+          "Directeur(rice) des programmes",
+          "Responsable ingénierie certification"
+        ],
+        "priorite": 3,
+        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CERTIF+PRO",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CERTIF%20PRO%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+      }
+    ]
+  },
+  {
+    "id": "sig-2026-11-27-457548669ff8",
+    "date_capture": "2026-12-19",
+    "vertical": "rncp",
+    "sous_segment": "🔥 Cible prioritaire · Fiche",
+    "compte": "CLOSER EVOLUTION",
+    "titre": "Nouvelle fiche RS7890 — Conduire un processus de vente avec un prospect inbound",
+    "description": "Conduire un processus de vente avec un prospect inbound. Type :  (). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : CLOSER EVOLUTION.",
+    "source": "France Compétences",
+    "source_tier": 1,
+    "url": "https://www.francecompetences.fr/recherche/rs/7890/",
+    "signal_type": "rncp_open",
+    "tier": 2,
+    "score": 71,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RS7890 déposée le 27/11/2026 — Conduire un processus de vente avec un prospect inbound\n\n🔥 **Cible prioritaire ITS** — domaine cœur de cible (tech/numérique/gestion), savoirs évaluables en QCM/épreuve écrite.\n\n🎯 **Action à mener**\nEmail à la direction certifications/RNCP sous 30j. Proposer une démo ITS avant que la 1re session d'examen soit calée avec un concurrent.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-11-27",
+    "email_draft": {
+      "subject": "CLOSER EVOLUTION — Conduire un processus de vente avec : comment vous outillez la passation ?",
+      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Conduire un processus de vente avec un prospect inbound ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rs/7890/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Responsable RNCP / Référent certifications",
+        "alternatives": [
+          "Responsable RS",
+          "Responsable habilitation",
+          "Référent France Compétences"
+        ],
+        "priorite": 1,
+        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CLOSER+EVOLUTION",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CLOSER%20EVOLUTION%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+      },
+      {
+        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
+        "alternatives": [
+          "RAQ",
+          "Référent qualité"
+        ],
+        "priorite": 2,
+        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CLOSER+EVOLUTION",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CLOSER%20EVOLUTION%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+      },
+      {
+        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
+        "alternatives": [
+          "Directeur(rice) des programmes",
+          "Responsable ingénierie certification"
+        ],
+        "priorite": 3,
+        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CLOSER+EVOLUTION",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CLOSER%20EVOLUTION%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+      }
+    ]
+  },
+  {
+    "id": "sig-2026-11-27-d5743be4ca5c",
+    "date_capture": "2026-12-19",
+    "vertical": "rncp",
+    "sous_segment": "🔥 Cible prioritaire · Fiche",
+    "compte": "DIGIT FORMATIONS",
+    "titre": "Nouvelle fiche RS7900 — Concevoir et utiliser des agents IA  dans ses pratiques professionnelles",
+    "description": "Concevoir et utiliser des agents IA  dans ses pratiques professionnelles. Type :  (). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : DIGIT FORMATIONS.",
+    "source": "France Compétences",
+    "source_tier": 1,
+    "url": "https://www.francecompetences.fr/recherche/rs/7900/",
+    "signal_type": "rncp_open",
+    "tier": 2,
+    "score": 71,
+    "produit_match": [
+      "ITS"
+    ],
+    "owner": "Charles",
+    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RS7900 déposée le 27/11/2026 — Concevoir et utiliser des agents IA  dans ses pratiques professionnelles\n\n🔥 **Cible prioritaire ITS** — domaine cœur de cible (tech/numérique/gestion), savoirs évaluables en QCM/épreuve écrite.\n\n🎯 **Action à mener**\nEmail à la direction certifications/RNCP sous 30j. Proposer une démo ITS avant que la 1re session d'examen soit calée avec un concurrent.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
+    "deadline_action": null,
+    "status": "new",
+    "date_publication": "2026-11-27",
+    "email_draft": {
+      "subject": "DIGIT FORMATIONS — Concevoir et utiliser des agents IA : comment vous outillez la passation ?",
+      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Concevoir et utiliser des agents IA  dans ses pratiques professionnelles ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rs/7900/"
+    },
+    "contacts_cibles": [
+      {
+        "poste": "Responsable RNCP / Référent certifications",
+        "alternatives": [
+          "Responsable RS",
+          "Responsable habilitation",
+          "Référent France Compétences"
+        ],
+        "priorite": 1,
+        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=DIGIT+FORMATIONS",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22DIGIT%20FORMATIONS%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+      },
+      {
+        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
+        "alternatives": [
+          "RAQ",
+          "Référent qualité"
+        ],
+        "priorite": 2,
+        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=DIGIT+FORMATIONS",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22DIGIT%20FORMATIONS%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+      },
+      {
+        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
+        "alternatives": [
+          "Directeur(rice) des programmes",
+          "Responsable ingénierie certification"
+        ],
+        "priorite": 3,
+        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=DIGIT+FORMATIONS",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22DIGIT%20FORMATIONS%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+      }
+    ]
+  },
+  {
     "id": "sig-2026-12-15-2dfdc3429848",
-    "date_capture": "2026-12-18",
+    "date_capture": "2026-12-19",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 4",
     "compte": "FEDERATION FRANCAISE FOOTBALL - FFF",
@@ -2768,384 +3146,6 @@
         "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
         "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=FEDERATION+FRANCAISE+FOOTBALL+-+FFF",
         "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FEDERATION%20FRANCAISE%20FOOTBALL%20-%20FFF%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-12-15-19fbdc244ec6",
-    "date_capture": "2026-12-18",
-    "vertical": "rncp",
-    "sous_segment": "🟡 À qualifier · Fiche Niveau 3",
-    "compte": "FEDE NAT SYNDIC EXPL AGRICOLE",
-    "titre": "Nouvelle fiche RNCP43134 — CQP Ouvrier en construction d'ouvrages paysagers",
-    "description": "CQP Ouvrier en construction d'ouvrages paysagers. Type :  (Niveau 3). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : FEDE NAT SYNDIC EXPL AGRICOLE.",
-    "source": "France Compétences",
-    "source_tier": 1,
-    "url": "https://www.francecompetences.fr/recherche/rncp/43134/",
-    "signal_type": "rncp_open",
-    "tier": 2,
-    "score": 67,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RNCP43134 déposée le 15/12/2026 — CQP Ouvrier en construction d'ouvrages paysagers\n\n🟡 **Cible à qualifier** — domaine tertiaire compatible ITS, mais vérifier que l'évaluation passe bien par des épreuves écrites/QCM.\n\n🎯 **Action à mener**\nQualifier le besoin avant d'investir : la fiche prévoit-elle une épreuve écrite/QCM ? Si oui, email à la direction certifications.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-12-15",
-    "email_draft": {
-      "subject": "FEDE NAT SYNDIC EXPL AGRICOLE — CQP Ouvrier en construction d'ouvrages paysagers : comment vous outillez la passation ?",
-      "body": "Bonjour,\n\nJ'ai noté votre actualité : « CQP Ouvrier en construction d'ouvrages paysagers ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43134/"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Responsable RNCP / Référent certifications",
-        "alternatives": [
-          "Responsable RS",
-          "Responsable habilitation",
-          "Référent France Compétences"
-        ],
-        "priorite": 1,
-        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=FEDE+NAT+SYNDIC+EXPL+AGRICOLE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FEDE%20NAT%20SYNDIC%20EXPL%20AGRICOLE%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
-      },
-      {
-        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
-        "alternatives": [
-          "RAQ",
-          "Référent qualité"
-        ],
-        "priorite": 2,
-        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=FEDE+NAT+SYNDIC+EXPL+AGRICOLE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FEDE%20NAT%20SYNDIC%20EXPL%20AGRICOLE%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
-      },
-      {
-        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
-        "alternatives": [
-          "Directeur(rice) des programmes",
-          "Responsable ingénierie certification"
-        ],
-        "priorite": 3,
-        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=FEDE+NAT+SYNDIC+EXPL+AGRICOLE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FEDE%20NAT%20SYNDIC%20EXPL%20AGRICOLE%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-12-15-670fa42f3ac5",
-    "date_capture": "2026-12-18",
-    "vertical": "rncp",
-    "sous_segment": "🟡 À qualifier · Fiche Niveau 4",
-    "compte": "SNCF RESEAU",
-    "titre": "Nouvelle fiche RNCP43136 — Opérateur voie ferrée",
-    "description": "Opérateur voie ferrée. Type :  (Niveau 4). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : SNCF RESEAU.",
-    "source": "France Compétences",
-    "source_tier": 1,
-    "url": "https://www.francecompetences.fr/recherche/rncp/43136/",
-    "signal_type": "rncp_open",
-    "tier": 2,
-    "score": 67,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RNCP43136 déposée le 15/12/2026 — Opérateur voie ferrée\n\n🟡 **Cible à qualifier** — domaine tertiaire compatible ITS, mais vérifier que l'évaluation passe bien par des épreuves écrites/QCM.\n\n🎯 **Action à mener**\nQualifier le besoin avant d'investir : la fiche prévoit-elle une épreuve écrite/QCM ? Si oui, email à la direction certifications.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-12-15",
-    "email_draft": {
-      "subject": "SNCF RESEAU — Opérateur voie ferrée : comment vous outillez la passation ?",
-      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Opérateur voie ferrée ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43136/"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Responsable RNCP / Référent certifications",
-        "alternatives": [
-          "Responsable RS",
-          "Responsable habilitation",
-          "Référent France Compétences"
-        ],
-        "priorite": 1,
-        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=SNCF+RESEAU",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22SNCF%20RESEAU%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
-      },
-      {
-        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
-        "alternatives": [
-          "RAQ",
-          "Référent qualité"
-        ],
-        "priorite": 2,
-        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=SNCF+RESEAU",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22SNCF%20RESEAU%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
-      },
-      {
-        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
-        "alternatives": [
-          "Directeur(rice) des programmes",
-          "Responsable ingénierie certification"
-        ],
-        "priorite": 3,
-        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=SNCF+RESEAU",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22SNCF%20RESEAU%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-12-15-8cbcd5390553",
-    "date_capture": "2026-12-18",
-    "vertical": "rncp",
-    "sous_segment": "🟡 À qualifier · Fiche Niveau 5",
-    "compte": "ACP LA MANUFACTURE CHANSON",
-    "titre": "Nouvelle fiche RNCP43141 — Auteur-compositeur-interprète",
-    "description": "Auteur-compositeur-interprète. Type :  (Niveau 5). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : ACP LA MANUFACTURE CHANSON.",
-    "source": "France Compétences",
-    "source_tier": 1,
-    "url": "https://www.francecompetences.fr/recherche/rncp/43141/",
-    "signal_type": "rncp_open",
-    "tier": 2,
-    "score": 67,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RNCP43141 déposée le 15/12/2026 — Auteur-compositeur-interprète\n\n🟡 **Cible à qualifier** — domaine tertiaire compatible ITS, mais vérifier que l'évaluation passe bien par des épreuves écrites/QCM.\n\n🎯 **Action à mener**\nQualifier le besoin avant d'investir : la fiche prévoit-elle une épreuve écrite/QCM ? Si oui, email à la direction certifications.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-12-15",
-    "email_draft": {
-      "subject": "ACP LA MANUFACTURE CHANSON — Auteur-compositeur-interprète : comment vous outillez la passation ?",
-      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Auteur-compositeur-interprète ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43141/"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Responsable RNCP / Référent certifications",
-        "alternatives": [
-          "Responsable RS",
-          "Responsable habilitation",
-          "Référent France Compétences"
-        ],
-        "priorite": 1,
-        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=ACP+LA+MANUFACTURE+CHANSON",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ACP%20LA%20MANUFACTURE%20CHANSON%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
-      },
-      {
-        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
-        "alternatives": [
-          "RAQ",
-          "Référent qualité"
-        ],
-        "priorite": 2,
-        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=ACP+LA+MANUFACTURE+CHANSON",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ACP%20LA%20MANUFACTURE%20CHANSON%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
-      },
-      {
-        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
-        "alternatives": [
-          "Directeur(rice) des programmes",
-          "Responsable ingénierie certification"
-        ],
-        "priorite": 3,
-        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=ACP+LA+MANUFACTURE+CHANSON",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ACP%20LA%20MANUFACTURE%20CHANSON%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-12-15-3233e99ac29b",
-    "date_capture": "2026-12-18",
-    "vertical": "rncp",
-    "sous_segment": "🟡 À qualifier · Fiche Niveau 3",
-    "compte": "ORGANISME CERTIFICATEUR DE LA BRANCHE DU SPORT OC SPORT",
-    "titre": "Nouvelle fiche RNCP43143 — CQP Moniteur assistant de tennis",
-    "description": "CQP Moniteur assistant de tennis. Type :  (Niveau 3). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : ORGANISME CERTIFICATEUR DE LA BRANCHE DU SPORT OC SPORT.",
-    "source": "France Compétences",
-    "source_tier": 1,
-    "url": "https://www.francecompetences.fr/recherche/rncp/43143/",
-    "signal_type": "rncp_open",
-    "tier": 2,
-    "score": 67,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RNCP43143 déposée le 15/12/2026 — CQP Moniteur assistant de tennis\n\n🟡 **Cible à qualifier** — domaine tertiaire compatible ITS, mais vérifier que l'évaluation passe bien par des épreuves écrites/QCM.\n\n🎯 **Action à mener**\nQualifier le besoin avant d'investir : la fiche prévoit-elle une épreuve écrite/QCM ? Si oui, email à la direction certifications.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-12-15",
-    "email_draft": {
-      "subject": "ORGANISME CERTIFICATEUR DE LA BRANCHE DU SPORT OC SPORT — CQP Moniteur assistant de tennis : comment vous outillez la passation ?",
-      "body": "Bonjour,\n\nJ'ai noté votre actualité : « CQP Moniteur assistant de tennis ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43143/"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Responsable RNCP / Référent certifications",
-        "alternatives": [
-          "Responsable RS",
-          "Responsable habilitation",
-          "Référent France Compétences"
-        ],
-        "priorite": 1,
-        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=ORGANISME+CERTIFICATEUR+DE+LA+BRANCHE+DU+SPORT+OC+SPORT",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ORGANISME%20CERTIFICATEUR%20DE%20LA%20BRANCHE%20DU%20SPORT%20OC%20SPORT%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
-      },
-      {
-        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
-        "alternatives": [
-          "RAQ",
-          "Référent qualité"
-        ],
-        "priorite": 2,
-        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=ORGANISME+CERTIFICATEUR+DE+LA+BRANCHE+DU+SPORT+OC+SPORT",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ORGANISME%20CERTIFICATEUR%20DE%20LA%20BRANCHE%20DU%20SPORT%20OC%20SPORT%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
-      },
-      {
-        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
-        "alternatives": [
-          "Directeur(rice) des programmes",
-          "Responsable ingénierie certification"
-        ],
-        "priorite": 3,
-        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=ORGANISME+CERTIFICATEUR+DE+LA+BRANCHE+DU+SPORT+OC+SPORT",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22ORGANISME%20CERTIFICATEUR%20DE%20LA%20BRANCHE%20DU%20SPORT%20OC%20SPORT%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-12-15-dda16e940566",
-    "date_capture": "2026-12-18",
-    "vertical": "rncp",
-    "sous_segment": "🟡 À qualifier · Fiche Niveau 4",
-    "compte": "FEDERATION DES ENTREPRISES DU RECYCLAGE",
-    "titre": "Nouvelle fiche RNCP43149 — CQP Animateur d'équipe (CQPI)",
-    "description": "CQP Animateur d'équipe (CQPI). Type :  (Niveau 4). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : FEDERATION DES ENTREPRISES DU RECYCLAGE.",
-    "source": "France Compétences",
-    "source_tier": 1,
-    "url": "https://www.francecompetences.fr/recherche/rncp/43149/",
-    "signal_type": "rncp_open",
-    "tier": 2,
-    "score": 67,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RNCP43149 déposée le 15/12/2026 — CQP Animateur d'équipe (CQPI)\n\n🟡 **Cible à qualifier** — domaine tertiaire compatible ITS, mais vérifier que l'évaluation passe bien par des épreuves écrites/QCM.\n\n🎯 **Action à mener**\nQualifier le besoin avant d'investir : la fiche prévoit-elle une épreuve écrite/QCM ? Si oui, email à la direction certifications.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-12-15",
-    "email_draft": {
-      "subject": "FEDERATION DES ENTREPRISES DU RECYCLAGE — CQP Animateur d'équipe (CQPI) : comment vous outillez la passation ?",
-      "body": "Bonjour,\n\nJ'ai noté votre actualité : « CQP Animateur d'équipe (CQPI) ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43149/"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Responsable RNCP / Référent certifications",
-        "alternatives": [
-          "Responsable RS",
-          "Responsable habilitation",
-          "Référent France Compétences"
-        ],
-        "priorite": 1,
-        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=FEDERATION+DES+ENTREPRISES+DU+RECYCLAGE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FEDERATION%20DES%20ENTREPRISES%20DU%20RECYCLAGE%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
-      },
-      {
-        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
-        "alternatives": [
-          "RAQ",
-          "Référent qualité"
-        ],
-        "priorite": 2,
-        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=FEDERATION+DES+ENTREPRISES+DU+RECYCLAGE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FEDERATION%20DES%20ENTREPRISES%20DU%20RECYCLAGE%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
-      },
-      {
-        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
-        "alternatives": [
-          "Directeur(rice) des programmes",
-          "Responsable ingénierie certification"
-        ],
-        "priorite": 3,
-        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=FEDERATION+DES+ENTREPRISES+DU+RECYCLAGE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FEDERATION%20DES%20ENTREPRISES%20DU%20RECYCLAGE%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
-      }
-    ]
-  },
-  {
-    "id": "sig-2026-12-15-148f8bd70fbb",
-    "date_capture": "2026-12-18",
-    "vertical": "rncp",
-    "sous_segment": "🟡 À qualifier · Fiche Niveau 5",
-    "compte": "FEDERATION DES PAYSAN-NE-S HERBORISTES",
-    "titre": "Nouvelle fiche RNCP43152 — Paysan-herboriste",
-    "description": "Paysan-herboriste. Type :  (Niveau 5). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : FEDERATION DES PAYSAN-NE-S HERBORISTES.",
-    "source": "France Compétences",
-    "source_tier": 1,
-    "url": "https://www.francecompetences.fr/recherche/rncp/43152/",
-    "signal_type": "rncp_open",
-    "tier": 2,
-    "score": 67,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Signal détecté**\nNouvelle fiche RNCP43152 déposée le 15/12/2026 — Paysan-herboriste\n\n🟡 **Cible à qualifier** — domaine tertiaire compatible ITS, mais vérifier que l'évaluation passe bien par des épreuves écrites/QCM.\n\n🎯 **Action à mener**\nQualifier le besoin avant d'investir : la fiche prévoit-elle une épreuve écrite/QCM ? Si oui, email à la direction certifications.\n\n💡 **Angle pitch ITS**\nPour passer la 1re session de cette nouvelle fiche : banque de questions par bloc de compétences, proctoring, attestations auto, traçabilité opposable en audit France Compétences. Déploiement en 4-6 semaines.\n\n📅 **Timing**\n30 jours après la décision = phase de montage de la 1re session. C'est le moment d'arriver.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-12-15",
-    "email_draft": {
-      "subject": "FEDERATION DES PAYSAN-NE-S HERBORISTES — Paysan-herboriste : comment vous outillez la passation ?",
-      "body": "Bonjour,\n\nJ'ai noté votre actualité : « Paysan-herboriste ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43152/"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Responsable RNCP / Référent certifications",
-        "alternatives": [
-          "Responsable RS",
-          "Responsable habilitation",
-          "Référent France Compétences"
-        ],
-        "priorite": 1,
-        "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=FEDERATION+DES+PAYSAN-NE-S+HERBORISTES",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FEDERATION%20DES%20PAYSAN-NE-S%20HERBORISTES%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
-      },
-      {
-        "poste": "Directeur(rice) qualité / Responsable Qualiopi",
-        "alternatives": [
-          "RAQ",
-          "Référent qualité"
-        ],
-        "priorite": 2,
-        "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=FEDERATION+DES+PAYSAN-NE-S+HERBORISTES",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FEDERATION%20DES%20PAYSAN-NE-S%20HERBORISTES%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
-      },
-      {
-        "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
-        "alternatives": [
-          "Directeur(rice) des programmes",
-          "Responsable ingénierie certification"
-        ],
-        "priorite": 3,
-        "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=FEDERATION+DES+PAYSAN-NE-S+HERBORISTES",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22FEDERATION%20DES%20PAYSAN-NE-S%20HERBORISTES%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
       }
     ]
   }
