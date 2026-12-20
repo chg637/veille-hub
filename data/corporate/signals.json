@@ -1,7 +1,7 @@
 [
   {
     "id": "sig-2026-12-03-3737b0e51720",
-    "date_capture": "2026-12-19",
+    "date_capture": "2026-12-20",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Picnic",
@@ -30,7 +30,7 @@
   },
   {
     "id": "sig-2026-12-01-8203ee743300",
-    "date_capture": "2026-12-19",
+    "date_capture": "2026-12-20",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "Septeo",
@@ -58,8 +58,8 @@
     "contacts_cibles": []
   },
   {
-    "id": "sig-2026-12-18-e4e404a0ac8c",
-    "date_capture": "2026-12-19",
+    "id": "sig-2026-12-19-0d24f6b0da22",
+    "date_capture": "2026-12-20",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "groupe Crit",
@@ -79,7 +79,7 @@
     "action_reco": "Fenêtre prise de poste ~30j : InMail/email à la nouvelle DRH (groupe Crit) — angle outillage évaluation des compétences (ITS + Tosa).",
     "deadline_action": null,
     "status": "new",
-    "date_publication": "2026-12-18",
+    "date_publication": "2026-12-19",
     "email_draft": {
       "subject": "Félicitations pour votre nomination DRH chez groupe Crit",
       "body": "Bonjour,\n\nFélicitations pour votre prise de poste en tant que DRH chez groupe Crit. Belle étape.\n\nJe me permets de vous écrire car beaucoup de DRH récemment nommés me partagent le même constat dans leurs premières semaines : un manque de visibilité sur le niveau réel des compétences en interne, et un process d'évaluation candidats hétérogène selon qui recrute.\n\nJe vends ITS chez Isograd — une plateforme d'évaluation utilisée par des entreprises comparables pour deux usages :\n\n1. **Cartographier les compétences existantes** (techniques, bureautiques) avec des tests calibrés. Vous obtenez en 2 semaines une photo objective de votre population.\n\n2. **Industrialiser le screening candidats** avec des tests automatisés intégrés à votre ATS. Standardise les décisions d'embauche.\n\nL'avantage de prendre 15 minutes maintenant : voir si ça peut vous servir d'argument dans vos premiers chantiers (audit compétences, refonte process recrutement, plan d'embauche, transition Qualiopi…).\n\nDisponible cette semaine ou la suivante ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource de l'annonce : https://news.google.com/rss/articles/CBMisgFBVV95cUxPbTljTXhydjRhc1VCY3hIR0I2NTlnaDFHZFp4MFh1aTBTWXBrVUFpWlo3czg1dUJDa3NUbWZaWHpTQ05NVXJ1T2VEeFBfVGdjREZlUzJHdlIzQlJzNVl2a3JYRTBTM29wS1JNVzZNQUgwV3dzV2FuSVUxU1VJdGtBRi0yeGN4MEFxMEVkV1hTNXo2ZUdOUjN4S09MY3l6NW9YVE5OX2tXSkROUGRZY2cyb3pB?oc=5"
@@ -97,7 +97,7 @@
   },
   {
     "id": "sig-2026-12-14-58291fd6ba5e",
-    "date_capture": "2026-12-19",
+    "date_capture": "2026-12-20",
     "vertical": "corporate",
     "sous_segment": "Scale-up / Levée Series B+ (Sifted)",
     "compte": "Monzo",
