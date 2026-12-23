@@ -1,7 +1,7 @@
 [
   {
     "id": "sig-2026-12-15-8b304f5c84a6",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "ACE EDUCATION",
@@ -64,7 +64,7 @@
   },
   {
     "id": "sig-2026-12-15-f7973e98955a",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "CESI",
@@ -126,13 +126,13 @@
     ]
   },
   {
-    "id": "sig-2026-12-15-f07017034823",
-    "date_capture": "2026-12-22",
+    "id": "sig-2026-12-15-7c856bb41b90",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
-    "compte": "EFAP-ICART AQUITAINE SAS",
+    "compte": "GROUPE EDH SAS",
     "titre": "Nouvelle fiche RNCP43132 — Manager de contenu audiovisuel",
-    "description": "Manager de contenu audiovisuel. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : EFAP-ICART AQUITAINE SAS, EFAP LILLE-EUROPE SAS, GROUPE EDH SAS ….",
+    "description": "Manager de contenu audiovisuel. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : GROUPE EDH SAS, EFAP RHONE-ALPES SAS, EFAP-ICART AQUITAINE SAS ….",
     "source": "France Compétences",
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/43132/",
@@ -148,7 +148,7 @@
     "status": "new",
     "date_publication": "2026-12-15",
     "email_draft": {
-      "subject": "EFAP-ICART AQUITAINE SAS — Manager de contenu audiovisuel : comment vous outillez la passation ?",
+      "subject": "GROUPE EDH SAS — Manager de contenu audiovisuel : comment vous outillez la passation ?",
       "body": "Bonjour,\n\nJ'ai noté votre actualité : « Manager de contenu audiovisuel ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43132/"
     },
     "contacts_cibles": [
@@ -161,8 +161,8 @@
         ],
         "priorite": 1,
         "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=EFAP-ICART+AQUITAINE+SAS",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22EFAP-ICART%20AQUITAINE%20SAS%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=GROUPE+EDH+SAS",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22GROUPE%20EDH%20SAS%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
       },
       {
         "poste": "Directeur(rice) qualité / Responsable Qualiopi",
@@ -172,8 +172,8 @@
         ],
         "priorite": 2,
         "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=EFAP-ICART+AQUITAINE+SAS",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22EFAP-ICART%20AQUITAINE%20SAS%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=GROUPE+EDH+SAS",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22GROUPE%20EDH%20SAS%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
       },
       {
         "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
@@ -183,14 +183,14 @@
         ],
         "priorite": 3,
         "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=EFAP-ICART+AQUITAINE+SAS",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22EFAP-ICART%20AQUITAINE%20SAS%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=GROUPE+EDH+SAS",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22GROUPE%20EDH%20SAS%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
       }
     ]
   },
   {
     "id": "sig-2026-12-15-afc88d59a55f",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "PAZEL",
@@ -253,12 +253,12 @@
   },
   {
     "id": "sig-2026-12-15-69885f33d11e",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EFAP RHONE-ALPES SAS",
     "titre": "Nouvelle fiche RNCP43135 — Manager de l'événementiel",
-    "description": "Manager de l'événementiel. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : EFAP RHONE-ALPES SAS, EFAP LILLE-EUROPE SAS, EFAP-ICART AQUITAINE SAS ….",
+    "description": "Manager de l'événementiel. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : EFAP RHONE-ALPES SAS, GROUPE EDH SAS, EFAP LILLE-EUROPE SAS ….",
     "source": "France Compétences",
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/43135/",
@@ -316,7 +316,7 @@
   },
   {
     "id": "sig-2026-12-15-9d038b6f3d1c",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "LE WAGON",
@@ -379,7 +379,7 @@
   },
   {
     "id": "sig-2026-12-15-b198a9d8d3ca",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "LE WAGON",
@@ -441,13 +441,13 @@
     ]
   },
   {
-    "id": "sig-2026-12-15-34bed04bc02c",
-    "date_capture": "2026-12-22",
+    "id": "sig-2026-12-15-1aaed878a0e3",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
-    "compte": "CENTRE ETUDES EUROPEEN RHONE ALPES",
+    "compte": "CENTRE D'ETUDES EUROPEEN DU SUD OUEST",
     "titre": "Nouvelle fiche RNCP43145 — Responsable d'activités commerciales",
-    "description": "Responsable d'activités commerciales. Type :  (Niveau 6). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : CENTRE ETUDES EUROPEEN RHONE ALPES, ADEFI FORMATION, CENTRE D'ETUDES EUROPEEN DU SUD OUEST ….",
+    "description": "Responsable d'activités commerciales. Type :  (Niveau 6). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : CENTRE D'ETUDES EUROPEEN DU SUD OUEST, CENTRE D'ETUDES EUROPEEN MEDITERRANEE, CENTRE ETUDES EUROPEEN RHONE ALPES ….",
     "source": "France Compétences",
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/43145/",
@@ -463,7 +463,7 @@
     "status": "new",
     "date_publication": "2026-12-15",
     "email_draft": {
-      "subject": "CENTRE ETUDES EUROPEEN RHONE ALPES — Responsable d'activités commerciales : comment vous outillez la passation ?",
+      "subject": "CENTRE D'ETUDES EUROPEEN DU SUD OUEST — Responsable d'activités commerciales : comment vous outillez la passation ?",
       "body": "Bonjour,\n\nJ'ai noté votre actualité : « Responsable d'activités commerciales ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43145/"
     },
     "contacts_cibles": [
@@ -476,8 +476,8 @@
         ],
         "priorite": 1,
         "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CENTRE+ETUDES+EUROPEEN+RHONE+ALPES",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20ETUDES%20EUROPEEN%20RHONE%20ALPES%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+DU+SUD+OUEST",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20DU%20SUD%20OUEST%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
       },
       {
         "poste": "Directeur(rice) qualité / Responsable Qualiopi",
@@ -487,8 +487,8 @@
         ],
         "priorite": 2,
         "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CENTRE+ETUDES+EUROPEEN+RHONE+ALPES",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20ETUDES%20EUROPEEN%20RHONE%20ALPES%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+DU+SUD+OUEST",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20DU%20SUD%20OUEST%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
       },
       {
         "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
@@ -498,19 +498,19 @@
         ],
         "priorite": 3,
         "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CENTRE+ETUDES+EUROPEEN+RHONE+ALPES",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20ETUDES%20EUROPEEN%20RHONE%20ALPES%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+DU+SUD+OUEST",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20DU%20SUD%20OUEST%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
       }
     ]
   },
   {
-    "id": "sig-2026-12-15-9ba87e6a4a8e",
-    "date_capture": "2026-12-22",
+    "id": "sig-2026-12-15-d189051c2f6b",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
-    "compte": "CTRE ETUDES FORMATION ALPES SAVOIE",
+    "compte": "CENTRE D'ETUDES EUROPEEN DU SUD OUEST",
     "titre": "Nouvelle fiche RNCP43146 — Responsable commercial en vins",
-    "description": "Responsable commercial en vins. Type :  (Niveau 6). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : CTRE ETUDES FORMATION ALPES SAVOIE, CENTRE ETUDES EUROPEEN RHONE ALPES, CENTRE D'ETUDES EUROPEEN OUEST ….",
+    "description": "Responsable commercial en vins. Type :  (Niveau 6). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : CENTRE D'ETUDES EUROPEEN DU SUD OUEST, CTRE ETUDES FORMATION ALPES SAVOIE, CENTRE ETUDES EUROPEEN RHONE ALPES ….",
     "source": "France Compétences",
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/43146/",
@@ -526,7 +526,7 @@
     "status": "new",
     "date_publication": "2026-12-15",
     "email_draft": {
-      "subject": "CTRE ETUDES FORMATION ALPES SAVOIE — Responsable commercial en vins : comment vous outillez la passation ?",
+      "subject": "CENTRE D'ETUDES EUROPEEN DU SUD OUEST — Responsable commercial en vins : comment vous outillez la passation ?",
       "body": "Bonjour,\n\nJ'ai noté votre actualité : « Responsable commercial en vins ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43146/"
     },
     "contacts_cibles": [
@@ -539,8 +539,8 @@
         ],
         "priorite": 1,
         "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CTRE+ETUDES+FORMATION+ALPES+SAVOIE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CTRE%20ETUDES%20FORMATION%20ALPES%20SAVOIE%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+DU+SUD+OUEST",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20DU%20SUD%20OUEST%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
       },
       {
         "poste": "Directeur(rice) qualité / Responsable Qualiopi",
@@ -550,8 +550,8 @@
         ],
         "priorite": 2,
         "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CTRE+ETUDES+FORMATION+ALPES+SAVOIE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CTRE%20ETUDES%20FORMATION%20ALPES%20SAVOIE%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+DU+SUD+OUEST",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20DU%20SUD%20OUEST%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
       },
       {
         "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
@@ -561,14 +561,14 @@
         ],
         "priorite": 3,
         "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CTRE+ETUDES+FORMATION+ALPES+SAVOIE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CTRE%20ETUDES%20FORMATION%20ALPES%20SAVOIE%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+DU+SUD+OUEST",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20DU%20SUD%20OUEST%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
       }
     ]
   },
   {
     "id": "sig-2026-12-15-66ec79cc6e5c",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "OPENCLASSROOMS",
@@ -631,7 +631,7 @@
   },
   {
     "id": "sig-2026-12-15-f5a072b0099a",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "IP-FORMATION",
@@ -694,7 +694,7 @@
   },
   {
     "id": "sig-2026-12-15-cdf71729b748",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "IKAI",
@@ -757,7 +757,7 @@
   },
   {
     "id": "sig-2026-12-15-1a536865ce74",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 5",
     "compte": "INSTITUT NAUTIQUE BRETAGNE",
@@ -820,7 +820,7 @@
   },
   {
     "id": "sig-2026-12-15-bd09f5a37d54",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "FEDERATION PROFESSIONNELLE DES METIERS DE L'ARME ET DE LA MUNITION",
@@ -883,7 +883,7 @@
   },
   {
     "id": "sig-2026-12-15-f55459d7c060",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "DEV - A",
@@ -946,7 +946,7 @@
   },
   {
     "id": "sig-2026-12-15-ea165780e4c8",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "ASSO FRANCAISE TRESORIERS ENTREPRISE",
@@ -1009,7 +1009,7 @@
   },
   {
     "id": "sig-2026-12-15-ac63796e1f72",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "INSTITUT POLYTECHNIQUE DE BORDEAUX",
@@ -1072,7 +1072,7 @@
   },
   {
     "id": "sig-2026-12-15-1bed35b4e29a",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "CCI FRANCE",
@@ -1135,7 +1135,7 @@
   },
   {
     "id": "sig-2026-12-15-c141f3552d65",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "CIRCULAR CONSULTING FRANCE",
@@ -1198,7 +1198,7 @@
   },
   {
     "id": "sig-2026-12-15-ee3b1d3a69d2",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "CIRCULAR CONSULTING FRANCE",
@@ -1261,7 +1261,7 @@
   },
   {
     "id": "sig-2026-12-15-d95ee990ad7c",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "ASSO FRANCAISE TRESORIERS ENTREPRISE",
@@ -1324,7 +1324,7 @@
   },
   {
     "id": "sig-2026-11-27-d07dc349d8c7",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "CTRE EUR EXAMENS FEDERATION EUR ECOLES",
@@ -1387,7 +1387,7 @@
   },
   {
     "id": "sig-2026-11-27-6bf272cb0829",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "FINANCIA BUSINESS SCHOOL",
@@ -1450,7 +1450,7 @@
   },
   {
     "id": "sig-2026-11-27-b9a7ecc1dd60",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "GOBELINS-CCI PARIS ILE DE FRANCE",
@@ -1513,7 +1513,7 @@
   },
   {
     "id": "sig-2026-11-27-2a1f70074b9a",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "INSTITUT SUPERIEUR D'INFORMATIQUE ET DE MANAGEMENT DE L'INFORMATION",
@@ -1576,7 +1576,7 @@
   },
   {
     "id": "sig-2026-11-27-f4586a35f005",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EXCELIA GROUP",
@@ -1639,7 +1639,7 @@
   },
   {
     "id": "sig-2026-11-27-7d8c16307307",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "GROUPE KEDGE BUSINESS SCHOOL",
@@ -1702,7 +1702,7 @@
   },
   {
     "id": "sig-2026-11-27-1d77fddbbfa1",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EFREI PARIS",
@@ -1765,7 +1765,7 @@
   },
   {
     "id": "sig-2026-11-27-43f7c1cb0bc0",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "UNIVERSITE D EVRY VAL D ESSONNE",
@@ -1828,7 +1828,7 @@
   },
   {
     "id": "sig-2026-11-27-c2ee5fbb458b",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "IMPARARE",
@@ -1891,7 +1891,7 @@
   },
   {
     "id": "sig-2026-11-27-86151dd1effc",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "ASSOCIATION INTERNATIONALE POUR LA FORMATION",
@@ -1954,7 +1954,7 @@
   },
   {
     "id": "sig-2026-11-27-3abb9eacbd58",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "INSTITUT VATEL",
@@ -2017,7 +2017,7 @@
   },
   {
     "id": "sig-2026-11-27-21c28e22a75d",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "EXCELIA GROUP",
@@ -2079,13 +2079,13 @@
     ]
   },
   {
-    "id": "sig-2026-11-27-1f3dc9f8f8dc",
-    "date_capture": "2026-12-22",
+    "id": "sig-2026-11-27-08d4e0ad6ced",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
-    "compte": "IPAC",
+    "compte": "EDUSERVICES",
     "titre": "Nouvelle fiche RNCP42997 — Manager des ressources humaines",
-    "description": "Manager des ressources humaines. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : IPAC, EDUSERVICES.",
+    "description": "Manager des ressources humaines. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-11-27. Certificateur(s) : EDUSERVICES, IPAC.",
     "source": "France Compétences",
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/42997/",
@@ -2101,7 +2101,7 @@
     "status": "new",
     "date_publication": "2026-11-27",
     "email_draft": {
-      "subject": "IPAC — Manager des ressources humaines : comment vous outillez la passation ?",
+      "subject": "EDUSERVICES — Manager des ressources humaines : comment vous outillez la passation ?",
       "body": "Bonjour,\n\nJ'ai noté votre actualité : « Manager des ressources humaines ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/42997/"
     },
     "contacts_cibles": [
@@ -2114,8 +2114,8 @@
         ],
         "priorite": 1,
         "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=IPAC",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22IPAC%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=EDUSERVICES",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22EDUSERVICES%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
       },
       {
         "poste": "Directeur(rice) qualité / Responsable Qualiopi",
@@ -2125,8 +2125,8 @@
         ],
         "priorite": 2,
         "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=IPAC",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22IPAC%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=EDUSERVICES",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22EDUSERVICES%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
       },
       {
         "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
@@ -2136,14 +2136,14 @@
         ],
         "priorite": 3,
         "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=IPAC",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22IPAC%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=EDUSERVICES",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22EDUSERVICES%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
       }
     ]
   },
   {
     "id": "sig-2026-11-27-978454c04bf2",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "ASSOCIATION INTERNATIONALE POUR LA FORMATION",
@@ -2206,7 +2206,7 @@
   },
   {
     "id": "sig-2026-11-27-a9048468e538",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "CERCLE MAGELLAN",
@@ -2269,7 +2269,7 @@
   },
   {
     "id": "sig-2026-11-27-7308ddf53991",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "COLLEGE DES TALENTS",
@@ -2332,7 +2332,7 @@
   },
   {
     "id": "sig-2026-11-27-3c5b76aaf0ea",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 6",
     "compte": "HSCE",
@@ -2395,7 +2395,7 @@
   },
   {
     "id": "sig-2026-11-27-23618ab80312",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche Niveau 7",
     "compte": "QUEST EDUCATION GROUP",
@@ -2458,7 +2458,7 @@
   },
   {
     "id": "sig-2026-12-15-abef02a33a7d",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 7",
     "compte": "JURISCAMPUS",
@@ -2520,13 +2520,13 @@
     ]
   },
   {
-    "id": "sig-2026-12-15-63a7ca6f1b63",
-    "date_capture": "2026-12-22",
+    "id": "sig-2026-12-15-42ad0ad0ea64",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 7",
-    "compte": "CENTRE D'ETUDES EUROPEEN MEDITERRANEE",
+    "compte": "CENTRE D'ETUDES EUROPEEN OUEST",
     "titre": "Nouvelle fiche RNCP43128 — Directeur artistique",
-    "description": "Directeur artistique. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : CENTRE D'ETUDES EUROPEEN MEDITERRANEE, CENTRE D'ETUDES EUROPEEN DU SUD OUEST, CENTRE D'ETUDES EUROPEEN OUEST ….",
+    "description": "Directeur artistique. Type :  (Niveau 7). Enregistrement sur demande. Décision du 2026-12-15. Certificateur(s) : CENTRE D'ETUDES EUROPEEN OUEST, CENTRE D'ETUDES EUROPEEN MEDITERRANEE, CENTRE ETUDES EUROPEEN RHONE ALPES ….",
     "source": "France Compétences",
     "source_tier": 1,
     "url": "https://www.francecompetences.fr/recherche/rncp/43128/",
@@ -2542,7 +2542,7 @@
     "status": "new",
     "date_publication": "2026-12-15",
     "email_draft": {
-      "subject": "CENTRE D'ETUDES EUROPEEN MEDITERRANEE — Directeur artistique : comment vous outillez la passation ?",
+      "subject": "CENTRE D'ETUDES EUROPEEN OUEST — Directeur artistique : comment vous outillez la passation ?",
       "body": "Bonjour,\n\nJ'ai noté votre actualité : « Directeur artistique ».\n\nSur une nouvelle fiche RNCP/RS, deux sujets pèsent vite côté opérationnel : la passation d'épreuves à scale, et la traçabilité des résultats (audit Qualiopi, contrôle France Compétences).\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens sur laquelle vous déposez VOS propres épreuves (théoriques, pratiques, comportementales) et qui prend en charge :\n\n- Banque de questions structurée par bloc de compétences (alignée sur votre fiche RNCP)\n- Surveillance à distance (proctoring) avec preuves opposables\n- Correction automatique + rapports candidat/admin\n- Traçabilité complète des sessions, exportable pour audit\n- Génération automatique des attestations et duplicatas\n\nAvantage : vous gardez la main pédagogique sur le contenu et vous déléguez l'infrastructure de passation. Déploiement 4-6 semaines pour ouvrir la 1re session.\n\n20 minutes pour vous montrer comment ça tourne chez un certificateur de taille comparable ?\n\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nSource : https://www.francecompetences.fr/recherche/rncp/43128/"
     },
     "contacts_cibles": [
@@ -2555,8 +2555,8 @@
         ],
         "priorite": 1,
         "raison": "Pilote la déclaration et l'animation de la fiche déposée",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+MEDITERRANEE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20MEDITERRANEE%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Responsable+RNCP+%2F+R%C3%A9f%C3%A9rent+certifications%22+OR+%22Responsable+RS%22+OR+%22Responsable+habilitation%22+OR+%22R%C3%A9f%C3%A9rent+France+Comp%C3%A9tences%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+OUEST",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20OUEST%22%20Responsable%20RNCP%20/%20R%C3%A9f%C3%A9rent%20certifications%20Responsable%20RS%20Responsable%20habilitation%20R%C3%A9f%C3%A9rent%20France%20Comp%C3%A9tences"
       },
       {
         "poste": "Directeur(rice) qualité / Responsable Qualiopi",
@@ -2566,8 +2566,8 @@
         ],
         "priorite": 2,
         "raison": "Garant de la traçabilité et de l'opposabilité en audit",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+MEDITERRANEE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20MEDITERRANEE%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+qualit%C3%A9+%2F+Responsable+Qualiopi%22+OR+%22RAQ%22+OR+%22R%C3%A9f%C3%A9rent+qualit%C3%A9%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+OUEST",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20OUEST%22%20Directeur%28rice%29%20qualit%C3%A9%20/%20Responsable%20Qualiopi%20RAQ%20R%C3%A9f%C3%A9rent%20qualit%C3%A9"
       },
       {
         "poste": "Directeur(rice) pédagogique / Responsable ingénierie",
@@ -2577,14 +2577,14 @@
         ],
         "priorite": 3,
         "raison": "Conçoit le dispositif d'évaluation aligné avec les blocs de compétences",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+MEDITERRANEE",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20MEDITERRANEE%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
+        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Directeur%28rice%29+p%C3%A9dagogique+%2F+Responsable+ing%C3%A9nierie%22+OR+%22Directeur%28rice%29+des+programmes%22+OR+%22Responsable+ing%C3%A9nierie+certification%22&currentCompany=CENTRE+D%27ETUDES+EUROPEEN+OUEST",
+        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22CENTRE%20D%27ETUDES%20EUROPEEN%20OUEST%22%20Directeur%28rice%29%20p%C3%A9dagogique%20/%20Responsable%20ing%C3%A9nierie%20Directeur%28rice%29%20des%20programmes%20Responsable%20ing%C3%A9nierie%20certification"
       }
     ]
   },
   {
     "id": "sig-2026-12-15-75ed246a63ac",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 7",
     "compte": "SUP SANTE",
@@ -2647,7 +2647,7 @@
   },
   {
     "id": "sig-2026-12-15-45a23c520c3e",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 6",
     "compte": "ASSOCIATION CPNEF AV",
@@ -2710,7 +2710,7 @@
   },
   {
     "id": "sig-2026-12-15-9a25e9d84174",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 6",
     "compte": "CENTRE DE FORMATION MONTESSORI FRANCOPHONIE",
@@ -2773,7 +2773,7 @@
   },
   {
     "id": "sig-2026-11-27-fe2e5221e55c",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "CCI FRANCE",
@@ -2836,7 +2836,7 @@
   },
   {
     "id": "sig-2026-11-27-9bbde5127f28",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "NORWAY PRODUCTION",
@@ -2899,7 +2899,7 @@
   },
   {
     "id": "sig-2026-11-27-c6aa4d52908e",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "CERTIF PRO",
@@ -2962,7 +2962,7 @@
   },
   {
     "id": "sig-2026-11-27-457548669ff8",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "CLOSER EVOLUTION",
@@ -3025,7 +3025,7 @@
   },
   {
     "id": "sig-2026-11-27-d5743be4ca5c",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🔥 Cible prioritaire · Fiche",
     "compte": "DIGIT FORMATIONS",
@@ -3088,7 +3088,7 @@
   },
   {
     "id": "sig-2026-12-15-2dfdc3429848",
-    "date_capture": "2026-12-22",
+    "date_capture": "2026-12-23",
     "vertical": "rncp",
     "sous_segment": "🟡 À qualifier · Fiche Niveau 4",
     "compte": "FEDERATION FRANCAISE FOOTBALL - FFF",
