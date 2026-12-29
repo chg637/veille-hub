@@ -1,10 +1,10 @@
 {
-  "last_run_utc": "2026-12-28T14:59:59+00:00",
-  "last_run_iso": "2026-12-28T14:59:59Z",
-  "total_signals": 99,
+  "last_run_utc": "2026-12-29T14:08:10+00:00",
+  "last_run_iso": "2026-12-29T14:08:10Z",
+  "total_signals": 100,
   "scrapers": {
     "education.radar_hebdo_tosa": 1,
-    "education.presse_sup": 2,
+    "education.presse_sup": 3,
     "ao.ao_curated": 2,
     "ao.boamp_direct": 4,
     "ao.ted_europe": 24,
