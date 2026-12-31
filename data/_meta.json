@@ -1,7 +1,7 @@
 {
-  "last_run_utc": "2026-12-30T13:19:24+00:00",
-  "last_run_iso": "2026-12-30T13:19:24Z",
-  "total_signals": 101,
+  "last_run_utc": "2026-12-31T13:37:24+00:00",
+  "last_run_iso": "2026-12-31T13:37:24Z",
+  "total_signals": 100,
   "scrapers": {
     "education.radar_hebdo_tosa": 1,
     "education.presse_sup": 2,
@@ -16,7 +16,7 @@
     "education.cge": 3,
     "corporate.levees_rss": 0,
     "corporate.signaux_marche_rh": 0,
-    "corporate.google_news_rh": 3,
+    "corporate.google_news_rh": 2,
     "of.levees_edtech": 0,
     "of.presse_of": 0,
     "of.france_competences": 50
