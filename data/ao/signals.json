@@ -1,7 +1,7 @@
 [
   {
     "id": "sig-2026-12-30-8f0606be2997",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León",
@@ -53,7 +53,7 @@
   },
   {
     "id": "sig-2026-05-19-c8342a26e939",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Université Paris-Saclay",
@@ -105,7 +105,7 @@
   },
   {
     "id": "sig-2026-05-11-64ab3dd75a34",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "NEOMA Business School (Reims)",
@@ -157,7 +157,7 @@
   },
   {
     "id": "sig-2026-12-17-3d4799dd9c9b",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "DIRECTION GÉNÉRALE RECRUTEMENT & DÉVELOPPEMENT",
@@ -209,7 +209,7 @@
   },
   {
     "id": "sig-2026-12-22-8359564bd8d9",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "NHS Wales Shared Services Partnership-Procurement Services (hosted by Velindre University NHS Trust)",
@@ -261,7 +261,7 @@
   },
   {
     "id": "sig-2026-11-29-9d0147bd432d",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public OPCO",
     "compte": "OPCO 2i - Direction Appui aux branches et action prospective",
@@ -313,7 +313,7 @@
   },
   {
     "id": "sig-2026-12-17-e17abd652d32",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Gemeente Den Helder",
@@ -365,7 +365,7 @@
   },
   {
     "id": "sig-2026-12-18-d1040f0521fd",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Assistance Publique - Hôpitaux de Paris",
@@ -417,7 +417,7 @@
   },
   {
     "id": "sig-2026-12-30-de79469dd215",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Rhein-Neckar-Verkehr GmbH",
@@ -468,60 +468,8 @@
     ]
   },
   {
-    "id": "sig-2026-12-21-4c5b192f6c89",
-    "date_capture": "2026-12-31",
-    "vertical": "ao",
-    "sous_segment": "Marché public — secteur à qualifier",
-    "compte": "Barcelona ACTIVA SAU SPM",
-    "titre": "Espagne – Services de certification – Servicios de evaluación y emisión de microcredenciales universitarias de la IT Academy y el Cibernàrium de Barcelona Activa (Exp. 72-26).",
-    "description": "[CPV 79132000] Servicios de evaluación y emisión de microcredenciales universitarias de la IT Academy y el Cibernàrium de Barcelona Activa.",
-    "source": "TED (via Radar AO)",
-    "source_tier": 1,
-    "url": "https://ted.europa.eu/fr/notice/-/detail/887379-2026",
-    "signal_type": "ao_publie",
-    "tier": 2,
-    "score": 72,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Récupérer le DCE complet** sur https://ted.europa.eu/fr/notice/-/detail/887379-2026\n🎯 **Décideur cible** : À enrichir via LinkedIn Sales Nav + site officiel de l'acheteur\n💡 **Angle de valeur** : ITS comme plateforme de passation de la certification : banque de questions, proctoring, attestations opposables en audit\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS à mapper via questions de cadrage : Explorance, EvaluationKIT, Sphinx, EvalandGo, ExamSoft, plateformes internes\n⏰ Deadline : 2027-01-20 → calculer J-jours et caler les ressources dès maintenant.",
-    "deadline_action": "2027-01-20",
-    "status": "new",
-    "date_publication": "2026-12-21",
-    "email_draft": {
-      "subject": "AO Barcelona ACTIVA SAU SPM — ISOGRAD souhaite candidater",
-      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"Espagne – Services de certification – Servicios de evaluación y emisión de microcredenciales universitarias de la IT Academy y el Cibernàrium de Barcelona Activa (Exp. 72-26).\"\nDeadline : 2027-01-20\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://ted.europa.eu/fr/notice/-/detail/887379-2026"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Acheteur public référencé sur l'AO",
-        "alternatives": [
-          "RAQ",
-          "Responsable des achats"
-        ],
-        "priorite": 1,
-        "raison": "Référent direct de la consultation",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=Barcelona+ACTIVA+SAU+SPM",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Barcelona%20ACTIVA%20SAU%20SPM%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
-      },
-      {
-        "poste": "Décideur métier (variable selon segment)",
-        "alternatives": [
-          "Direction des examens (ESR)",
-          "Direction des soins (FPH)",
-          "DRH (Collectivité)"
-        ],
-        "priorite": 2,
-        "raison": "Sponsorise le besoin métier en amont",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=Barcelona+ACTIVA+SAU+SPM",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22Barcelona%20ACTIVA%20SAU%20SPM%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
-      }
-    ]
-  },
-  {
     "id": "sig-2026-12-23-e51036be39ca",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "STATO MAGGIORE DELL'ESERCITO",
@@ -572,60 +520,8 @@
     ]
   },
   {
-    "id": "sig-2026-12-21-49e1528be04f",
-    "date_capture": "2026-12-31",
-    "vertical": "ao",
-    "sous_segment": "Marché public ESR (Enseignement Supérieur)",
-    "compte": "UNIVERSITE GRENOBLE ALPES",
-    "titre": "France – Services de certification – Fourniture, correction et délivrance des résultats des tests TOEIC au profit des étudiants",
-    "description": "[CPV 79132000] Fourniture, correction et délivrance des résultats des tests TOEIC au profit des étudiants",
-    "source": "TED (via Radar AO)",
-    "source_tier": 1,
-    "url": "https://ted.europa.eu/fr/notice/-/detail/886568-2026",
-    "signal_type": "ao_publie",
-    "tier": 2,
-    "score": 72,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": "Charles",
-    "action_reco": "📋 **Récupérer le DCE complet** sur https://ted.europa.eu/fr/notice/-/detail/886568-2026\n🎯 **Décideur cible** : Direction des examens + VP Pédagogie + DSI (vérifier organigramme via site officiel + LinkedIn Sales Nav)\n💡 **Angle de valeur** : ITS comme plateforme de passation de la certification : banque de questions, proctoring, attestations opposables en audit\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS probables : Explorance (cas Neoma), EvaluationKIT, Bluepulse, Aurion (ERP scolarité), ExamSoft, Pearson VUE, Caveon\n⏰ Deadline : 2027-01-21 → calculer J-jours et caler les ressources dès maintenant.",
-    "deadline_action": "2027-01-21",
-    "status": "new",
-    "date_publication": "2026-12-21",
-    "email_draft": {
-      "subject": "AO UNIVERSITE GRENOBLE ALPES — ISOGRAD souhaite candidater",
-      "body": "Bonjour,\n\nNous avons identifié votre consultation :\n\"France – Services de certification – Fourniture, correction et délivrance des résultats des tests TOEIC au profit des étudiants\"\nDeadline : 2027-01-21\n\nIsograd opère ITS, une plateforme SaaS d'hébergement d'examens et d'évaluation des compétences. C'est un moteur générique : vous y déposez vos propres contenus (tests, examens, QCM, mises en situation), et ITS s'occupe de la passation, de la correction automatique, de la production des rapports et de l'intégration avec votre SI.\n\nCas d'usage couverts : tests de recrutement, examens académiques, contrôles continus, certifications internes, évaluations comportementales. 60+ établissements déjà déployés (universités, grandes écoles, CFA, grands comptes publics et privés).\n\nAvant la finalisation de notre dossier, nous aurions besoin de quelques clarifications :\n- Volume cible de candidats / sessions par an\n- Modalités de surveillance attendues (proctoring, télésurveillance)\n- Périmètre fonctionnel (banque de questions, génération d'attestations, exports, intégration SI existant)\n- Calendrier prévisionnel de mise en œuvre\n\nPouvons-nous organiser un échange de 30 minutes ?\n\nBien cordialement,\nCharles GOSSET\nSales Manager — Isograd / ITS\n\nDCE : https://ted.europa.eu/fr/notice/-/detail/886568-2026"
-    },
-    "contacts_cibles": [
-      {
-        "poste": "Acheteur public référencé sur l'AO",
-        "alternatives": [
-          "RAQ",
-          "Responsable des achats"
-        ],
-        "priorite": 1,
-        "raison": "Référent direct de la consultation",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22Acheteur+public+r%C3%A9f%C3%A9renc%C3%A9+sur+l%27AO%22+OR+%22RAQ%22+OR+%22Responsable+des+achats%22&currentCompany=UNIVERSITE+GRENOBLE+ALPES",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22UNIVERSITE%20GRENOBLE%20ALPES%22%20Acheteur%20public%20r%C3%A9f%C3%A9renc%C3%A9%20sur%20l%27AO%20RAQ%20Responsable%20des%20achats"
-      },
-      {
-        "poste": "Décideur métier (variable selon segment)",
-        "alternatives": [
-          "Direction des examens (ESR)",
-          "Direction des soins (FPH)",
-          "DRH (Collectivité)"
-        ],
-        "priorite": 2,
-        "raison": "Sponsorise le besoin métier en amont",
-        "sales_nav_url": "https://www.linkedin.com/sales/search/people?keywords=%22D%C3%A9cideur+m%C3%A9tier+%28variable+selon+segment%29%22+OR+%22Direction+des+examens+%28ESR%29%22+OR+%22Direction+des+soins+%28FPH%29%22+OR+%22DRH+%28Collectivit%C3%A9%29%22&currentCompany=UNIVERSITE+GRENOBLE+ALPES",
-        "linkedin_public_url": "https://www.linkedin.com/search/results/people/?keywords=%22UNIVERSITE%20GRENOBLE%20ALPES%22%20D%C3%A9cideur%20m%C3%A9tier%20%28variable%20selon%20segment%29%20Direction%20des%20examens%20%28ESR%29%20Direction%20des%20soins%20%28FPH%29%20DRH%20%28Collectivit%C3%A9%29"
-      }
-    ]
-  },
-  {
     "id": "sig-2026-12-04-74d38a680094",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "York St John University",
@@ -677,7 +573,7 @@
   },
   {
     "id": "sig-2026-12-23-d64d6641e2fc",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "IRD",
@@ -729,7 +625,7 @@
   },
   {
     "id": "sig-2026-12-08-64827ac550da",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "EPLEFPA Besançon",
@@ -781,7 +677,7 @@
   },
   {
     "id": "sig-2026-11-18-fcbb309c9024",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "CMAR Occitanie",
@@ -833,7 +729,7 @@
   },
   {
     "id": "sig-2026-12-14-787232723dc8",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "SNCB-Procurement",
@@ -885,7 +781,7 @@
   },
   {
     "id": "sig-2026-11-25-686f491fcfbb",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "KEDGE BUSINESS SCHOOL",
@@ -937,7 +833,7 @@
   },
   {
     "id": "sig-2026-12-07-a3a5c999f895",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
@@ -989,7 +885,7 @@
   },
   {
     "id": "sig-2026-12-21-3e0ac85e5487",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Vivaqua",
@@ -1006,7 +902,7 @@
     ],
     "owner": "Charles",
     "action_reco": "📋 **Récupérer le DCE complet** sur https://www.publicprocurement.be/publication-workspaces/d7ccddcb-b8d4-45e3-a6db-70df6573b93e/general\n🎯 **Décideur cible** : À enrichir via LinkedIn Sales Nav + site officiel de l'acheteur\n💡 **Angle de valeur** : ITS comme plateforme de passation de la certification : banque de questions, proctoring, attestations opposables en audit\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS à mapper via questions de cadrage : Explorance, EvaluationKIT, Sphinx, EvalandGo, ExamSoft, plateformes internes",
-    "deadline_action": "2027-01-07",
+    "deadline_action": "2027-01-08",
     "status": "new",
     "date_publication": "2026-12-21",
     "email_draft": {
@@ -1041,7 +937,7 @@
   },
   {
     "id": "sig-2026-12-09-c7cfd0e72707",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Direction de la Technique et de l'Innovation",
@@ -1093,7 +989,7 @@
   },
   {
     "id": "sig-2026-12-10-97328b98dd21",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Universitair Medisch Centrum Groningen (UMCG) / Poliklinische Apotheek UMCG",
@@ -1145,7 +1041,7 @@
   },
   {
     "id": "sig-2026-12-11-8908a5149b5c",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Stichting Gilde Opleidingen",
@@ -1197,7 +1093,7 @@
   },
   {
     "id": "sig-2026-12-18-10528528d507",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public Collectivité",
     "compte": "Conseil Départemental de la Charente",
@@ -1249,7 +1145,7 @@
   },
   {
     "id": "sig-2026-12-18-3f5fd9ba28ac",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public Collectivité",
     "compte": "REGION CENTRE VAL DE LOIRE",
@@ -1301,7 +1197,7 @@
   },
   {
     "id": "sig-2026-12-21-e79bd37a73e2",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "UNICANCER ACHATS",
@@ -1353,7 +1249,7 @@
   },
   {
     "id": "sig-2026-12-21-f924332ccef5",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "UNIVERSITE GRENOBLE ALPES",
@@ -1405,7 +1301,7 @@
   },
   {
     "id": "sig-2026-12-21-c0612cd73410",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Centre de gestion informatique de l'éducation",
@@ -1457,7 +1353,7 @@
   },
   {
     "id": "sig-2026-12-22-da6804572afb",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public Collectivité",
     "compte": "Entreprise des Technologies nouvelles de l'information et de la communication de la communauté française",
@@ -1509,7 +1405,7 @@
   },
   {
     "id": "sig-2026-12-24-92a0b0875dd2",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Universiteit Maastricht",
@@ -1561,7 +1457,7 @@
   },
   {
     "id": "sig-2026-11-06-3b916fffd504",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "VISTA college",
@@ -1613,7 +1509,7 @@
   },
   {
     "id": "sig-2026-11-30-7b3c81b2f9dc",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Opérateur de Transport de Wallonie",
@@ -1630,7 +1526,7 @@
     ],
     "owner": "Charles",
     "action_reco": "📋 **Récupérer le DCE complet** sur https://www.publicprocurement.be/publication-workspaces/e6e2afdc-2bbf-4d9a-9445-d4f9af192ca8/general\n🎯 **Décideur cible** : À enrichir via LinkedIn Sales Nav + site officiel de l'acheteur\n💡 **Angle de valeur** : ITS comme plateforme d'évaluation : sécurité examens, RGPD UE, accessibilité RGAA, intégration LMS/ERP\n💰 Montant : à estimer via le DCE (chercher la section budget prévisionnel)\n🥊 Concurrents ITS à mapper via questions de cadrage : Explorance, EvaluationKIT, Sphinx, EvalandGo, ExamSoft, plateformes internes",
-    "deadline_action": "2027-01-07",
+    "deadline_action": "2027-01-08",
     "status": "new",
     "date_publication": "2026-11-30",
     "email_draft": {
@@ -1665,7 +1561,7 @@
   },
   {
     "id": "sig-2026-11-26-8313e2456334",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Université d'Angers",
@@ -1717,7 +1613,7 @@
   },
   {
     "id": "sig-2026-11-11-8fbeb105528b",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "CENTRE FRANCOIS BACLESSE",
@@ -1769,7 +1665,7 @@
   },
   {
     "id": "sig-2026-11-24-0602132e4b9a",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Open Universiteit",
@@ -1821,7 +1717,7 @@
   },
   {
     "id": "sig-2026-11-24-52126e74fdd6",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Institut National d'Assurance Maladie - Invalidité",
@@ -1873,7 +1769,7 @@
   },
   {
     "id": "sig-2026-11-24-9c6bdc771e98",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public ESR (Enseignement Supérieur)",
     "compte": "Universiteit Gent",
@@ -1925,7 +1821,7 @@
   },
   {
     "id": "sig-2026-11-03-0330ca69cd02",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Société nationale SNCF",
@@ -1977,7 +1873,7 @@
   },
   {
     "id": "sig-2026-11-02-f78701744e59",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Commissariat à l'énergie atomique et aux énergies alternatives",
@@ -2029,7 +1925,7 @@
   },
   {
     "id": "sig-2026-11-02-2baa863d42a9",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "AFNOR",
@@ -2081,7 +1977,7 @@
   },
   {
     "id": "sig-2026-11-06-92b097f3b0ce",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "Ecole Régionale d'Administration publique ASBL",
@@ -2133,7 +2029,7 @@
   },
   {
     "id": "sig-2026-11-10-5c97de354a4c",
-    "date_capture": "2026-12-31",
+    "date_capture": "2027-01-01",
     "vertical": "ao",
     "sous_segment": "Marché public — secteur à qualifier",
     "compte": "CENTRE NATIONAL D'ETUDES SPATIALES - TOULOUSE",

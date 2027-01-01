@@ -1,7 +1,7 @@
 {
-  "last_run_utc": "2026-12-31T13:37:24+00:00",
-  "last_run_iso": "2026-12-31T13:37:24Z",
-  "total_signals": 100,
+  "last_run_utc": "2027-01-01T14:05:12+00:00",
+  "last_run_iso": "2027-01-01T14:05:12Z",
+  "total_signals": 99,
   "scrapers": {
     "education.radar_hebdo_tosa": 1,
     "education.presse_sup": 2,
@@ -9,14 +9,14 @@
     "ao.boamp_direct": 4,
     "ao.ted_europe": 24,
     "ao.france_marches": 0,
-    "ao.seed_from_radar": 12,
+    "ao.seed_from_radar": 10,
     "ao.maximilien_idf": 0,
     "ao.profils_place.esr_global": 0,
     "ao.profils_place.fph_sante": 0,
     "education.cge": 3,
     "corporate.levees_rss": 0,
     "corporate.signaux_marche_rh": 0,
-    "corporate.google_news_rh": 2,
+    "corporate.google_news_rh": 3,
     "of.levees_edtech": 0,
     "of.presse_of": 0,
     "of.france_competences": 50
