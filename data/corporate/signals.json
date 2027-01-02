@@ -1,36 +1,7 @@
 [
   {
-    "id": "sig-2026-12-03-3737b0e51720",
-    "date_capture": "2027-01-01",
-    "vertical": "corporate",
-    "sous_segment": "entreprise",
-    "compte": "Picnic",
-    "titre": "Picnic va recruter plus de 230 personnes d'ici fin janvier",
-    "description": "Picnic va recruter plus de 230 personnes d'ici fin janvier Lineaires",
-    "source": "Lineaires (via Google News)",
-    "source_tier": 2,
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWNSOGdMUUNONkE3WGw2LWFxSzN4bXFQY29vOVVJZHRuV1pmZ0ZzVGYtcXVIVk9EeTQ4R3JjT3BvUTJBdVFLOEdaNER3ekVfTXNwUDVVXy1kbmZQODR5clEyZDdBY0tNMmRGQ3d5ZW53UFR3eExGdG5xTTZjNzM5VW9xemlkaE9ISWFxSllnd215QTJsTWtMeWJCQXY5XzNsRHc?oc=5",
-    "signal_type": "plan_recrutement",
-    "tier": 1,
-    "score": 93,
-    "produit_match": [
-      "ITS"
-    ],
-    "owner": null,
-    "action_reco": "Picnic : ~230 recrutements annoncés. Cibler Head of TA / DRH — pitch ITS pré-qualification candidats à volume.",
-    "deadline_action": null,
-    "status": "new",
-    "date_publication": "2026-12-03",
-    "email_draft": {
-      "subject": "Picnic — fiabiliser la pré-qualification de vos recrutements",
-      "body": "Bonjour,\n\nJ'ai lu que Picnic prépare une campagne de recrutement importante (Picnic va recruter plus de 230 personnes d'ici fin janvier…).\n\nIsograd Testing Services (ITS) permet d'évaluer objectivement les compétences (bureautique, data, tech, IA) des candidats en amont des entretiens — vos équipes TA gagnent du temps de screening et fiabilisent les shortlists.\n\nSeriez-vous disponible pour un échange de 20 minutes ?\n\nBien cordialement,\nCharles Gosset — Isograd",
-      "url_source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWNSOGdMUUNONkE3WGw2LWFxSzN4bXFQY29vOVVJZHRuV1pmZ0ZzVGYtcXVIVk9EeTQ4R3JjT3BvUTJBdVFLOEdaNER3ekVfTXNwUDVVXy1kbmZQODR5clEyZDdBY0tNMmRGQ3d5ZW53UFR3eExGdG5xTTZjNzM5VW9xemlkaE9ISWFxSllnd215QTJsTWtMeWJCQXY5XzNsRHc?oc=5"
-    },
-    "contacts_cibles": []
-  },
-  {
     "id": "sig-2026-12-18-e4e404a0ac8c",
-    "date_capture": "2027-01-01",
+    "date_capture": "2027-01-02",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "groupe Crit",
@@ -68,7 +39,7 @@
   },
   {
     "id": "sig-2026-12-16-01d9f5d7cc13",
-    "date_capture": "2027-01-01",
+    "date_capture": "2027-01-02",
     "vertical": "corporate",
     "sous_segment": "entreprise",
     "compte": "groupe Afflelou",
